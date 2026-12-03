@@ -18,8 +18,8 @@ CITIES.push({
   nz: "纽约",
 
   // Set by the weekly reconciliation.
-  updated: "October 15, 2026",
-  updatedz: "2026 年 10 月 15 日",
+  updated: "December 3, 2026",
+  updatedz: "2026 年 12 月 3 日",
 
   lede: "Spread across all five boroughs, from the Met and MoMA down to one-room nonprofits in Brooklyn and Queens. Several of the biggest museums are pay-what-you-wish for New York State residents only, so read the admission line before you go.",
   ledez: "遍布五个区，从大都会、MoMA 到布鲁克林和皇后区只有一间屋子的非营利空间。有几家大馆的随意付费只对纽约州居民开放，出发前请先看票价一栏。",
@@ -40,8 +40,8 @@ CITIES.push({
     flagz: "一张门票当日可同时进入第五大道主馆与修道院分馆。",
     shows: [
       { t: "Chasing Clouds", s: "2026-09-14", e: "2027-02-28", d: "A photography show about clouds, in the Museum's photography galleries", dz: "摄影展厅举办的以云为主题的摄影展" },
-      { t: "Musical Bodies", eText: "Through September 27", eTextz: "至 9 月 27 日", d: "Looks at how musical instruments relate to the human body", dz: "探讨乐器与人体之间的关系" },
-      { t: "Krasner and Pollock: Past Continuous", s: "2026-10-04", e: "2027-01-31", d: "Traces the parallel lives and working practices of Lee Krasner and Jackson Pollock", dz: "并置克拉斯纳与波洛克两人平行的人生与创作" }
+      { t: "Krasner and Pollock: Past Continuous", s: "2026-10-04", e: "2027-01-31", d: "Traces the parallel lives and working practices of Lee Krasner and Jackson Pollock", dz: "并置克拉斯纳与波洛克两人平行的人生与创作" },
+      { t: "Across Wine-Dark Seas: Art and Identity beyond Ancient Greece", s: "2026-12-20", e: "2027-04-11", d: "More than 180 Greek and related works from international lenders, exploring ancient identity beyond Greece itself.", dz: "逾 180 件希腊及相关文物，探讨古希腊之外的身份认同" }
     ] },
   { n: "The Museum of Modern Art", nz: "现代艺术博物馆", a: "11 West 53rd Street",
     h: "Daily 10:30–5:30, Fri until 8:30", hz: "每日 10:30–17:30，周五至 20:30",
@@ -57,20 +57,20 @@ CITIES.push({
       { t: "Nilima Sheikh: Fractured Skies", s: "2026-09-27", e: "2027-06-13", d: "A solo show by the Indian painter Nilima Sheikh", dz: "印度画家尼利玛·谢赫个展" },
       { t: "The Surrealist Book: Tomorrow Lives in Mirrors", s: "2026-10-04", e: "2027-01-23", d: "Surrealist books and printed matter from the collection", dz: "馆藏超现实主义书籍与印刷品" },
       { t: "Brancusi: The Artist and His Studio", s: "2026-10-25", e: "2027-02-27", d: "Constantin Brancusi's sculpture shown alongside how he worked in his studio", dz: "布朗库西的雕塑与其工作室创作方式并陈" },
-      { t: "Odili Donald Odita: Songs from Life", s: "2025-04-08", eText: "Spring 2027", eTextz: "至 2027 年春", d: "A long-running installation by the painter Odili Donald Odita", dz: "画家奥迪利·唐纳德·奥迪塔的长期装置" }
+      { t: "Odili Donald Odita: Songs from Life", s: "2025-04-08", eText: "Spring 2027", eTextz: "至 2027 年春", d: "A long-running installation by the painter Odili Donald Odita", dz: "画家奥迪利·唐纳德·奥迪塔的长期装置" },
+      { t: "Philip Guston. In the Studio", s: "2026-11-21", e: "2027-02-07", d: "Guston's late paintings made in his studio, focused on his working process", dz: "聚焦古斯顿晚期在工作室创作的绘画" },
+      { t: "Hyundai Card First Look: R. Buckminster Fuller", s: "2026-11-12", eText: "Spring 2027", eTextz: "至 2027 年春", d: "Recently acquired Fuller prints pairing patent drawings with the objects they produced", dz: "新入藏富勒版画，将专利图纸与实物成品并置" }
     ] },
   { n: "MoMA PS1", nz: "现代艺术博物馆 PS1 分馆", a: "22-25 Jackson Avenue",
     h: "Thu–Mon 12–6, Sat from 10; closed Tue and Wed", hz: "周四–周一 12–18，周六 10 点开门；周二、周三闭馆",
     p: "Free admission for all", pz: "全部免费入场", u: "https://www.momaps1.org/en/programs", free: true,
-    flag: "Closed Monday, September 28, reopening Thursday, October 1. Advance online reservations are unavailable Friday, September 25 through Sunday, September 27; walk-up admission only, on a limited basis.",
-    flagz: "9 月 28 日（周一）闭馆，10 月 1 日（周四）重新开放；9 月 25 日至 27 日不接受网上预约，仅限现场排队且名额有限。",
     shows: [
       { t: "Homeroom: Artists Against the Bomb", sText: "Opening September 10", sTextz: "9 月 10 日开幕", d: "A group show of artists' work made against nuclear weapons", dz: "以反核武器为题的艺术家群展" },
       { t: "Courtyard Commission: Precious Okoyomon", s: "2026-07-31", eText: "2028", eTextz: "至 2028 年", d: "A commissioned outdoor work by Precious Okoyomon in the PS1 courtyard", dz: "普雷舍斯·奥科约蒙为 PS1 庭院创作的委任作品" },
       { t: "Esteban Cabeza de Baca: Ancestral Dreams", eText: "On view through Spring 2027", eTextz: "展至 2027 年春", d: "A mural by the artist on the MoMA PS1 plaza", dz: "艺术家在 PS1 广场创作的壁画" },
       { t: "Homeroom", eText: "Ongoing", eTextz: "长期", d: "PS1's ongoing free space for community programming", dz: "PS1 长期开放的免费社区活动空间" },
       { t: "James Turrell: Meeting", eText: "Ongoing", eTextz: "长期", d: "Turrell's permanent skyspace room, open to the sky", dz: "特瑞尔的常设天空之室，屋顶向天空敞开" },
-      { t: "Hard Art", s: "2026-11-05", d: "A new group exhibition opening in November", dz: "11 月开幕的新群展" }
+      { t: "Hard Art", s: "2026-11-05", e: "2027-03-15", d: "Group exhibition on the legacy of abstraction by Black American artists since 1969", dz: "1969 年以来黑人美国艺术家抽象传统的群展" }
     ] },
   { n: "Solomon R. Guggenheim Museum", nz: "所罗门·R·古根海姆美术馆", a: "1071 Fifth Avenue",
     h: "Every day 10:30–5:30", hz: "每日 10:30–17:30",
@@ -91,7 +91,6 @@ CITIES.push({
     pz: "成人 $30，长者与学生 $24；25 岁及以下免费；周五 17:00–22:00 及每月第二个周日免费；一层展厅、大厅与商店常年免费",
     u: "https://whitney.org/exhibitions",
     shows: [
-      { t: "Whitney Biennial 2026", eText: "On partial view through Oct 12", eTextz: "部分展区展至 10 月 12 日", d: "The Museum's survey of recent American art; only part of it is still up", dz: "美国近期艺术的双年展调查，目前仅部分展区开放" },
       { t: "Roy Lichtenstein: 1997", e: "2027-06-01", d: "A focused look at the work Roy Lichtenstein made in 1997", dz: "聚焦罗伊·利希滕斯坦 1997 年的创作" },
       { t: "The Lost World: The Art of Minnie Evans", e: "2027-01-10", d: "Drawings and paintings by the self-taught artist Minnie Evans", dz: "自学成才的艺术家明妮·埃文斯的素描与绘画" },
       { t: "Andy Warhol Family Album", eText: "Through Oct 19", eTextz: "至 10 月 19 日", d: "Andy Warhol's pictures of his own family", dz: "安迪·沃霍尔拍摄的家人影像" },
@@ -105,21 +104,17 @@ CITIES.push({
     p: "Adults $30, seniors 65+ and visitors with disabilities $22, students $17; free for youth ages 10–18; pay what you wish Wednesdays 1:30–5:30 (minimum $5 to reserve online); free on Louis Vuitton First Fridays 5:30–9, except January and September",
     pz: "成人 $30，65 岁以上长者及残障人士 $22，学生 $17；10–18 岁青少年免费；周三 13:30–17:30 随意付费（网上预约最低 $5）；每月第一个周五 17:30–21:00 免费，1 月与 9 月除外",
     u: "https://www.frick.org/exhibitions",
-    flag: "Between special exhibitions - the permanent collection galleries in the restored mansion are open, and the next special exhibition opens October 15, 2026.",
-    flagz: "正处特展档期之间：修复后宅邸内的常设收藏展厅照常开放，下一个特展于 2026 年 10 月 15 日开幕。",
     shows: [
       { t: "Siena: The Art of Bronze, 1450–1500", s: "2026-10-15", e: "2027-01-18", d: "Renaissance bronze sculpture made in Siena in the later fifteenth century", dz: "十五世纪后期锡耶纳制作的文艺复兴青铜雕塑" },
       { t: "Kent Monkman: Officer and Laughing Girl", s: "2026-11-12", e: "2027-02-22", d: "The contemporary artist responds to a Vermeer painting in the collection", dz: "当代艺术家回应馆藏维米尔画作" },
       { t: "Painting with Fire: Susanne de Court and the Art of Enamel", s: "2027-04-08", e: "2027-07-12", d: "About fifty signed works by the French enameler Susanne de Court", dz: "法国珐琅艺术家苏珊娜·德库尔约五十件署名作品" }
     ] },
   { n: "Neue Galerie New York", nz: "纽约新画廊", a: "1048 Fifth Avenue",
-    h: "Closed for construction; galleries reopen November 12, then Mon and Wed–Sun 10–6, closed Tuesdays (last gallery entry 5:30)",
-    hz: "因施工闭馆；展厅 11 月 12 日重新开放，之后周一、周三–周日 10–18，周二闭馆；最晚入场 17:30",
+    h: "Mon and Wed–Sun 10–6, closed Tuesdays (last gallery entry 5:30)",
+    hz: "周一、周三–周日 10–18，周二闭馆；最晚入场 17:30",
     p: "General admission $28, seniors $18, students and educators $15, visitors with disabilities $15; children under 12 are not admitted during regular hours; free 5–8 pm on First Fridays",
     pz: "普通票 $28，长者 $18，学生与教育工作者 $15，残障人士 $15；常规开放时间不接待 12 岁以下儿童；每月第一个周五 17:00–20:00 免费",
     u: "https://www.neuegalerie.org/exhibitions",
-    flag: "Closed for a multi-phase building project. Cafe Sabarsky, the book store and the design shop resume regular hours October 1; all galleries reopen November 12, 2026.",
-    flagz: "因分阶段建筑工程闭馆。Cafe Sabarsky、书店与设计店 10 月 1 日恢复正常营业；全部展厅 2026 年 11 月 12 日重新开放。",
     shows: [
       { t: "25th Anniversary Exhibition", s: "2026-11-12", e: "2027-01-11", d: "Reopens the renovated galleries for the museum's twenty-fifth year", dz: "翻修后的展厅以此展重开，纪念建馆二十五周年" }
     ] },
@@ -130,7 +125,6 @@ CITIES.push({
     pz: "成人 $24，65 岁及以上长者 $14，学生 $10；18 岁及以下儿童免费；每周六及部分节假日免费",
     u: "https://thejewishmuseum.org/exhibitions",
     shows: [
-      { t: "Modernity and Opulence: Women of the Wiener Werkstätte", s: "2026-07-17", e: "2026-11-15", d: "Design by the women of the Vienna Workshops", dz: "维也纳工坊女性设计师的作品" },
       { t: "Identity, Culture, and Community: Stories from the Collection of the Jewish Museum and Pruzan Family Center for Learning", s: "2025-10-24", eText: "Ongoing", eTextz: "长期", d: "The museum's main collection display, paired with its learning center", dz: "馆藏常设陈列，与学习中心相邻" },
       { t: "Focus Gallery: Oded Halahmy: Models in Wood", s: "2026-05-29", e: "2027-01-03", d: "Wooden sculpture models by Oded Halahmy in the small Focus Gallery", dz: "小型专题展厅展出奥德·哈拉赫米的木制雕塑模型" },
       { t: "Sacred Splendor: Jewish Ritual Art and Christian Treasures from St. Vitus Cathedral in Prague", s: "2026-09-18", e: "2027-02-07", d: "Jewish ritual objects shown with Christian treasures loaned from Prague", dz: "犹太礼仪器物与布拉格外借的基督教珍宝同场展出" },
@@ -144,11 +138,10 @@ CITIES.push({
     p: "Adults $20, seniors 62 and above $14, students with ID $8, visitors with disabilities $8; free for 18 and under; pay what you wish 5–6 pm daily; prices are reduced while the third floor is closed",
     pz: "成人 $20，62 岁及以上长者 $14，持证学生 $8，残障人士 $8；18 岁及以下免费；每日 17:00–18:00 随意付费；三楼关闭期间票价下调",
     u: "https://www.cooperhewitt.org/exhibitions/",
-    flag: "The third floor is temporarily closed, so admission is priced lower than usual. The garden is closed to the public September 14–22 and September 28–October 5.",
-    flagz: "三楼暂时关闭，门票低于平日价格；花园 9 月 14–22 日及 9 月 28 日–10 月 5 日不对外开放。",
     shows: [
       { t: "Design Across Time: Exploring the Smithsonian's Design Collection", eText: "Ongoing", eTextz: "长期", d: "Fills the whole first floor of the Carnegie Mansion with the national design collection", dz: "占据卡内基宅邸整个一层，展出国家设计收藏" },
-      { t: "The Substitute", e: "2027-01-31", d: "Alexandra Daisy Ginsberg's video and sound piece resurrecting the northern white rhino", dz: "亚历山德拉·黛西·金斯伯格以影像与声音重现北方白犀牛" }
+      { t: "The Substitute", e: "2027-01-31", d: "Alexandra Daisy Ginsberg's video and sound piece resurrecting the northern white rhino", dz: "亚历山德拉·黛西·金斯伯格以影像与声音重现北方白犀牛" },
+      { t: "Frederic Church in Jamaica", e: "2027-02-15", d: "Frederic Church's paintings and sketches made during his travels in Jamaica", dz: "弗雷德里克·丘奇游历牙买加期间所作的绘画与速写" }
     ] },
   { n: "El Museo del Barrio", nz: "巴里奥博物馆", a: "1230 Fifth Avenue",
     h: "Thu–Sun 11–5", hz: "周四–周日 11–17", p: "Pay what you can", pz: "随意付费",
@@ -170,8 +163,6 @@ CITIES.push({
     h: "Wed–Sun 11:30–6; closed Mon and Tue", hz: "周三–周日 11:30–18；周一、周二闭馆",
     p: "Free admission for all visitors", pz: "所有观众免费入场",
     u: "https://folkartmuseum.org/exhibitions/", free: true,
-    flag: "Both summer exhibitions closed on September 13, 2026; the next exhibition opens October 9, so gallery space is limited in between.",
-    flagz: "两个夏季展览已于 2026 年 9 月 13 日结束；下一个展览 10 月 9 日开幕，其间可看内容有限。",
     shows: [
       { t: "Locating Girlhood: Place and Identity in Early American “Schoolgirl” Art", s: "2026-10-09", e: "2027-02-28", d: "Needlework and ornamental art made by American girls in the 1700s and 1800s", dz: "十八、十九世纪美国女孩制作的刺绣与装饰艺术" }
     ] },
@@ -207,8 +198,6 @@ CITIES.push({
   { n: "The Museum at FIT", nz: "纽约时装学院博物馆", a: "227 West 27th Street",
     h: "Wed–Fri 12–8, Sat–Sun 10–5; closed Mon–Tue", hz: "周三–周五 12–20，周六–周日 10–17；周一、周二闭馆",
     p: "Free", pz: "免费", u: "https://www.fitnyc.edu/museum/exhibitions/index.php", free: true,
-    flag: "Galleries are closed between installations and reopen when Doll Dressing opens on September 16, 2026.",
-    flagz: "展厅因换展闭馆；9 月 16 日随《Doll Dressing》开展重新开放。",
     shows: [
       { t: "Doll Dressing", s: "2026-09-16", e: "2027-01-03", d: "Fashion exhibition on dressing dolls, in the Special Exhibitions Gallery", dz: "关于玩偶穿衣的时装展，位于特展厅" },
       { t: "Fashioning Desire: Willy Chavarria and Bárbara Sánchez-Kane", s: "2027-02-17", e: "2027-04-18", d: "Two-designer show pairing Willy Chavarria with Bárbara Sánchez-Kane", dz: "威利·查瓦里亚与芭芭拉·桑切斯-凯恩的双人设计展" }
@@ -224,11 +213,9 @@ CITIES.push({
       { t: "Busy, Busy Towns: Moving Images of a Changing Asia", s: "2026-03-18", e: "2027-01-03", d: "Seven video works on urban change in China, Indonesia and Taiwan", dz: "七件关于中国、印尼、台湾城市变迁的录像作品" }
     ] },
   { n: "Japan Society Gallery", nz: "日本协会美术馆", a: "333 East 47th Street",
-    h: "Tue–Fri 11–5, Sat–Sun 12–6; closed Mondays", hz: "周二–周五 11–17，周六–周日 12–18；周一闭馆",
+    h: "Tue–Thu 11–6, Fri 11–9, Sat–Sun 11–5; closed Mondays", hz: "周二–周四 11–18，周五 11–21，周六–周日 11–17；周一闭馆",
     p: "Adults $20, students and seniors $15; free for members and visitors with disabilities; free First Fridays 5–7",
     pz: "成人 $20，学生与长者 $15；会员与残障访客免费；每月首个周五 17:00–19:00 免费", u: "https://japansociety.org/gallery/",
-    flag: "No exhibition on view; the gallery reopens with its next show on October 6, 2026.",
-    flagz: "目前无展览；10 月 6 日随下一个展览重新开放。",
     shows: [
       { t: "Gen'ichirō Inokuma's NYC Salon", s: "2026-10-06", e: "2027-01-10", d: "Show on the Japanese painter Gen'ichirō Inokuma and his New York circle", dz: "关于日本画家猪熊弦一郎及其纽约交游圈的展览" }
     ] },
@@ -249,11 +236,9 @@ CITIES.push({
   { n: "Swiss Institute", nz: "瑞士学院", a: "250 Bowery",
     h: "No public hours; the building is closed until it reopens", hz: "暂无开放时间；场馆闭馆中", p: "Free",
     pz: "免费", u: "https://swissinstitute.net/exhibitions", free: true,
-    flag: "The 38 St Marks Place space has closed; Swiss Institute reopens at 250 Bowery in Spring 2027. Until then there are only offsite exhibitions.",
-    flagz: "St Marks Place 旧馆已关闭；瑞士学院将于 2027 年春在 250 Bowery 重新开放；在此之前仅有馆外展览。",
-    shows: [
-      { t: "SI OFFSITE | Rafał Skoczek: Kino Drift", s: "2026-09-23", e: "2026-11-14", d: "Offsite solo show by Rafał Skoczek while the main building is closed", dz: "主馆闭馆期间的馆外个展，艺术家拉法尔·斯科切克" }
-    ] },
+    flag: "The 38 St Marks Place space has closed; Swiss Institute reopens at 250 Bowery in Spring 2027. Its last offsite show closed November 14, 2026, with no successor announced yet.",
+    flagz: "St Marks Place 旧馆已关闭；瑞士学院将于 2027 年春在 250 Bowery 重新开放；最近一次馆外展于 2026 年 11 月 14 日结束，暂无新展公布。",
+    shows: [] },
   { n: "Dia Chelsea", nz: "迪亚·切尔西", a: "537 West 22nd Street",
     h: "Wed–Sat 12–6; closed Sun–Tue", hz: "周三–周六 12–18；周日至周二闭馆", p: "Free", pz: "免费",
     u: "https://www.diaart.org/exhibition/exhibitions-projects", free: true,
@@ -285,11 +270,7 @@ CITIES.push({
     p: "Adults $15; students, educators, veterans, seniors 65+ and visitors with disabilities $10; free under 18; free every Friday and the third Sunday of the month",
     pz: "成人 $15；学生、教师、退伍军人、65 岁以上长者与残障访客 $10；18 岁以下免费；每周五及每月第三个周日免费",
     u: "https://posterhouse.org/exhibitions/",
-    flag: "Closed for installation; reopens with new shows on September 25, 2026.",
-    flagz: "因布展闭馆；9 月 25 日携新展重新开放。",
     shows: [
-      { t: "Reading Under Fire: Arming Minds & Hearts During Wartime", s: "2026-04-23", e: "2026-11-01", d: "Wartime posters that pushed books and reading at soldiers and civilians", dz: "战时向士兵与平民推广书籍和阅读的海报" },
-      { t: "From Monarchy to Modernity: Travel, Identity, & the Czechoslovak First Republic 1918–1938", s: "2026-04-23", e: "2026-11-01", d: "Czechoslovak travel posters from the interwar First Republic", dz: "两次大战之间捷克斯洛伐克第一共和国的旅游海报" },
       { t: "Designed to Be Red: Native American & Indigenous Poster Works", s: "2026-09-25", e: "2027-02-21", d: "Posters by Native American and Indigenous designers from more than sixty nations", dz: "来自六十多个原住民族群的设计师海报作品" },
       { t: "Cuteness, Conservatism, & Consumption: Lefor-Openo and Postwar France", s: "2026-09-25", e: "2027-02-21", d: "Advertising posters by the French design duo Lefor-Openo in the postwar years", dz: "法国设计二人组 Lefor-Openo 的战后广告海报" },
       { t: "Sculpting Sound: Günther Kieser's Music Posters", s: "2026-11-12", e: "2027-04-11", d: "Jazz and rock concert posters by the German designer Günther Kieser", dz: "德国设计师金特·基泽的爵士与摇滚演出海报" },
@@ -330,8 +311,6 @@ CITIES.push({
   { n: "Center for Architecture", nz: "建筑中心", a: "536 LaGuardia Place",
     h: "Mon–Fri 9–8, Sat 11–5", hz: "周一–周五 9–20，周六 11–17", p: "Free", pz: "免费",
     u: "https://www.centerforarchitecture.org/exhibitions/", free: true,
-    flag: "Galleries closed for installation; the fall exhibitions open October 1, 2026",
-    flagz: "展厅因布展关闭；秋季展览 2026 年 10 月 1 日开幕",
     shows: [
       { t: "Why Design?", s: "2026-10-01", e: "2027-01-02" },
       { t: "Dark Matter U: Justice, Pedagogy, Design", s: "2026-10-01", e: "2027-03-27", d: "Work by Dark Matter U, a collective rethinking justice and teaching in design", dz: "设计团体 Dark Matter U 关于公正与设计教育的项目" },
@@ -378,7 +357,6 @@ CITIES.push({
       { t: "About Us: The American Imaginary", s: "2026-02-28", e: "2027-02-07", d: "A group exhibition about how America pictures itself", dz: "关于美国如何想象自身的群展" },
       { t: "Sonia Boyce: Demonstrate", s: "2026-06-27", e: "2027-02-07", d: "Solo exhibition by the British artist Sonia Boyce", dz: "英国艺术家索尼娅·博伊斯个展" },
       { t: "Collection Spotlight: The Panorama Archives", s: "2026-06-20", e: "2027-01-31", d: "Archive material behind the museum's Panorama of the City of New York", dz: "纽约城市全景模型背后的档案资料" },
-      { t: "New York Proud: A Portrait of New York City", s: "2026-09-29", e: "2026-11-02" },
       { t: "¡Te Amo Porque S.O.S. Pueblo! Altares Ocultos de Duelo y Memoria (Hidden Altars of Grief and Remembrance)", s: "2026-10-07", e: "2027-02-07", d: "Community altars of grief and remembrance", dz: "关于哀悼与记忆的社区祭坛" },
       { t: "Maia Ruth Lee: Glyphs for Reverie", s: "2027-03-30", e: "2029-02-27", d: "A long-term commission by the artist Maia Ruth Lee", dz: "艺术家李玫如的长期委托创作" }
     ] },
@@ -389,7 +367,7 @@ CITIES.push({
     flagz: "馆舍改造进行中，仍按常规时间开放",
     shows: [
       { t: "Alex Strada: Public Address", s: "2026-09-14", d: "Street signs carrying the words of people living in Bronx shelters, starting at Joyce Kilmer Park", dz: "以路牌呈现布朗克斯收容所居民的话语，首站在乔伊斯·基尔默公园" },
-      { t: "Saya Woolfalk: The WoodsWoman Method", s: "2026-10-09", eText: "Through winter 2027", eTextz: "至 2027 年冬", d: "Saya Woolfalk picks works from the permanent collection to sit beside her own process material", dz: "萨雅·伍尔福克从馆藏中选件，与自己的创作素材并置" },
+      { t: "Saya Woolfalk: The WoodsWoman Method", s: "2026-10-09", e: "2027-03-28", d: "Saya Woolfalk picks works from the permanent collection to sit beside her own process material", dz: "萨雅·伍尔福克从馆藏中选件，与自己的创作素材并置" },
       { t: "Beyond the Margins: Bronx Museum Teens Activate the Permanent Collection", s: "2026-10-09", eText: "Through winter 2027", eTextz: "至 2027 年冬", d: "Fourteen high school students choose and hang works from the permanent collection", dz: "十四名高中生从馆藏中选件并策划陈列" }
     ] },
   { n: "The Noguchi Museum", nz: "野口勇美术馆", a: "9-01 33rd Road",
@@ -399,7 +377,7 @@ CITIES.push({
     u: "https://www.noguchi.org/museum/exhibitions/current/",
     shows: [
       { t: "Light and Stone: Revisiting Noguchi's 1986 Venice Biennale", s: "2026-05-06", e: "2027-05-09", d: "Revisits the presentation Noguchi made for the 1986 Venice Biennale", dz: "重现野口勇 1986 年威尼斯双年展的展陈" },
-      { t: "No Ordinary Light: Akari at 75", s: "2026-11-04", d: "Seventy-five years of Noguchi's Akari paper light sculptures", dz: "野口勇 Akari 纸质光雕七十五年" },
+      { t: "No Ordinary Light: Akari at 75", s: "2026-11-04", e: "2027-09-05", d: "Seventy-five years of Noguchi's Akari paper light sculptures", dz: "野口勇 Akari 纸质光雕七十五年" },
       { t: "Isamu Noguchi at Lever House", s: "2026-09-14", e: "2027-08-31", d: "An offsite showing of Noguchi sculpture at Lever House in Midtown Manhattan", dz: "馆外项目：野口勇雕塑在曼哈顿中城利华大厦展出" }
     ] },
   { n: "SculptureCenter", nz: "雕塑中心", a: "44-19 Purves Street",
@@ -460,7 +438,6 @@ CITIES.push({
     pz: "成人 $22，65 岁以上 $14，学生 $13；12 岁及以下免费；周五 17:00–20:00 免费（需预约）",
     u: "https://www.themorgan.org/exhibitions",
     shows: [
-      { t: "Hujar: Contact", s: "2026-05-22", e: "2026-10-25", d: "Peter Hujar's contact sheets, showing how the photographer chose his pictures", dz: "摄影师 Peter Hujar 的印样，呈现其选片过程" },
       { t: "Fantasy and Reality: The Art of Johan Tobias Sergel", s: "2026-10-23", e: "2027-01-31", d: "Drawings by the 18th-century Swedish sculptor Johan Tobias Sergel", dz: "十八世纪瑞典雕塑家 Sergel 的素描作品" },
       { t: "Graphic Devotions: Late Medieval European Blockbooks", s: "2026-10-30", e: "2027-01-31", d: "Late medieval devotional books printed from carved woodblocks, before movable type", dz: "中世纪晚期木刻版宗教书籍，早于活字印刷" },
       { t: "Ragtime: Cakewalk in Pianoland", s: "2026-11-06", e: "2027-05-16", d: "American ragtime piano music, drawn from the Morgan's music collections", dz: "以摩根音乐收藏呈现美国拉格泰姆钢琴音乐" },
@@ -498,11 +475,7 @@ CITIES.push({
   { n: "White Columns", nz: "白柱艺术空间", a: "91 Horatio Street",
     h: "Tue–Sat 11–6", hz: "周二–周六 11–18", p: "Free", pz: "免费",
     u: "https://whitecolumns.org/exhibitions-programming/", free: true,
-    shows: [
-      { t: "Mieko Meguro: Works, New York, 2009-2026", s: "2026-09-12", e: "2026-10-24", d: "Paintings and drawings made in New York between 2009 and 2026", dz: "2009 至 2026 年间在纽约创作的绘画与素描" },
-      { t: "Eric Spencer: Words on my Mind", s: "2026-09-12", e: "2026-10-24", d: "Solo presentation of text-based work by Eric Spencer", dz: "埃里克·斯宾塞个展，以文字为主的作品" },
-      { t: "Juliette Collet: Bobbie Cadet in the Court of the Ladybugs", s: "2026-09-12", e: "2026-10-24", d: "Solo presentation by Juliette Collet in the project space", dz: "朱丽叶·科莱个展，位于项目空间" }
-    ] },
+    shows: [] },
   { n: "Storefront for Art and Architecture", nz: "艺术与建筑前厅", a: "97 Kenmare Street",
     h: "Wed–Sat 12–6", hz: "周三–周六 12–18", p: "Free", pz: "免费", u: "https://storefront.nyc/program/",
     free: true,
@@ -522,11 +495,10 @@ CITIES.push({
   { n: "Bronx Documentary Center", nz: "布朗克斯纪实摄影中心", a: "614 Courtlandt Avenue",
     h: "Thu–Fri 3–7, Sat 1–5; closed Sun–Wed", hz: "周四–周五 15–19，周六 13–17；周日–周三闭馆", p: "Free",
     pz: "免费", u: "https://www.bronxdoc.org/bronx-documentary-center/exhibits/current-exhibits/",
-    free: true, flag: "Galleries are closed between exhibitions; both new shows open October 1",
-    flagz: "展厅换展期闭馆；两个新展 10 月 1 日开幕",
+    free: true,
     shows: [
       { t: "Emerging Visions: Photo Education Around the World", s: "2026-10-01", d: "Work by students from photography education programs in several countries", dz: "多国摄影教育项目学员作品展" },
-      { t: "Built in the Bronx: 15 Years of the Bronx Documentary Center", s: "2026-10-01", d: "Fifteen years of the center's own photography and neighborhood work", dz: "回顾中心十五年的摄影与社区工作" }
+      { t: "WANG'S WORLD: Photographs and Films of Harvey Wang", s: "2026-11-13", e: "2027-01-10", d: "Harvey Wang's photographs and films, shown at the Center's Annex at 364 E 151st Street", dz: "哈维·王摄影与影像作品展，展于中心分馆 364 E 151st Street" }
     ] },
   { n: "Society of Illustrators / Museum of American Illustration", nz: "插画家协会 / 美国插画博物馆", a: "128 East 63rd Street",
     h: "Wed–Sat 11–5", hz: "周三–周六 11–17", p: "Adults $15; seniors and students $10",
@@ -544,9 +516,7 @@ CITIES.push({
   { n: "The Africa Center", nz: "非洲中心", a: "1280 Fifth Avenue",
     h: "Tue–Sun 8–4, closed Mondays", hz: "周二–周日 8–16；周一闭馆", p: "Free", pz: "免费",
     u: "https://theafricacenter.org/exhibitions", free: true,
-    shows: [
-      { t: "Lines of Survival: Living, Adapting, Imagining Tomorrow", s: "2026-09-17", e: "2026-11-01", d: "Five young African photographers document how communities live with and adapt to climate change", dz: "五位非洲年轻摄影师记录社区如何面对并适应气候变化" }
-    ] },
+    shows: [] },
   { n: "Hunter College Art Galleries", nz: "亨特学院艺术画廊", a: "132 East 68th Street",
     h: "Leubsdorf Gallery and 205 Hudson Gallery Tue–Sat 12–6; Hunter East Harlem Gallery currently closed",
     hz: "洛布斯多夫画廊与 205 Hudson 画廊周二–周六 12–18；亨特东哈莱姆画廊目前关闭", p: "Free", pz: "免费",
@@ -757,7 +727,7 @@ CITIES.push({
     h: "Daily 10–6", hz: "每日 10–18", p: "Free", pz: "免费", u: "https://nyss.org/exhibitions/",
     free: true,
     shows: [
-      { t: "This Heat: Brenda Goodman, Steve DiBenedetto, and Bendix Harms", s: "2026-09-10", e: "2026-10-18", d: "Three painters of thickly worked, figure-haunted abstraction hung together", dz: "三位画家厚涂而带具象痕迹的抽象绘画同场展出" }
+      { t: "Cold Storage", s: "2026-10-29", e: "2026-12-06", d: "Group exhibition in the school's main gallery; further details not yet published", dz: "画廊群展，具体信息尚未公布" }
     ] },
   { n: "Phyllis Harriman Mason Gallery, Art Students League of New York", nz: "纽约艺术学生联盟菲利斯·哈里曼·梅森画廊", a: "215 West 57th Street",
     h: "Mon–Fri 10–7, Sat–Sun 10–4", hz: "周一–周五 10–19，周六–周日 10–16", p: "Free", pz: "免费",
@@ -875,7 +845,9 @@ CITIES.push({
     h: "Mon–Fri 10:30–5:30", hz: "周一–周五 10:30–17:30", p: "Free", pz: "免费",
     u: "https://iscp-nyc.org/exhibitions", free: true,
     flag: "Weekdays only — the galleries are closed at weekends", flagz: "仅工作日开放，周末闭馆",
-    shows: [] },
+    shows: [
+      { t: "The Skin of the Earth Is Seamless", s: "2026-10-27", e: "2027-02-12", d: "Eight artists explore borders from distinct geographic, cultural and historical perspectives", dz: "八位艺术家从地理、文化与历史视角探讨边界议题" }
+    ] },
   { n: "Residency Unlimited", nz: "无限驻地艺术中心", a: "360 Court Street, Unit 4",
     h: "Mon–Fri 10–6; exhibitions and events at published times", hz: "周一–周五 10–18；展览与活动按公布时间开放",
     p: "Free", pz: "免费", u: "https://residencyunlimited.org/programs/", free: true,
@@ -1144,10 +1116,10 @@ CITIES.push({
   { n: "George Segal Gallery", nz: "乔治·西格尔画廊", a: "1 Normal Avenue",
     h: "Mon–Thu 12–4", hz: "周一–周四 12–16", p: "Free", pz: "免费",
     u: "https://inside.montclair.edu/departments/university-galleries/exhibitions/", free: true,
-    flag: "In Montclair, about 45 minutes by NJ Transit from Penn Station",
-    flagz: "位于 Montclair，从宾州车站乘 NJ Transit 约 45 分钟",
+    flag: "On the Montclair State campus in NJ, about 45 minutes on NJ Transit to Montclair State University station",
+    flagz: "位于新泽西州蒙特克莱尔州立大学校园，乘 NJ Transit 至 Montclair State University 站约 45 分钟",
     shows: [
-      { t: "Maria Yolanda Liebana: A Place to Be Held", s: "2026-09-15", e: "2026-12-11", d: "Mixed-media work and three walk-in rooms built around motherhood", dz: "以母职为题的综合媒材作品与三个可进入空间" }
+      { t: "Maria Yolanda Liebana: A Place to Be Held", s: "2026-09-15", e: "2026-12-11", d: "First solo museum show by Maria Yolanda Liebana, mixed-media work and three walk-in rooms built around motherhood", dz: "Maria Yolanda Liebana 的首个美术馆个展，以母职为题的综合媒材作品与三个可进入空间" }
     ] },
   { n: "Walsh Gallery", nz: "西顿霍尔大学沃尔什画廊", a: "400 South Orange Avenue, Walsh Library",
     h: "Mon–Fri 10–4 during the academic year", hz: "学期内周一–周五 10–16", p: "Free", pz: "免费",
@@ -1333,8 +1305,8 @@ CITIES.push({
     p: "General admission $10; seniors, teachers and students $8; free for Newark residents, members, active military and veterans",
     pz: "普通门票 $10；长者、教师与学生 $8；纽瓦克居民、会员、现役军人与退伍军人免费",
     u: "https://newarkmuseumart.org/learn/exhibitions/",
-    flag: "In Newark, NJ, about 25 minutes by NJ Transit from Penn Station; on-site parking is closed for construction and the planetarium is shut for maintenance until September 30, 2026",
-    flagz: "位于新泽西 Newark，从宾州车站乘 NJ Transit 约 25 分钟；馆内停车场因施工关闭，天文馆维护至 2026 年 9 月 30 日",
+    flag: "In Newark, NJ, about 25 minutes by NJ Transit from Penn Station; on-site parking remains closed due to ongoing construction around the museum",
+    flagz: "位于新泽西 Newark，从宾州车站乘 NJ Transit 约 25 分钟；因馆外持续施工，馆内停车场仍关闭",
     shows: [
       { t: "Animal Kingdom", e: "2026-12-31", d: "Animals across the collections, from painting to decorative arts", dz: "跨馆藏门类的动物主题陈列" },
       { t: "Liberty & Legacy", e: "2027-03-07", d: "American art and historical objects drawn from the museum’s own holdings", dz: "取自馆藏的美国艺术与历史文物" },
@@ -1409,14 +1381,6 @@ CITIES.push({
     flag: "In Montclair, NJ, about 35 minutes on NJ Transit from Penn Station",
     flagz: "位于新泽西州 Montclair，从 Penn Station 乘 NJ Transit 约 35 分钟",
     shows: [] },
-  { n: "Montclair State University Galleries", nz: "蒙特克莱尔州立大学美术馆（乔治·西格尔画廊）", a: "1 Normal Avenue",
-    h: "Mon–Thu 12–4", hz: "周一–周四 12–16", p: "Free", pz: "免费",
-    u: "https://inside.montclair.edu/departments/university-galleries", free: true,
-    flag: "On the Montclair State campus in NJ, about 45 minutes on NJ Transit to Montclair State University station",
-    flagz: "位于新泽西州蒙特克莱尔州立大学校园，乘 NJ Transit 至 Montclair State University 站约 45 分钟",
-    shows: [
-      { t: "A Place to be Held", s: "2026-09-15", e: "2026-12-11", d: "First solo museum show by Maria Yolanda Liebana, on motherhood as physical and spiritual ground", dz: "Maria Yolanda Liebana 的首个美术馆个展，以母职为身体与精神的场域" }
-    ] },
   { n: "Belskie Museum of Art & Science", nz: "贝尔斯基艺术与科学博物馆", a: "280 High Street",
     h: "Sat–Sun 2–4; opening receptions Sundays 1–4", hz: "周六–周日 14–16；开幕酒会 周日 13–16",
     p: "Not published on the site", pz: "官网未标明票价", u: "https://www.belskiemuseum.com/",
@@ -1581,7 +1545,6 @@ CITIES.push({
     h: "Mon–Sat 10–6", hz: "周一–周六 10–18", p: "Free", pz: "免费",
     u: "https://sva.edu/events/search/type/Exhibition", free: true,
     shows: [
-      { t: "HERE:", s: "2026-09-26", e: "2026-10-17", d: "Photographs by the MPS Digital Photography class; reception 25 September", dz: "数字摄影硕士班摄影作品，9 月 25 日开幕酒会" },
       { t: "BFA Photography and Video Exhibition 2026", s: "2026-10-23", e: "2026-11-14", d: "Annual undergraduate photography and video department show", dz: "本科摄影与影像系年度作品展" },
       { t: "MFA Illustration as Visual Essay Exhibition 2026", s: "2026-11-21", e: "2026-12-09", d: "Narrative and editorial illustration by graduate students", dz: "插画硕士生的叙事与编辑类插画" }
     ] },
@@ -1714,7 +1677,6 @@ CITIES.push({
     shows: [
       { t: "Homecoming: Chakaia Booker", s: "2026-05-11", e: "2027-04-30", d: "Outdoor sculpture by an artist who cuts and weaves discarded tyre rubber", dz: "以切割编织废轮胎橡胶制成的户外雕塑" },
       { t: "Artists Choose Artists: The Socrates Annual Fellowship Anniversary", s: "2026-06-01", e: "2028-04-09", d: "Anniversary edition of the park's annual fellowship exhibition, spread across the lawn", dz: "公园年度驻留展的周年特辑，作品散布草坪" },
-      { t: "Homecoming: John Morse", s: "2026-07-04", e: "2026-11-01", d: "Text-based public artworks installed around the park grounds", dz: "散布园区的文字类公共艺术作品" },
       { t: "Homecoming: Sanford Biggers", s: "2026-07-27", e: "2027-06-27", d: "Large outdoor sculpture drawing on quilt patterns and mask forms", dz: "取材拼布图案与面具造型的大型户外雕塑" },
       { t: "Ecologies of Care", s: "2026-09-19", e: "2026-11-15", d: "Group installation show about tending land, water and community on the waterfront", dz: "群展装置，关注滨水土地、水体与社区的照护" }
     ] },
@@ -1980,7 +1942,7 @@ CITIES.push({
     h: "Thu–Sat 12–6, or by appointment", hz: "周四–周六 12–18，也可预约", p: "Free", pz: "免费",
     u: "https://www.fieldprojectsgallery.com/past", free: true,
     shows: [
-      { t: "Re.tangle | Climate Disrupt", s: "2026-09-10", e: "2026-10-17", d: "Two-person show by Kiran Jandu and Anna Chapman, the gallery's 2026 climate fellowship artists", dz: "Kiran Jandu 与 Anna Chapman 双人展，二人为画廊 2026 年气候驻留获选者" }
+      { t: "Between Shape and Schema", s: "2026-10-29", e: "2026-12-05", d: "Painting, drawing, collage and shaped wood sculpture by three artists, curated by Lauren Hirshfield", dz: "三位艺术家的绘画、拼贴与异形木雕，由 Lauren Hirshfield 策展" }
     ] },
   { n: "Gallery 456 (Chinese American Arts Council)", nz: "456 画廊（美华艺术协会）", a: "456 Broadway, 3rd Floor",
     h: "Hours not published online; call ahead", hz: "官网未公布开放时间，建议先电话确认", p: "Free", pz: "免费",
@@ -2076,7 +2038,7 @@ CITIES.push({
     h: "Thu–Fri 4–7, Sat–Sun 12–6", hz: "周四–周五 16–19，周六–周日 12–18", p: "Free", pz: "免费",
     u: "https://440gallery.com/exhibitions/current", free: true,
     shows: [
-      { t: "Sophie Pickering and Hyunju Kim: \"Certainty of Repetition\"", s: "2026-10-15", e: "2026-11-15", d: "Stitching, sewing and handmade paper pulp on the border of craft and fine art", dz: "缝线与手工纸浆之作，游走于工艺与纯艺之间" }
+      { t: "22nd Annual Small Works Show", s: "2026-11-27", e: "2026-12-20", d: "National juried exhibition of small-scale works by artists across the country", dz: "全国艺术家参与的小尺幅作品评选联展" }
     ] },
   { n: "Triangle Arts Association", nz: "三角艺术协会", a: "20 Jay Street, Suite 318",
     h: "No regular gallery hours; open for open studios and announced events",
@@ -2135,7 +2097,9 @@ CITIES.push({
       { t: "For the Win: Objects of Sports Excellence", d: "Seventy objects of athletic greatness from more than fifteen sports", dz: "来自十五项以上运动的七十件体育珍品" },
       { t: "Invisible Worlds", eText: "Long-term", eTextz: "长期", d: "A 360-degree immersive room in the Gilder Center; extra ticket needed", dz: "吉尔德中心的 360 度沉浸空间，需另购票" },
       { t: "Encounters in the Milky Way", eText: "Long-term", eTextz: "长期", d: "The Hayden Planetarium space show on worlds in our solar system", dz: "海登天文馆太空秀，讲述太阳系中的各个天体" },
-      { t: "Davis Family Butterfly Vivarium", eText: "Permanent", eTextz: "常设", d: "A year-round walk-through gallery with about eighty butterfly species", dz: "全年开放的步入式蝴蝶馆，约八十个品种" }
+      { t: "Davis Family Butterfly Vivarium", eText: "Permanent", eTextz: "常设", d: "A year-round walk-through gallery with about eighty butterfly species", dz: "全年开放的步入式蝴蝶馆，约八十个品种" },
+      { t: "Fossils of the Flaming Cliffs", s: "2026-05-18", e: "2027-01-03", d: "The Museum's historic Gobi Desert fossil excavations, told through specimens from the expeditions", dz: "展示戈壁沙漠考察所得的化石标本与历史" },
+      { t: "Monumental: The 3 WatchMen and Other Works by James Hart", sText: "Opened November 20", sTextz: "11 月 20 日开幕", d: "A monumental carved pole by Northwest Coast artist James Hart, with related works", dz: "西北海岸艺术家詹姆斯·哈特的大型雕刻立柱及相关作品" }
     ] },
   { n: "New York Hall of Science", nz: "纽约科学馆", a: "47-01 111th Street",
     h: "Tue–Sun 10–5, last entry 4", hz: "周二–周日 10–17，最晚入场 16:00",
@@ -2210,10 +2174,6 @@ CITIES.push({
     pz: "全园通票 平日 成人 $35、老年人/学生 $31、儿童 $15；周末 $39/$35/$17；2 岁以下免费；纽约市居民户外通票 $15，周三纽约市居民免费",
     u: "https://www.nybg.org/whats-on/",
     shows: [
-      { t: "Flower Power", s: "2026-05-23", e: "2026-10-18", d: "A garden-wide flower show with 1960s-inspired outdoor installations", dz: "全园花展，配以 1960 年代主题户外装置" },
-      { t: "Art & Photography of the '60s", e: "2026-10-18", d: "Warhol's Flowers with prints, photographs and fashion of the 1960s", dz: "沃霍尔《花》及 1960 年代版画、摄影与时装" },
-      { t: "Growing America", s: "2026-07-04", e: "2026-10-18", d: "A Mertz Library show on plants and the making of the United States", dz: "梅尔茨图书馆展览：植物与美国的形成" },
-      { t: "Before New York: A Traveling Pop-Up Exhibition", s: "2026-04-25", e: "2026-11-15", d: "A pop-up on the landscape Henry Hudson met in 1609, touring city sites", dz: "巡回快闪展，重现 1609 年哈德逊所见的自然景观" },
       { t: "Holiday Train Show", s: "2026-11-14", e: "2027-01-10", d: "Model trains running past New York landmarks built from bark and seeds", dz: "模型火车穿行于树皮与种子制成的纽约地标之间" }
     ] },
   { n: "Brooklyn Botanic Garden", nz: "布鲁克林植物园", a: "990 Washington Avenue",
@@ -2239,7 +2199,6 @@ CITIES.push({
     u: "https://www.wavehill.org/discover/arts/exhibitions",
     shows: [
       { t: "Dots and Loops: Jen Chen-su Huang, Rita Maas, and Audra Wolowiec", s: "2026-07-21", e: "2027-01-03", d: "A three-artist show of contemporary work made for Wave Hill's garden setting", dz: "三位艺术家的当代艺术联展，为园景语境创作" },
-      { t: "Noormah Jamal: Blooms", s: "2026-08-04", e: "2026-10-18", d: "A solo project by artist Noormah Jamal in the garden's exhibition spaces", dz: "艺术家 Noormah Jamal 在园区展厅的个人项目" },
       { t: "Angel Nevarez & Valerie Tevere: As far as the ear can hear", s: "2026-08-29", e: "2026-11-29", d: "A duo project by Nevarez and Tevere, artists who work with sound and listening", dz: "以声音与聆听为媒介的双人艺术家项目" },
       { t: "Melanie Brewster: A Metaphysical Quest for the Deepest Backbend", s: "2026-10-17", e: "2026-11-29", d: "An upcoming solo project by artist Melanie Brewster", dz: "艺术家 Melanie Brewster 即将开幕的个人项目" }
     ] },
@@ -2442,9 +2401,7 @@ CITIES.push({
     pz: "成人 $24，长者/教师/现役军人 $19，学生 $13，5–13 岁 $6；5 岁以下免费；周五 17:00–20:00 随意付费",
     u: "https://www.nyhistory.org/exhibitions",
     shows: [
-      { t: "Revolutionary Women", s: "2026-05-29", e: "2026-10-25", d: "How the Revolutionary War changed New York's women, and how they changed it", dz: "独立战争如何改变纽约女性，女性又如何影响战局" },
       { t: "Democracy Matters", s: "2026-06-18", e: "2026-11-29", d: "Art, artifacts and documents on the American ideals of liberty and equality", dz: "以艺术品与文献探讨自由与平等的美国理想" },
-      { t: "Remembering September 11, 2001: 25 Years Later", s: "2026-08-24", e: "2026-10-25", d: "A small first-floor treasures case marking the 25th anniversary of the attacks", dz: "一楼小型展柜，纪念九一一事件 25 周年" },
       { t: "Art of the Street: Selections from the Elie and Sarah Hirschfeld Collection", s: "2026-08-28", e: "2027-01-17", d: "Works inspired by New York streets, from subway walls to tenement halls", dz: "受纽约街头启发的作品，从地铁车厢到廉租公寓" },
       { t: "Irish Literature: History & Myth Since 1798", s: "2026-09-18", e: "2027-01-17", d: "Irish writing since 1798 and its role in politics and national myth", dz: "1798 年以来的爱尔兰文学及其政治与神话角色" },
       { t: "You Should Be Dancing: New York, 1976 and Beyond", s: "2026-10-02", e: "2027-04-04", d: "The creative and celebratory city that grew out of New York's 1970s crisis", dz: "1970 年代危机中的纽约创造力与狂欢文化" },
@@ -2599,6 +2556,8 @@ CITIES.push({
     p: "Adults $15, seniors and students $10; free under 12; free admission last Thursday of the month 6–9",
     pz: "成人 $15，长者与学生 $10；12 岁以下免费；每月最后一个周四 18:00–21:00 免费",
     u: "https://www.theukrainianmuseum.org/museum-exhibitions/",
+    flag: "Closed for renovations from November 8, 2026 to early 2027; the museum reopens with Pedagogies of War",
+    flagz: "因整修于 2026 年 11 月 8 日至 2027 年初闭馆；重新开放时将推出《战争教学法》展",
     shows: [
       { t: "The Ground Shifts Beneath Our Feet | Zhanna Kadyrova", s: "2026-06-20", e: "2026-11-08", d: "Sculpture and installation by the Ukrainian artist Zhanna Kadyrova", dz: "乌克兰艺术家扎娜·卡德罗娃的雕塑与装置个展" },
       { t: "A Living Canvas: The Ukrainian Museum At 50", s: "2026-05-17", e: "2026-11-08", d: "Fiftieth-anniversary show drawn from the museum's own collection", dz: "建馆五十周年，馆藏精选展" },
@@ -2633,7 +2592,7 @@ CITIES.push({
     h: "Mon–Fri 10–6, Sat 10–4, closed Sundays", hz: "周一–周五 10–18，周六 10–16；周日闭馆", p: "Free",
     pz: "免费", u: "https://www.bklynlibrary.org/cbh/projects/exhibitions", free: true,
     shows: [
-      { t: "The Battle of Brooklyn: Fought and Remembered", s: "2026-02-05", e: "2026-12-31", d: "The 1776 battle and the ways Brooklyn has remembered it ever since", dz: "1776 年布鲁克林战役，以及后世如何纪念它" },
+      { t: "The Battle of Brooklyn: Fought and Remembered", s: "2026-02-05", e: "2026-12-30", d: "The 1776 battle and the ways Brooklyn has remembered it ever since", dz: "1776 年布鲁克林战役，以及后世如何纪念它" },
       { t: "Centering Collections: Recent Work at CBH", s: "2026-07-06", e: "2027-02-05", d: "Recent acquisitions and newly processed material from the center's archives", dz: "中心近期入藏与新整理的档案材料" }
     ] },
   { n: "Jackie Robinson Museum", nz: "杰基·罗宾逊博物馆", a: "75 Varick Street",
@@ -2868,8 +2827,7 @@ CITIES.push({
     h: "Tue–Sun 11–5", hz: "周二–周日 11–17", p: "Free", pz: "免费",
     u: "https://www.brooklynnavyyard.org/events-exhibitions/", free: true,
     shows: [
-      { t: "Brooklyn Navy Yard: Past, Present & Future", eText: "Permanent", eTextz: "常设", d: "Three floors on the Yard from 1801 to today's industrial tenants, with artifacts", dz: "三层展陈，讲述造船厂自 1801 年至今的历史与现今产业，含实物展品" },
-      { t: "Public Art Along Flushing Avenue", s: "2026-06-04", e: "2026-11-01", d: "Three outdoor installations, including one shown at Building 92", dz: "三件户外装置，其中一件设于 92 号楼" }
+      { t: "Brooklyn Navy Yard: Past, Present & Future", eText: "Permanent", eTextz: "常设", d: "Three floors on the Yard from 1801 to today's industrial tenants, with artifacts", dz: "三层展陈，讲述造船厂自 1801 年至今的历史与现今产业，含实物展品" }
     ] },
   { n: "Morbid Anatomy", nz: "病态解剖（Morbid Anatomy）", a: "254 36th Street, Building 2, Room C251",
     h: "Most weekends; check the events page for the specific dates", hz: "多数周末开放；具体日期见官网活动页面",
@@ -3560,9 +3518,7 @@ CITIES.push({
   { n: "Poets House", nz: "诗人之家", a: "10 River Terrace",
     h: "Tue–Fri 11–7, Sat 11–6", hz: "周二–周五 11–19，周六 11–18", p: "Free", pz: "免费",
     u: "https://poetshouse.org/programs-events/exhibitions/", free: true,
-    shows: [
-      { t: "Pierre Joris Notebooks", s: "2026-07-14", e: "2026-10-31", d: "Working notebooks of the poet and Celan translator Pierre Joris, in the entrance vitrines", dz: "诗人兼策兰译者 Pierre Joris 的创作笔记本陈列" }
-    ] },
+    shows: [] },
   { n: "NYC Municipal Archives (Department of Records and Information Services)", nz: "纽约市档案馆（记录与信息服务局）", a: "31 Chambers Street",
     h: "Mon–Fri 9:30–4:30", hz: "周一–周五 9:30–16:30", p: "Free", pz: "免费",
     u: "https://www.nyc.gov/site/records/exhibits-education/exhibits.page", free: true,
