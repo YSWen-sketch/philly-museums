@@ -1110,7 +1110,7 @@ CITIES.push({
     shows: [] },
   { n: "Hofstra University Museum of Art", nz: "霍夫斯特拉大学艺术博物馆", a: "112 Hofstra University, Emily Lowe Hall",
     h: "Tue–Fri 11–4, Sat–Sun 12–4; closed weekends in summer", hz: "周二–周五 11–16，周六–周日 12–16；夏季周末闭馆",
-    p: "Free", pz: "免费", u: "https://www.hofstra.edu/museum/exhibitions.html", free: true,
+    p: "Free", pz: "免费", u: "https://www.hofstra.edu/about/museum/exhibitions/", free: true,
     flag: "In Hempstead, about 45 minutes by LIRR from Penn Station",
     flagz: "位于 Hempstead，从宾州车站乘 LIRR 约 45 分钟",
     shows: [
@@ -1821,7 +1821,7 @@ CITIES.push({
     ] },
   { n: "The Interchurch Center Galleries", nz: "跨教会中心展厅", a: "475 Riverside Drive",
     h: "Mon–Fri 9–5", hz: "周一–周五 9–17", p: "Free", pz: "免费",
-    u: "https://www.interchurch-center.org/arts-and-music", free: true,
+    u: "https://www.interchurch-center.org/arts", free: true,
     flag: "Gallery entrance is round the corner at 61 Claremont Avenue",
     flagz: "展厅入口在拐角的 61 Claremont Avenue",
     shows: [
@@ -2062,7 +2062,7 @@ CITIES.push({
     shows: [] },
   { n: "Open Source Gallery", nz: "开源画廊", a: "306 17th Street",
     h: "Thu–Fri 4–6, Sat–Sun 2–6; appointments on request", hz: "周四–周五 16–18，周六–周日 14–18；可预约参观",
-    p: "Free", pz: "免费", u: "https://open-source-gallery.org/exhibitions/", free: true,
+    p: "Free", pz: "免费", u: "https://open-source-gallery.org/exhibitions-opencall/", free: true,
     shows: [] },
   { n: "Ortega y Gasset Projects", nz: "奥尔特加·伊·加塞特计划空间", a: "363 3rd Avenue",
     h: "Sat–Sun 1–6", hz: "周六–周日 13–18", p: "Free", pz: "免费",
@@ -2246,7 +2246,7 @@ CITIES.push({
   { n: "Bronx Children's Museum", nz: "布朗克斯儿童博物馆", a: "725 Exterior Street",
     h: "Tue–Fri 10–1; Sat 10–1 and 2–5", hz: "周二–周五 10–13；周六 10–13、14–17",
     p: "Adults $14, children $8, seniors $10; under 1 free; advance booking recommended",
-    pz: "成人 $14，儿童 $8，长者 $10；1 岁以下免费；建议提前订票", u: "https://www.bxcm.org/exhibits1",
+    pz: "成人 $14，儿童 $8，长者 $10；1 岁以下免费；建议提前订票", u: "https://www.bxcm.org/exhibits",
     flag: "Closed for maintenance and staff training 8–21 September; reopens Tuesday 22 September",
     flagz: "9 月 8–21 日因维护与员工培训闭馆，9 月 22 日（周二）重新开放",
     shows: [
@@ -2295,7 +2295,7 @@ CITIES.push({
     h: "From September 26: Tue–Fri 10–4, Sat–Sun 10–5; open select Mondays and school holidays",
     hz: "9 月 26 日起：周二–周五 10–16，周六–周日 10–17；部分周一及学校假期开放",
     p: "General admission $20; 65 and up $18; under one year and members free",
-    pz: "普通票 $20；65 岁以上 $18；未满 1 岁及会员免费", u: "https://www.licm.org/exhibits/",
+    pz: "普通票 $20；65 岁以上 $18；未满 1 岁及会员免费", u: "https://www.licm.org/current-exhibits/",
     flag: "In Garden City, about 45 minutes by LIRR from Penn Station to Mineola plus a short ride; closed for Fall Fix-Up, reopening Saturday, September 26, 2026",
     flagz: "位于 Garden City，自宾州车站乘长岛铁路约 45 分钟至 Mineola 再换乘；因秋季维护闭馆，2026 年 9 月 26 日（周六）重开",
     shows: [
@@ -2375,7 +2375,7 @@ CITIES.push({
     h: "Daily 10–5", hz: "每日 10–17",
     p: "Adults $5, seniors 65+ and students $4; free under 6, active military and members; free for Staten Island residents on the first Friday of the month",
     pz: "成人 $5，65 岁以上长者及学生 $4；6 岁以下、现役军人及会员免费；斯塔滕岛居民每月首个周五免费",
-    u: "https://snug-harbor.org/gardens/new-york-chinese-scholars-garden/",
+    u: "https://snug-harbor.org/event/new-york-chinese-scholars-garden-tour/",
     flag: "Chapel Road on the Snug Harbor campus is partly closed weekdays 7am–3:30pm through mid-2027; the surrounding grounds are free but the walled garden is ticketed",
     flagz: "Snug Harbor 园区 Chapel Road 工作日 7:00–15:30 部分封闭，将持续至 2027 年年中；园区外围免费，但围墙内的学者园需购票",
     shows: [] },
@@ -2409,7 +2409,7 @@ CITIES.push({
   { n: "Prospect Park Audubon Center at the Boathouse", nz: "展望公园奥杜邦中心（船屋）", a: "Prospect Park Boathouse, Lincoln Road & Ocean Avenue",
     h: "Sat–Sun 10–1; closed for the season after the last weekend in November",
     hz: "周六–周日 10–13；11 月最后一个周末后休季闭馆", p: "Free", pz: "免费",
-    u: "https://prospectpark.org/visit-the-park/places-to-go/audubon-center/", free: true,
+    u: "https://www.prospectpark.org/visit-the-park/places-to-go/audubon-center/", free: true,
     flag: "The Lincoln Road entrance is closed for reconstruction; use the detour entrance about three minutes south",
     flagz: "Lincoln Road 入口正在重建关闭，请改走南侧步行约 3 分钟的临时入口",
     shows: [] },
@@ -2931,7 +2931,7 @@ CITIES.push({
     shows: [] },
   { n: "Czech Center New York", nz: "纽约捷克中心", a: "321 East 73rd Street",
     h: "Gallery Mon–Thu 10–5", hz: "画廊周一–周四 10–17", p: "Free", pz: "免费",
-    u: "https://new-york.czechcentres.cz/en/program", free: true,
+    u: "https://new-york.czechcentres.gov.cz/en/program", free: true,
     shows: [
       { t: "Visit Czechoslovakia! The Stories of Czech and Slovak Travel Posters", s: "2026-09-18", e: "2026-11-06", d: "Original Czech and Slovak travel posters from Nicholas D. Lowry's collection", dz: "洛瑞收藏的捷克与斯洛伐克原版旅游海报" }
     ] },
@@ -3064,7 +3064,7 @@ CITIES.push({
     h: "Mon and Thu 11–2 year round; first Saturday of the month 2–4, September through June",
     hz: "全年周一与周四 11–14；9 月至次年 6 月每月第一个周六 14–16",
     p: "No admission price is published; the cottage is run by volunteers and supported by membership",
-    pz: "官网未公布门票价格；小屋由志愿者运营，靠会员制支持", u: "https://www.hastingshistoricalsociety.org/",
+    pz: "官网未公布门票价格；小屋由志愿者运营，靠会员制支持", u: "https://hastingshistoricalsociety.org/",
     flag: "In Hastings-on-Hudson, about 40 minutes on the Metro-North Hudson Line from Grand Central; the society is at the Observatory Cottage, 407 Broadway",
     flagz: "位于 Hastings-on-Hudson，从中央车站乘 Metro-North 哈德逊线约 40 分钟；地址为 407 Broadway 的 Observatory Cottage",
     shows: [
@@ -3163,7 +3163,7 @@ CITIES.push({
   { n: "Joysetta & Julius Pearse African American Museum of Nassau County", nz: "拿骚县乔伊塞塔与朱利叶斯·皮尔斯非裔美国人博物馆", a: "110 North Franklin Street",
     h: "Tue–Fri 12–8, Sat 10–5; Monday by appointment; closed Sundays",
     hz: "周二–周五 12–20，周六 10–17；周一需预约；周日闭馆", p: "Admission $5", pz: "门票 $5",
-    u: "https://www.nassaucountyny.gov/2934/African-American-Museum-and-Center-for-A",
+    u: "https://www.nassaucountyny.gov/2934/Joysetta-and-Julius-Pearse-African-Ameri",
     flag: "In Hempstead, about 45 minutes by LIRR from Penn Station",
     flagz: "位于 Hempstead，自宾州车站乘长岛铁路约 45 分钟",
     shows: [] },
@@ -3861,7 +3861,7 @@ CITIES.push({
     h: "Sat 10–4, Sun 1–5; weekdays by appointment", hz: "周六 10–16，周日 13–17；平日需预约",
     p: "Suggested donation: adults $5, children and seniors $3; no one turned away; free with NYPL/BPL/QPL Culture Pass",
     pz: "建议捐赠：成人 $5，儿童与老人 $3；不拒绝任何访客；持纽约公共图书馆 Culture Pass 免费",
-    u: "https://bronxhistoricalsociety.org/poe-cottage",
+    u: "https://poecottage.org/",
     shows: [
       { t: "Edgar Allan Poe at Fordham", eText: "Permanent", eTextz: "常设", d: "Multimedia display on Poe's 1846–1849 years here, when he wrote 'Annabel Lee'", dz: "多媒体展示坡 1846–1849 年在此居住并写作《安娜贝尔·丽》的岁月" }
     ] },
@@ -3982,7 +3982,7 @@ CITIES.push({
     hz: "园区每日日出至日落开放；纽约中国学者花园周二–周日 10:00–17:00，最晚入场 16:30",
     p: "Grounds free; $5 for the New York Chinese Scholar's Garden or the Newhouse Center; $20 Discovery Pass covers those plus the Staten Island Museum and the Noble Maritime Collection",
     pz: "园区免费；纽约中国学者花园或 Newhouse 当代艺术中心各 $5；$20 通票另含史坦顿岛博物馆与诺布尔航海艺术收藏馆",
-    u: "https://snug-harbor.org/visit/", free: true,
+    u: "https://snug-harbor.org/visit/hours-admissions/", free: true,
     shows: [] },
   { n: "Philipse Manor Hall State Historic Site", nz: "菲利普斯庄园宅邸州立历史遗址", a: "29 Warburton Avenue",
     h: "Wed–Sun 10–5, closed Mon–Tue", hz: "周三–周日 10–17；周一、周二闭馆",
