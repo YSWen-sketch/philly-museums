@@ -35,9 +35,6 @@ CITIES.push({
     p: "Adults $30; free under 18; pay what you wish on the first Sunday of the month and Fridays after 5",
     pz: "成人 $30；18 岁以下免费；每月首个周日及周五 17:00 后随意付费", u: "https://www.philamuseum.org/exhibitions",
     shows: [
-      { t: "Workshop of the World: Arts and Crafts in Philadelphia", s: "2026-07-12", e: "2026-10-11", d: "150 years of Philadelphia's Arts and Crafts movement, with furniture, textiles, metalwork and ceramics on view.", dz: "费城工艺美术运动 150 年，含家具、织物、金工与陶瓷" },
-      { t: "Van Gogh's Sunflowers: A Symphony in Blue and Yellow", s: "2026-06-06", e: "2026-10-11", d: "The 1888 and 1889 versions of Van Gogh's Sunflowers shown together for a rare side-by-side comparison.", dz: "1888 与 1889 两版《向日葵》罕见同场对照展出" },
-      { t: "Americana: Photographs 1850–1950", s: "2026-07-23", e: "2026-11-01", d: "A century of American photography, from daguerreotypes and tintypes to stereographs and postcards.", dz: "百年美国摄影：银版、锡版、立体照片与明信片" },
       { t: "New Eyes: American Landscape Drawings", s: "2026-06-06", eText: "Through November", eTextz: "至 11 月", d: "American landscape drawings tracing changing artistic views of nature and the land over time.", dz: "美国风景素描中自然观念的变迁" },
       { t: "A Nation of Artists", s: "2026-04-12", e: "2027-07-05", d: "Three centuries of American art co-presented with PAFA, marking the nation's 250th anniversary.", dz: "与 PAFA 联合展出，三百年美国艺术，纪念建国 250 周年" },
       { t: "Marcel Duchamp", s: "2026-10-10", e: "2027-01-31", d: "First major US Duchamp retrospective in 50+ years, about 300 works including Fountain and Nude Descending a Staircase.", dz: "50 余年来美国最大杜尚回顾展，约 300 件作品，含《泉》与《下楼梯的裸女》" },
@@ -54,7 +51,6 @@ CITIES.push({
     p: "Adults $30, college students $5; includes special exhibitions, valid two days",
     pz: "成人 $30，大学生 $5；票含特展，两天内有效", u: "https://www.barnesfoundation.org/whats-on/exhibitions",
     shows: [
-      { t: "Just Us", e: "2026-10-12", d: "Work by incarcerated artists at SCI Phoenix and Mural Arts' Rec Crew youth program.", dz: "SCI Phoenix 监狱艺术家与 Mural Arts 青年项目 Rec Crew 作品" },
       { t: "Sky Hopinka: Red Metal Dust", e: "2027-01-18", d: "Eleven new installation works by the filmmaker-artist exploring Indigenous language and landscape.", dz: "影像艺术家新作，11 件装置，探讨原住民语言与土地" },
       { t: "Education & Empowerment, Vol. Two: 1927–1952", e: "2027-01-25", d: "Archival exhibition on students whose education the Barnes Foundation's scholarship program supported.", dz: "巴恩斯奖学金学生档案展" },
       { t: "Noguchi to Asawa: Designing Postwar America", s: "2026-09-20", e: "2027-01-10", d: "Postwar sculpture and design by two generations of Japanese American artists, tied to wartime incarceration history.", dz: "两代日裔美国艺术家的战后雕塑与设计，涉及拘禁史" }
@@ -69,7 +65,6 @@ CITIES.push({
       { t: "Kati Gegenheimer: We've Only Just Begun", e: "2026-12-31", d: "Contemporary work by Kati Gegenheimer on view in PAFA's Morris Gallery.", dz: "Morris Gallery 展出的当代新作" },
       { t: "Fred Wilson: THE MASTER PLAN…", e: "2027-04-04", d: "Twenty-two photogravures by Fred Wilson built from architectural floor plans, in the Works on Paper Gallery.", dz: "22 件照相凹版作品，取材建筑平面图" },
       { t: "Proof Testing: PrintLab Residency at Brandywine", s: "2026-06-18", e: "2027-02-15", d: "Prints made during a PrintLab residency at Brandywine, exploring experimental printmaking techniques.", dz: "Brandywine PrintLab 驻地项目实验版画" },
-      { t: "In This Community: Arnab Gan Choudhury", s: "2026-08-06", e: "2026-10-12", d: "Work by Arnab Gan Choudhury on view in the School of Fine Arts Gallery.", dz: "School of Fine Arts Gallery 展出的个人作品" },
       { t: "In This Academy / Cast Collection", s: "2026-06-25", e: "2027-04-26", d: "A collection display pairing PAFA's permanent-collection holdings with its historic plaster cast collection.", dz: "馆藏作品与历史石膏像藏品并置展示" }
     ] },
   { n: "ICA (Institute of Contemporary Art, Penn)", nz: "宾大当代艺术研究所", a: "118 S 36th St",
@@ -85,7 +80,6 @@ CITIES.push({
     h: "Wed–Fri 12–6, Sat–Sun 12–5", hz: "周三–五 12–18，周六日 12–17", p: "Free, $10 donation suggested",
     pz: "免费，建议捐赠 $10", u: "https://fabricworkshopandmuseum.org/exhibitions/current/", free: true,
     shows: [
-      { t: "Jesse Krimes: Elegy Quilts", s: "2026-05-01", e: "2026-11-01", d: "Quilts made from incarcerated people's clothing, meditating on memory and home; debuts the collaborative quilt Riverside.", dz: "以受刑者衣物制成的拼布，首展合作作品《Riverside》" },
       { t: "You Stretched Diagonally Across It: Contemporary Tapestry", s: "2026-07-16", e: "2027-01-03", d: "Group exhibition of contemporary tapestry and fiber-based installation works by multiple artists.", dz: "多位艺术家的当代挂毯与纤维装置联展" }
     ] },
   { n: "Woodmere Art Museum", nz: "伍德米尔美术馆", a: "9201 Germantown Ave (Chestnut Hill)",
@@ -119,15 +113,12 @@ CITIES.push({
     h: "Mon–Fri 11–5:30, Sat–Sun 11–5", hz: "周一–五 11–17:30，周六日 11–17", p: "Free", pz: "免费",
     u: "https://www.theclaystudio.org/exhibitions", free: true,
     shows: [
-      { t: "Operation Mud", s: "2026-09-10", e: "2026-10-31", d: "First-year ceramics work from a studio workshop and residency program for military veterans.", dz: "退伍军人陶艺工作坊与驻留项目首年作品" },
       { t: "Small Favors 2026", s: "2026-10-08", e: "2026-12-31", d: "20th-anniversary edition of the studio's miniature-works show, roughly 400 pieces from juried and invited artists.", dz: "第 20 届微型作品展，评选与邀请作者约 400 件" }
     ] },
   { n: "Museum for Art in Wood", nz: "木艺美术馆", a: "141 N 3rd St",
     h: "Wed–Sun 12–5", hz: "周三–周日 12–17", p: "Free", pz: "免费",
     u: "https://museumforartinwood.org/exhibitions/", free: true,
     shows: [
-      { t: "Out of Place: Windgate Residency 2026", s: "2026-08-07", e: "2026-10-25", d: "Six international artist fellows from a two-month wood-art residency, on migration and belonging.", dz: "六位国际驻地艺术家谈迁徙与归属" },
-      { t: "A Room of Their Own", s: "2026-05-01", e: "2026-10-18", d: "Carved still-life sculpture examining the creative interior and the spaces where artists work.", dz: "木雕静物，探讨创作者的内心世界与工作空间" },
       { t: "Donna Dodson: Match of the Matriarchs", s: "2026-11-06", e: "2027-03-21", d: "An interactive, life-size wood-carved chess set of 32 pieces by sculptor Donna Dodson.", dz: "32 件真人尺寸木雕棋子的互动装置" }
     ] },
   { n: "Arthur Ross Gallery (Penn)", nz: "宾大阿瑟·罗斯画廊", a: "220 S 34th St, inside the Fisher Fine Arts Library",
@@ -178,7 +169,6 @@ CITIES.push({
     h: "Wed–Sat 12–6; other times by appointment", hz: "周三–周六 12–18；其他时间需预约", p: "Free", pz: "免费",
     u: "https://www.inliquid.org/programming/inliquid-gallery", free: true,
     shows: [
-      { t: "No Other Place to Go", s: "2026-09-04", e: "2026-10-17", d: "Five photographers on climate change, curated by Katie Tackman for the 20/20 Photo Festival", dz: "五位摄影师以影像记录气候变化，塔克曼策展，与 20/20 摄影节同期" },
       { t: "Let’s begin in the middle", s: "2026-10-23", e: "2026-11-28", d: "Seven fiber artists using quilts, embroidery and upcycled denim to carry memory and family history", dz: "七位纤维艺术家以拼布、刺绣与再造牛仔布承载记忆与家族史" }
     ] },
   { n: "Icebox Project Space", nz: "冰库项目空间", a: "1400 North American Street",
@@ -212,7 +202,6 @@ CITIES.push({
     h: "Thu–Sat 11–5; Tue–Wed by appointment; closed Sun–Mon", hz: "周四–周六 11–17；周二、周三需预约；周日、周一闭馆",
     p: "Free", pz: "免费", u: "https://www.twelvegatesarts.org/gallery-exhibitions", free: true,
     shows: [
-      { t: "Nihad Dukhan - Unbroken Lineages I", s: "2026-10-02", e: "2026-10-15", d: "Islamic calligraphy by master calligrapher Nihad Dukhan, from classical forms to contemporary work", dz: "书法大师 Nihad Dukhan 的伊斯兰书法，从古典写法到当代创作" },
       { t: "Extended Constellations", s: "2026-10-30", e: "2027-01-16", d: "Group exhibition of multiple artists, including Carrie Mae Weems.", dz: "群展，参展艺术家包括 Carrie Mae Weems" }
     ] },
   { n: "Leonard Pearlstein Gallery, Drexel University", nz: "德雷塞尔大学伦纳德·珀尔斯坦画廊", a: "3401 Filbert Street, URBN Annex",
@@ -249,7 +238,6 @@ CITIES.push({
     flag: "In Swarthmore, about 25 minutes southwest of Center City on SEPTA's Media/Wawa line",
     flagz: "位于 Swarthmore，乘 SEPTA Media/Wawa 线距市中心约 25 分钟",
     shows: [
-      { t: "The Black West in Color", s: "2026-09-03", e: "2026-10-11", d: "Contemporary artists on Black Western heritage, identity, representation and memory in America", dz: "当代艺术家呈现美国黑人西部传统、身份与记忆" },
       { t: "Beneath the elm tree's shade: Landscapes from the Swarthmore College Art Collection", s: "2026-10-18", e: "2026-12-13", d: "More than twenty landscape paintings from the college collection, many recently conserved", dz: "学院藏品中二十余幅风景画，多件近期完成修复" }
     ] },
   { n: "Villanova University Art Gallery", nz: "维拉诺瓦大学艺术画廊", a: "800 East Lancaster Avenue, Connelly Center, 2nd Floor",
@@ -281,7 +269,6 @@ CITIES.push({
     flag: "On-site parking is limited by I-95 CAP construction; walking, biking the Delaware River Trail, transit or rideshare are easier",
     flagz: "因 I-95 CAP 施工，现场停车受限；建议步行、骑行 Delaware River Trail、搭公共交通或网约车",
     shows: [
-      { t: "Paul Ramírez Jonas' Let Freedom Ring", s: "2026-06-04", e: "2026-11-01", d: "A bell tower plays a patriotic anthem and stops; visitors ring the last note themselves", dz: "钟塔奏爱国歌曲却停在最后一音，由观众亲手敲响" },
       { t: "Proximity: A Street Photography Exhibition at Cherry Street Pier", sText: "Opens October 2", sTextz: "10 月 2 日开幕", eText: "Through November 1", eTextz: "至 11 月 1 日", d: "Street photography shown in the pier's public hall", dz: "码头公共大厅内的街头摄影展" }
     ] },
   { n: "Al-Bustan Seeds of Culture", nz: "阿尔布斯坦文化之种", a: "310 West Master Street, Unit 2",
@@ -322,10 +309,7 @@ CITIES.push({
     pz: "免费", u: "https://abingtonartcenter.org/gallery/exhibitions/", free: true,
     flag: "In Jenkintown, about 25 minutes north of Center City (Jenkintown-Wyncote on SEPTA's Lansdale/Doylestown line); the grounds close periodically for private events",
     flagz: "位于 Jenkintown，距市中心约 25 分钟（SEPTA Lansdale/Doylestown 线 Jenkintown-Wyncote 站）；园区偶因私人活动关闭",
-    shows: [
-      { t: "Faculty, Staff, and Member Show", s: "2026-09-10", e: "2026-10-19", d: "Jewelry, painting, drawing, printmaking and ceramics by the centre's teachers, staff and members", dz: "中心教师、员工与会员的首饰、绘画、素描、版画与陶艺" },
-      { t: "Art Behind Bars", s: "2026-09-10", e: "2026-10-19", d: "Work by four men made while incarcerated at a federal penitentiary in Terre Haute, Indiana", dz: "四名在印第安纳州联邦监狱服刑者的狱中创作" }
-    ] },
+    shows: [] },
   { n: "Glencairn Museum", nz: "格伦凯恩博物馆", a: "1001 Cathedral Road",
     h: "Tue–Sun 1–4:30, closed Mondays except during the Christmas season",
     hz: "周二–周日 13:00–16:30，周一闭馆，圣诞季除外",
@@ -357,9 +341,7 @@ CITIES.push({
   { n: "Allens Lane Art Center", nz: "艾伦巷艺术中心", a: "601 West Allens Lane",
     h: "Gallery Mon–Thu 10–5", hz: "画廊周一–周四 10–17", p: "Free", pz: "免费",
     u: "https://allenslane.org/exhibitions/", free: true,
-    shows: [
-      { t: "In Community", s: "2026-09-05", e: "2026-10-10", d: "Eleven artists of the Joined Hands Artists Collective in watercolour, fibre, collage, ceramics and photography", dz: "Joined Hands 艺术家团体十一人联展，涵盖水彩、纤维、拼贴、陶艺与摄影" }
-    ] },
+    shows: [] },
   { n: "Philadelphia Museum of Jewish Art", nz: "费城犹太艺术博物馆", a: "615 North Broad Street",
     h: "By arrangement during Rodeph Shalom office hours, Mon–Fri 8:30–5",
     hz: "须事先联系，于 Rodeph Shalom 办公时间周一–周五 8:30–17 参观", p: "Free", pz: "免费",
@@ -381,7 +363,6 @@ CITIES.push({
     flag: "Small club gallery — hours follow the workshop schedule, so call before visiting",
     flagz: "小型俱乐部画廊，开放时间随工作坊安排而变，前往前请先致电",
     shows: [
-      { t: "Dare To Be Dada, In the Vitrine at the Plastic Club", s: "2026-09-01", e: "2026-10-29", d: "Rolling Dada-inspired show in the club's street vitrine, with work added through the run", dz: "俱乐部临街展柜中的达达风格滚动展，展期内持续加入新作" },
       { t: "American Color Print Society 86th Annual Fall Exhibition", s: "2026-11-01", e: "2026-11-25", d: "Juried fine-art print exhibition hosted at the club, open to members and non-member print submissions", dz: "美国彩色版画协会第 86 届秋季评选展" }
     ] },
   { n: "Temple Judea Museum", nz: "犹大圣殿博物馆", a: "8339 Old York Road",
@@ -406,8 +387,6 @@ CITIES.push({
     pz: "免费", u: "https://communityartscenter.org/art-exhibition/", free: true,
     flag: "In Wallingford, about 30 minutes from Center City", flagz: "位于 Wallingford，距市中心约 30 分钟",
     shows: [
-      { t: "Along the Schuylkill: Patrick Connors and His Circle", s: "2026-09-12", e: "2026-10-16", d: "Paintings of the Schuylkill River by Patrick Connors and painters working alongside him, in the Duke Gallery", dz: "Duke 展厅：帕特里克·康纳斯与同道画家笔下的斯古吉尔河" },
-      { t: "Maxine Burkholder", s: "2026-09-12", e: "2026-10-16", d: "Solo show of work by Maxine Burkholder in the BeaDazzle Lounge Gallery", dz: "BeaDazzle 休息厅展区：马克辛·伯克霍尔德个展" },
       { t: "Nadia Bond", s: "2026-09-12", e: "2026-12-15", d: "Work by Nadia Bond hung on the BeaDazzle Gallery Wall through the autumn", dz: "BeaDazzle 展墙：娜迪亚·邦德作品，展至秋末" }
     ] },
   { n: "James A. Michener Art Museum", nz: "詹姆斯·A·米切纳艺术博物馆", a: "138 South Pine Street",
@@ -514,7 +493,6 @@ CITIES.push({
     flag: "In Glassboro, NJ, about 35 minutes from Center City",
     flagz: "位于新泽西 Glassboro，距市中心约 35 分钟",
     shows: [
-      { t: "Diane Burko: Extraction, A Dialogue of Extremes", s: "2026-08-24", e: "2026-10-17", d: "Paintings and photographs on climate change and Amazon deforestation, built from scientific data", dz: "以科学数据为底、关于气候变化与亚马逊毁林的绘画与摄影" },
       { t: "Eco-Social Realism", sText: "Nov 2", sTextz: "11 月 2 日", eText: "Dec 19", eTextz: "12 月 19 日", d: "Group show on ecology and social realism; opening reception November 5, 5-7 PM", dz: "生态与社会写实主题群展，11 月 5 日开幕酒会" },
       { t: "Margarita Cabrera: Space in Between", sText: "Jan 19", sTextz: "1 月 19 日", eText: "March 13", eTextz: "3 月 13 日", d: "Solo show by Margarita Cabrera at the High Street gallery", dz: "玛格丽塔·卡布雷拉个展，位于高街馆" },
       { t: "Eileen Neff: Through That Which Is Seen", sText: "March 29", sTextz: "3 月 29 日", eText: "May 22", eTextz: "5 月 22 日", d: "Solo show by Philadelphia artist Eileen Neff at the High Street gallery", dz: "费城艺术家 Eileen Neff 个展，位于高街馆" }
@@ -561,7 +539,6 @@ CITIES.push({
     free: true, flag: "In Blue Bell, about 35 minutes from Center City",
     flagz: "位于 Blue Bell，距市中心约 35 分钟",
     shows: [
-      { t: "Mathemalchemy", s: "2026-08-10", e: "2026-10-09", d: "Touring collaborative installation that builds mathematics into a fantasy landscape", dz: "把数学融进奇幻场景的巡回合作装置" },
       { t: "Fish, Ink and Paper: The Art of Gyotaku", s: "2026-10-26", e: "2026-12-11", d: "Michael Reimer's gyotaku prints, made by inking fish and pressing them onto paper", dz: "Michael Reimer 的鱼拓：以鱼身上墨印于纸上" },
       { t: "Nasir Young", s: "2027-01-11", e: "2027-02-26", d: "Solo exhibition by artist Nasir Young", dz: "艺术家 Nasir Young 个展" },
       { t: "Woodland Memories", s: "2027-03-08", e: "2027-04-16", d: "Spring exhibition in the theater gallery; the college has not yet posted details", dz: "春季展，学院尚未公布详情" }
@@ -573,7 +550,6 @@ CITIES.push({
     free: true, flag: "In Pottstown, about 50 minutes from Center City",
     flagz: "位于 Pottstown，距市中心约 50 分钟",
     shows: [
-      { t: "Sequential: Book Arts by Rowan K. Briggs", s: "2026-09-01", e: "2026-10-23", d: "Artist's books and book-form works by Rowan K. Briggs", dz: "Rowan K. Briggs 的书籍艺术作品" },
       { t: "Scenes of the Schuylkill", s: "2026-12-04", e: "2027-01-29", d: "Work about the Schuylkill River, presented with Schuylkill River Greenways", dz: "与 Schuylkill River Greenways 合办的斯库尔基尔河主题展" },
       { t: "13th Annual Tri-County High School Art Exhibition", s: "2027-02-16", e: "2027-03-12", d: "Annual show of high school work from Montgomery, Berks and Chester counties", dz: "三县（Montgomery、Berks、Chester）高中生年度艺术展" },
       { t: "21st Annual Pottstown Student Art Exhibition", s: "2027-04-13", e: "2027-04-29", d: "Year-end show of work by art students on the Pottstown campus", dz: "Pottstown 校区学生年度作品展" }
@@ -618,9 +594,7 @@ CITIES.push({
     u: "https://www.neumann.edu/arts/gallery", free: true,
     flag: "In Aston, about 35 minutes from Center City; the gallery sometimes closes for events, so call ahead",
     flagz: "位于 Aston，距市中心约 35 分钟；画廊有时因活动闭馆，建议先致电确认",
-    shows: [
-      { t: "Delaware Valley Art League", s: "2026-09-03", e: "2026-10-20", d: "Work by 36 Art League members in oil, watercolor, pastel, acrylic, collage and graphite", dz: "特拉华谷艺术联盟 36 位成员的油画、水彩、粉彩等作品" }
-    ] },
+    shows: [] },
   { n: "Barbara Crawford Gallery, Springside Chestnut Hill Academy", nz: "斯普林塞德栗山学院芭芭拉·克劳福德画廊", a: "500 W. Willow Grove Ave",
     h: "Open during school hours; call ahead", hz: "学校上课时间开放；建议先致电确认", p: "Free", pz: "免费",
     u: "https://www.sch.org/learn/arts/visual-arts", free: true,
@@ -658,7 +632,6 @@ CITIES.push({
     u: "https://www.winterthur.org/visit/", flag: "About 40 minutes from Center City",
     flagz: "距市中心约 40 分钟",
     shows: [
-      { t: "Journey Through a Jug: Decoding Design", s: "2025-09-09", e: "2026-11-01", d: "One ceramic jug unpacked piece by piece to show how objects carry meaning", dz: "从一只陶壶拆解器物设计的含义" },
       { t: "Challenging Masterpieces: Art and Identity in American Furniture", s: "2026-09-26", e: "2027-05-02", d: "American furniture reconsidered through who made it and who it was made for, for the museum's 75th anniversary", dz: "从制作者与使用者身份重新审视美国家具，纪念博物馆 75 周年" },
       { t: "At Home At Winterthur", s: "2026-05-23", eText: "Ongoing", eTextz: "长期", d: "A major installation exploring Winterthur as estate, home, workplace and center for decorative arts and conservation", dz: "大型常设展，呈现温特图尔作为宅邸、工作地与文物保护中心的历史" },
       { t: "Conversations with the Collection", eText: "Ongoing", eTextz: "长期", d: "Rotating pairings drawn from the decorative arts collection", dz: "馆藏装饰艺术的轮换对照陈列" },
@@ -674,7 +647,6 @@ CITIES.push({
       { t: "Jamey Grimes: Aster", s: "2025-11-12", e: "2027-12-31", d: "A large suspended installation of synthetic forms in Fusco Hall", dz: "中庭大型悬吊装置，取形于自然" },
       { t: "Pyle and the Pre-Raphaelites", s: "2026-09-05", e: "2027-01-24", d: "Howard Pyle's illustration hung against the museum's British Pre-Raphaelite holdings", dz: "派尔插画与馆藏前拉斐尔派并置" },
       { t: "Lisa Bradley: Beyond Luminosity", s: "2026-09-19", e: "2027-01-17", d: "Paintings built from layered veils of colour", dz: "以层层色纱构成的绘画" },
-      { t: "Walls of Resistance: Art as Activism", s: "2026-09-23", e: "2026-10-25", d: "A short run of protest art and community organising", dz: "短期展出的抗争艺术与社区行动" },
       { t: "Transcendent: Landscapes of the Hudson River School", s: "2026-10-10", e: "2027-01-10", d: "Nineteenth-century American landscape paintings viewed through the Transcendentalist idea of nature as spiritual", dz: "19 世纪美国风景画，以超验主义自然观为线索" },
       { t: "Pre-Raphaelite Powerhouse: The Bancroft Bequest", s: "2027-02-13", e: "2027-08-08", d: "The Bancroft gift that made this the largest Pre-Raphaelite collection outside Britain", dz: "班克罗夫特捐赠的前拉斐尔派收藏" }
     ] },
@@ -714,9 +686,7 @@ CITIES.push({
   { n: "Grizzly Grizzly", nz: "Grizzly Grizzly 画廊", a: "319 N. 11th Street, 2nd Floor",
     h: "Sat–Sun 2–6; First Fridays 6–9", hz: "周六–周日 14–18；每月第一个周五 18–21", p: "Free", pz: "免费",
     u: "https://www.grizzlygrizzly.com/", free: true,
-    shows: [
-      { t: "In Other Words", s: "2026-09-04", e: "2026-11-01", d: "Two-person show by Rachel Hsu and Eunhoo Jo", dz: "Rachel Hsu 与 Eunhoo Jo 的双人展" }
-    ] },
+    shows: [] },
   { n: "Tiger Strikes Asteroid Philadelphia", nz: "Tiger Strikes Asteroid 费城空间", a: "319 N. 11th Street, 4th Floor",
     h: "Sat–Sun 2–6 and by appointment; First Friday receptions 6–10",
     hz: "周六–周日 14–18，另可预约；每月第一个周五开幕酒会 18–22", p: "Free", pz: "免费",
@@ -742,24 +712,18 @@ CITIES.push({
     h: "Mon–Fri 9–5", hz: "周一–周五 9–17",
     p: "Free; to reach the upper floors sign in and pass security at the Northeast Visitor's Entrance",
     pz: "免费；上楼层需在东北角游客入口登记并过安检", u: "https://www.creativephl.org/exhibitions/current/", free: true,
-    shows: [
-      { t: "Founders of Philadelphia Sports", s: "2026-06-25", e: "2026-10-30", d: "Display cases on the first floor near voter registration", dz: "一楼选民登记处旁的展柜陈列" }
-    ] },
+    shows: [] },
   { n: "Cheltenham Center for the Arts", nz: "切尔滕纳姆艺术中心", a: "439 Ashbourne Road",
     h: "Mon–Fri 10–5", hz: "周一–周五 10–17", p: "Free", pz: "免费",
     u: "https://cheltenhamarts.org/exhibits", free: true,
     flag: "In Cheltenham, about 25 minutes from Center City", flagz: "位于 Cheltenham，距市中心约 25 分钟",
-    shows: [
-      { t: "Dumpster Divers: Past, Present, Future", s: "2026-09-20", e: "2026-10-16", d: "The Philadelphia salvage-art group, with a reception on September 26, 2–4", dz: "费城废物再造艺术团体的展览，9 月 26 日 14–16 有酒会" }
-    ] },
+    shows: [] },
   { n: "Main Line Art Center", nz: "主线艺术中心", a: "746 Panmure Road",
     h: "Mon 9–6, Tue–Thu 9–9, Fri–Sat 9–5; closed Sundays", hz: "周一 9–18，周二–周四 9–21，周五–周六 9–17；周日闭馆",
     p: "Free", pz: "免费", u: "https://mainlineart.org/exhibitions/", free: true,
     flag: "In Haverford, about 30 minutes from Center City; a 10-minute walk from Haverford station",
     flagz: "位于 Haverford，距市中心约 30 分钟；自 Haverford 车站步行约 10 分钟",
     shows: [
-      { t: "Artists Equity: The Big Works Show", s: "2026-09-10", e: "2026-10-24", d: "Large-scale pieces by members of the Philadelphia Artists Equity group", dz: "费城 Artists Equity 成员的大尺幅作品" },
-      { t: "Suminagashi: Ink, Water & Presence", s: "2026-09-10", e: "2026-10-17", d: "Japanese floating-ink marbling on paper by students of Ursula Majer's workshops", dz: "Ursula Majer 工作坊学员的日本墨流纸艺" },
       { t: "23rd Annual Betsy Meyer Memorial Exhibition", s: "2026-11-14", e: "2026-12-18", d: "The centre's annual curated show of regional contemporary artists", dz: "艺术中心一年一度的地区当代艺术策展" }
     ] },
   { n: "Wayne Art Center", nz: "韦恩艺术中心", a: "413 Maplewood Avenue",
@@ -777,18 +741,12 @@ CITIES.push({
     p: "Free", pz: "免费", u: "https://perkinsarts.org/exhibitions/", free: true,
     flag: "In Collingswood, NJ, about 20 minutes from Center City on PATCO",
     flagz: "位于新泽西州 Collingswood，乘 PATCO 距市中心约 20 分钟",
-    shows: [
-      { t: "Big Ink", s: "2026-09-08", e: "2026-10-30", d: "Large woodblock prints pulled on a portable press by invited artists", dz: "受邀艺术家用便携压印机印制的大幅木刻版画" },
-      { t: "Tom Gaines", s: "2026-09-12", e: "2026-10-28", d: "Exhibition of work by artist Tom Gaines on view in the Collingswood gallery", dz: "艺术家 Tom Gaines 作品展，Collingswood 分馆" },
-      { t: "Written By Us", s: "2026-09-12", e: "2026-10-28", d: "Group exhibition centered on text- and narrative-based artwork at the Collingswood gallery", dz: "以文本与叙事为核心的群展，Collingswood 分馆" }
-    ] },
+    shows: [] },
   { n: "Chester County Art Association", nz: "切斯特县艺术协会", a: "100 North Bradford Avenue",
     h: "Mon–Fri 10–5, Sat 11–4", hz: "周一–周五 10–17，周六 11–16", p: "Free", pz: "免费",
     u: "https://www.chestercountyarts.org/west-chester-galleries.html", free: true,
     flag: "In West Chester, about 45 minutes from Center City", flagz: "位于 West Chester，距市中心约 45 分钟",
     shows: [
-      { t: "Members Show", s: "2026-10-08", e: "2026-10-28", d: "The association's juried members show, judged by Randel Graham", dz: "协会会员评审展，由 Randel Graham 评选" },
-      { t: "Remember That Time", s: "2026-10-08", e: "2026-10-28", d: "A solo show by Karen McCool in the Huston Gallery", dz: "Karen McCool 个展，位于 Huston 展厅" },
       { t: "Bostelle, Freeland, & Haggerty", s: "2026-11-05", e: "2026-12-02", d: "Three Brandywine-area painters hung together", dz: "三位 Brandywine 地区画家的联展" },
       { t: "From the Archives", s: "2026-11-05", e: "2026-12-02", d: "Material from the association's own archive tracing its history", dz: "协会档案材料，回顾自身历史" },
       { t: "$300 and Under", s: "2026-12-09", e: "2026-12-23", d: "Holiday show of small works, none priced above $300", dz: "节日小幅作品展，售价均不超过 $300" },
@@ -813,7 +771,6 @@ CITIES.push({
     flag: "In Cadwalader Park, Trenton, NJ, about 50 minutes from Center City",
     flagz: "位于新泽西特伦顿 Cadwalader 公园，距市中心约 50 分钟",
     shows: [
-      { t: "Mercer County Photography 2026", s: "2026-09-11", e: "2026-10-11", d: "Biennial juried show for photographers who live, work or study in Mercer County, NJ", dz: "双年评选展，面向居住、工作或求学于默瑟郡的摄影师" },
       { t: "2026 Trenton's Christmas Past: The Slinky", d: "Annual holiday-themed exhibit; this year's edition centers on the Slinky toy and Trenton department-store history", dz: "年度节日主题展，聚焦 Slinky 弹簧玩具与特伦顿百货史" },
       { t: "Celebrating America 250: Revolutionary Memorabilia from the TMS Collection", d: "Display of Revolutionary War-era memorabilia drawn from the museum's own collection, tied to America's 250th", dz: "馆藏独立战争纪念品展，呼应建国 250 周年" }
     ] },
@@ -832,7 +789,6 @@ CITIES.push({
     free: true, flag: "In Yardley, Bucks County, about 45 minutes from Center City",
     flagz: "位于巴克斯县 Yardley，距市中心约 45 分钟",
     shows: [
-      { t: "Solo Show - Marta Jaramillo", s: "2026-10-09", e: "2026-10-11", d: "A three-day solo exhibition by Marta Jaramillo", dz: "Marta Jaramillo 为期三天的个展" },
       { t: "Fine Crafts Show", s: "2026-11-21", e: "2026-11-22", d: "Two-day show of handmade craft by regional makers", dz: "为期两天的地区手工艺展" },
       { t: "Small Works Market", s: "2026-12-04", e: "2026-12-19", d: "Holiday show of small-format work by member artists", dz: "会员艺术家小幅作品的节日展" }
     ] },
@@ -843,7 +799,6 @@ CITIES.push({
     flag: "In New Hope, Bucks County, about 60 minutes from Center City; the mill opens only while an exhibition is running",
     flagz: "位于巴克斯县 New Hope，距市中心约 60 分钟；磨坊仅在展览期间开放",
     shows: [
-      { t: "97th Juried Art Show", s: "2026-09-26", e: "2026-11-01", d: "The association's 97th annual juried exhibition of regional art, open daily 1 to 5pm", dz: "协会第 97 届年度评选展，每日 13:00–17:00 开放" },
       { t: "Art Quilters Celebrate Independence", s: "2026-11-15", e: "2026-12-13", d: "SAQA-PA touring exhibition of contemporary art quilts marking the US 250th anniversary, juried show", dz: "SAQA-PA 巡展，当代艺术拼布纪念建国 250 周年" }
     ] }
 ]},
@@ -867,7 +822,6 @@ CITIES.push({
     u: "https://www.sciencehistory.org/visit/exhibitions/", free: true,
     shows: [
       { t: "Flash! Bang! Boom! A History of Fireworks", s: "2026-04-10", e: "2027-07-31", d: "Major exhibition on the global history and science of fireworks, mounted for America's 250th anniversary", dz: "烟花的全球历史与科学，纪念建国 250 周年大展" },
-      { t: "Take Me Out to the Lab", e: "2026-10-31", d: "Small ExhibitLab display on how modern science and technology have shaped the game of baseball", dz: "小型展览，讲述现代科技如何塑造棒球运动" },
       { t: "First-Class Flora (outdoors)", eText: "Through April 2027", eTextz: "至 2027 年 4 月", d: "Outdoor facade display of medicinal-plant postage stamps drawn from a chemist's personal stamp collection", dz: "户外外墙展示，药用植物主题邮票，取自一位化学家的个人收藏" }
     ] },
   { n: "The Franklin Institute", nz: "富兰克林研究所", a: "222 N 20th St",
@@ -1283,7 +1237,6 @@ CITIES.push({
     h: "Weekdays", hz: "工作日", p: "Free", pz: "免费", u: "https://librarycompany.org/calendar-2/",
     free: true,
     shows: [
-      { t: "Philadelphia's Radical Revolution: From the Stamp Act to the Federal Constitution", s: "2026-05-18", e: "2026-10-09", d: "Explores how craftsmen, artisans, and tradespeople helped drive Philadelphia's revolutionary political transformation.", dz: "探讨工匠与手艺人如何推动费城的革命性政治变革" },
       { t: "Serious Fun: The Robert Staples Metamorphic Collection", s: "2026-11-05", d: "Displays movable paper mechanisms and books made before 1920, with an opening lecture at 5:30.", dz: "1920 年前的活动机关纸艺与书籍，开幕讲座 17:30" }
     ] },
   { n: "Historical Society of Pennsylvania", nz: "宾夕法尼亚历史学会", a: "1300 Locust St",
@@ -1330,7 +1283,6 @@ CITIES.push({
     h: "Tue–Fri 10–6, Sat–Sun 10–4", hz: "周二–五 10–18，周六日 10–16", p: "Ticketed separately", pz: "另购票",
     u: "https://simeonemuseum.org/2026-events/",
     shows: [
-      { t: "Foxbody: The People's Mustang", s: "2026-10-10", e: "2026-10-25", d: "Celebrates the 1979–93 Fox-platform Mustang with original, modified, and competition cars from owners.", dz: "庆祝 1979–93 年 Fox 平台野马，车主原装、改装与赛用车" },
       { t: "AMC: Rebel Spirit", sText: "Opens in December", sTextz: "12 月开幕", d: "Showcases American Motors performance cars, from the Ambassador to the Gremlin X.", dz: "美国汽车公司性能车展，从 Ambassador 到 Gremlin X" }
     ] },
   { n: "Fairmount Water Works Interpretive Center", nz: "费尔蒙水厂展示中心", a: "640 Waterworks Dr",
@@ -1374,8 +1326,7 @@ CITIES.push({
     hz: "周一 9–19，周二 9–17，周三 10–17，周四–周五 9–17，周六 10–15；周日闭馆", p: "Free", pz: "免费",
     u: "https://philaathenaeum.org/exhibitions/", free: true,
     shows: [
-      { t: "Building America, Becoming American: Philadelphia's Early Immigrant Designers", s: "2026-01-24", e: "2026-12-19", d: "Immigrant architects — John Haviland, Paul Cret, Nicola D'Ascenzo — who built the look of the city", dz: "哈维兰、克雷、达申佐等移民建筑师如何塑造费城的城市面貌" },
-      { t: "Discourse & Discovery: Places of Gathering in Philadelphia", s: "2026-06-05", e: "2026-10-17", d: "Prints and drawings from the Athenæum's collections showing the city's public gathering places", dz: "以馆藏版画与图纸回顾费城的公共聚会场所" }
+      { t: "Building America, Becoming American: Philadelphia's Early Immigrant Designers", s: "2026-01-24", e: "2026-12-19", d: "Immigrant architects — John Haviland, Paul Cret, Nicola D'Ascenzo — who built the look of the city", dz: "哈维兰、克雷、达申佐等移民建筑师如何塑造费城的城市面貌" }
     ] },
   { n: "Second Bank of the United States Portrait Gallery", nz: "美国第二银行肖像画廊", a: "420 Chestnut Street",
     h: "Thu–Mon 12–5; closed Tuesdays and Wednesdays; ranger talks at 1, 2, 3 and 4",
@@ -1662,7 +1613,6 @@ CITIES.push({
     pz: "免费；欢迎捐赠", u: "https://www.schwenkfelder.org/changing-exhibits", free: true,
     flag: "In Pennsburg, about 60 minutes from Center City", flagz: "位于 Pennsburg，距市中心约 60 分钟",
     shows: [
-      { t: "Southeastern Pennsylvania Longrifles—The Early Years", e: "2026-10-18", d: "Early Pennsylvania longrifles, many from private collections and never shown before", dz: "宾州东南部早期长管来复枪，多件私人藏品首次展出" },
       { t: "These Truths are Not Self-Evident: Stories of the Revolution in the Perkiomen Region", s: "2026-04-18", e: "2027-03-27", d: "Revolution stories drawn in graphic-novel style, with a large map visitors place them on", dz: "以漫画风格呈现的革命故事，配可动手标注的大幅地图" },
       { t: "Revolutionary Fraktur", s: "2026-06-12", e: "2027-04-25", d: "Thirty-five illuminated Pennsylvania German manuscripts made between 1763 and 1783", dz: "35 件 1763—1783 年间的宾州德裔彩绘手稿" },
       { t: "Jamee Pemberton's Quilt Exhibit", eText: "Currently on view", eTextz: "正在展出", d: "Modern improvisational quilts by a Quakertown maker who began after hiking the Appalachian Trail", dz: "Quakertown 拼布艺术家的现代即兴拼布作品" }
@@ -1873,9 +1823,7 @@ CITIES.push({
     u: "https://haddonfieldhistory.org/", free: true,
     flag: "In Haddonfield, about 25 minutes from Center City and walkable from the PATCO station",
     flagz: "位于 Haddonfield，距市中心约 25 分钟，可由 PATCO 车站步行前往",
-    shows: [
-      { t: "Haddonfield Through the Ages: Our Former Mayors", s: "2026-09-02", e: "2026-10-15", d: "Nineteen framed mayoral portraits shown chronologically with a historic borough map and population figures", dz: "19 幅历任镇长肖像，配历史地图与人口数据按年陈列" }
-    ] },
+    shows: [] },
   { n: "Barclay Farmstead Museum", nz: "巴克莱农庄博物馆", a: "209 Barclay Lane",
     h: "Wed 12–4, March–November; first Sunday of the month 1–4", hz: "3–11 月周三 12–16；每月第一个周日 13–16",
     p: "Adults $5, seniors and students 13 and over $3; free for Cherry Hill residents and children 12 and under",
@@ -2862,9 +2810,7 @@ CITIES.push({
     u: "https://pearlsbuck.org/visit-the-pearl-s-buck-house/plan-your-visit/",
     flag: "In Perkasie, about 60 minutes from Center City — beyond the usual range; the house is seen by docent-led tour only",
     flagz: "位于 Perkasie，距市中心约 60 分钟，已超出常规范围；仅限讲解员导览参观",
-    shows: [
-      { t: "Pieced Together: American Quilts Across Generations", s: "2026-06-08", e: "2026-10-18", d: "163 years of American quilts, from utilitarian 19th-century pieces to contemporary art quilts, shown through the house", dz: "163 年美国拼布史，从 19 世纪实用品到当代艺术拼布" }
-    ] },
+    shows: [] },
   { n: "Moland House", nz: "莫兰德故居", a: "1641 Old York Road",
     h: "Guided tours 1–4 on the 2nd and 4th Sundays April–October; 2nd Sunday only November–March",
     hz: "4–10 月每月第二、第四个周日 13–16 导览；11 月–次年 3 月仅每月第二个周日",
