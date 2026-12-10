@@ -18,8 +18,8 @@ CITIES.push({
   nz: "华盛顿",
 
   // Set by the weekly reconciliation.
-  updated: "October 22, 2026",
-  updatedz: "2026 年 10 月 22 日",
+  updated: "December 10, 2026",
+  updatedz: "2026 年 12 月 10 日",
 
   lede: "Most of the big museums cost nothing to enter. The Smithsonian roster alone fills several days, and the list also takes in the embassies, university galleries and historic houses around it.",
   ledez: "大馆多数免费入场。光是史密森尼各馆就够逛好几天，清单里还收了周边的使馆、大学画廊与历史宅邸。",
@@ -41,7 +41,7 @@ CITIES.push({
       { t: "Big Things for Big Rooms", s: "2025-12-20", e: "2027-07-04", d: "Ten large-scale immersive works made since the late 1960s, five shown here for the first time", dz: "1960 年代末以来十件大型沉浸式作品，其中五件首次在馆内展出" },
       { t: "Light Is a Plastic Medium: The Photography of Carlotta Corpron", s: "2026-10-16", e: "2027-03-14", d: "A survey of the American abstract photographer's experiments with light", dz: "美国抽象摄影家科普隆的光线实验回顾" },
       { t: "Sculpture Garden", s: "2026-10-31", eText: "Permanent", eTextz: "常设", d: "The 1.3-acre sunken garden reopens after a four-year redesign, showing more of the collection", dz: "1.3 英亩下沉式雕塑园改造后重开，展出更多馆藏" },
-      { t: "Yoshitomo Nara: Sentinels of Stillness", s: "2026-10-31", e: "2026-11-07", d: "Three monumental aluminum heads by Nara opening the garden's West Lawn", dz: "奈良美智三件巨型铝制头像，为雕塑园西草坪揭幕" },
+      { t: "Yoshitomo Nara: Sentinels of Stillness", s: "2026-10-31", e: "2027-11-07", d: "Three monumental aluminum heads by Nara opening the garden's West Lawn", dz: "奈良美智三件巨型铝制头像，为雕塑园西草坪揭幕" },
       { t: "Mark Bradford: Pickett's Charge", s: "2017-11-08", eText: "Long-term", eTextz: "长期", d: "A room-scale commission reworking a 19th-century Gettysburg cyclorama", dz: "以 19 世纪葛底斯堡环形画为本的巨幅委约作品" },
       { t: "Laurie Anderson: Four Talks", s: "2021-09-24", eText: "Long-term", eTextz: "长期", d: "Walls of hand-drawn text with audio and four sculptures by the multimedia artist", dz: "手绘文字墙、音频与四件雕塑组成的多媒体装置" }
     ] },
@@ -52,7 +52,6 @@ CITIES.push({
     flagz: "18 至 20 世纪初艺术展厅暂时关闭",
     shows: [
       { t: "Nick Cave: Mammoth", s: "2026-02-13", e: "2027-01-03", d: "A walk-through installation of fantastical creature remains by the Soundsuits artist", dz: "《声音服》艺术家打造的奇幻巨兽遗骸装置，可穿行其间" },
-      { t: "Shahzia Sikander: The Last Post", s: "2025-07-03", e: "2026-11-08", d: "A 2010 animated video on British colonialism drawn in Indo-Persian miniature style", dz: "2010 年动画影像，以印度波斯细密画手法审视英国殖民史" },
       { t: "Much Here is Beautiful: Photography Surveys of the U.S. Bicentennial", s: "2026-09-18", e: "2027-04-18", d: "Photographs made across the country for the 1976 bicentennial survey projects", dz: "1976 年建国二百周年全美摄影调查项目的作品" },
       { t: "Bisa Butler: Tender Monuments", s: "2027-03-19", e: "2027-08-22", d: "Quilted portraits of Black life by the textile artist", dz: "纺织艺术家以拼布制作的黑人生活肖像" },
       { t: "Galleries for Modern and Contemporary Art", s: "2023-09-22", eText: "Permanent", eTextz: "常设", d: "American Voices and Visions, the collection from the 1940s to the present", dz: "常设展厅，1940 年代至今的美国艺术馆藏" },
@@ -62,8 +61,6 @@ CITIES.push({
   { n: "Renwick Gallery", nz: "伦威克艺廊", a: "1661 Pennsylvania Ave NW",
     h: "Daily 10–5:30; closed Dec 25", hz: "每日 10–17:30；12 月 25 日闭馆", p: "Free", pz: "免费",
     u: "https://americanart.si.edu/exhibitions", free: true,
-    flag: "Closed to the public for reinstallation; reopens November 13, 2026",
-    flagz: "因重新布展闭馆，2026 年 11 月 13 日重新开放",
     shows: [
       { t: "Handwork: Contemporary Craft at the Renwick Gallery", s: "2026-11-13", d: "Fifty-three craft objects from the collection, including new acquisitions, reopening the building", dz: "53 件馆藏工艺作品含新入藏，随展厅重开亮相" }
     ] },
@@ -75,7 +72,7 @@ CITIES.push({
       { t: "The Spirit of Invention: Patent Office and Patentees", s: "2026-06-26", e: "2027-06-06", d: "The museum's building as the old Patent Office, and the inventors who filed there", dz: "馆舍前身为专利局，展现在此申请专利的发明家" },
       { t: "Portrait of a Nation: 2025 Honorees", s: "2025-12-12", e: "2027-10-17", d: "Portraits of the recipients of the museum's 2025 Portrait of a Nation Awards", dz: "2025 年度「国家肖像奖」获奖者肖像" },
       { t: "Materials, Methods, and Meanings: Craft in the Archives of American Art", s: "2026-11-06", e: "2027-04-16", d: "Archive material showing how craft artists reshaped their disciplines", dz: "档案资料呈现工艺艺术家如何重塑各自领域" },
-      { t: "Photographic Memory: Fifty Years of Photography at the National Portrait Gallery", s: "2026-11-14", d: "Fifty years of the museum's photography collection, now nearly half its holdings", dz: "摄影收藏五十年，如今已近馆藏之半" },
+      { t: "Photographic Memory: Fifty Years of Photography at the National Portrait Gallery", s: "2026-11-14", e: "2027-11-07", d: "Fifty years of the museum's photography collection, now nearly half its holdings", dz: "摄影收藏五十年，如今已近馆藏之半" },
       { t: "Meserve Collection Highlights: Modern Prints from Mathew Brady's Portrait Negatives", s: "2025-05-23", e: "2028-05-14", d: "Modern prints made from Mathew Brady's 19th-century portrait negatives", dz: "以布雷迪 19 世纪肖像底片制作的现代照片" },
       { t: "America's Presidents", s: "2017-09-22", eText: "Permanent", eTextz: "常设", d: "The only complete collection of presidential portraits outside the White House", dz: "白宫之外唯一完整的总统肖像收藏" }
     ] },
@@ -104,9 +101,7 @@ CITIES.push({
   { n: "National Gallery of Art", nz: "国家美术馆", a: "6th St NW & Constitution Ave NW",
     h: "Daily 10–5; closed Dec 25 and Jan 1", hz: "每日 10–17；12 月 25 日与 1 月 1 日闭馆", p: "Free",
     pz: "免费", u: "https://www.nga.gov/exhibitions", free: true,
-    shows: [
-      { t: "American Icon: The US Flag in Art", s: "2026-06-06", e: "2026-12-06", d: "Over 30 works showing how artists have used the US flag since the late 1800s", dz: "三十余件作品，看艺术家自 19 世纪末起如何使用美国国旗" }
-    ] },
+    shows: [] },
   { n: "The Phillips Collection", nz: "菲利普斯收藏馆", a: "1600 21st St NW",
     h: "Tue–Sat 10–5, Sun 11–5, closed Mondays; third Thursdays until 8",
     hz: "周二–周六 10–17，周日 11–17，周一闭馆；每月第三个周四延至 20:00",
@@ -114,7 +109,6 @@ CITIES.push({
     pz: "成人 $20；62 岁以上 $15；学生与教师 $10；军人 $12；18 岁及以下免费；每月第三个周四 17:00–20:00 免费",
     u: "https://www.phillipscollection.org/exhibitions",
     shows: [
-      { t: "Creative Aging", s: "2026-08-15", e: "2026-11-08", d: "A community exhibition of work made by older adults in the museum's programs", dz: "社区展览，展出长者在馆内课程中的创作" },
       { t: "Avery, Gottlieb & Rothko: By the Sea", s: "2026-10-24", e: "2027-01-24", d: "Seaside paintings by Milton Avery, Adolph Gottlieb and Mark Rothko", dz: "埃弗里、戈特利布与罗斯科的海滨题材绘画" },
       { t: "Beauford Delaney: So Much Love and Beauty", s: "2027-02-27", e: "2027-05-23", d: "Paintings by the American modernist Beauford Delaney", dz: "美国现代主义画家博福德·德莱尼绘画展" },
       { t: "Juan Sánchez: States of Liberation", s: "2027-06-26", e: "2027-09-12", d: "Work by the Puerto Rican American painter and printmaker", dz: "波多黎各裔美国画家与版画家胡安·桑切斯作品" },
@@ -165,15 +159,16 @@ CITIES.push({
     h: "Thu–Sun 10–5, last ticketed entry 3:15", hz: "周四–周日 10–17，最后入场 15:15",
     p: "Free; free timed-entry passes required, released the 1st of each month for that month and the next",
     pz: "免费；须预约免费定时入场券，每月 1 日放出当月及次月名额", u: "https://www.glenstone.org/exhibitions/", free: true,
-    flag: "In Potomac, Maryland, about 15 miles from downtown DC. Free timed passes are required and go quickly; visitors must be 12 or older. The Pavilions are closed September 17–18 for exhibition turnover.",
-    flagz: "位于马里兰州波托马克，距华盛顿市中心约 15 英里；须预约免费定时入场券，名额紧张；参观者须年满 12 岁。展馆 9 月 17–18 日因换展关闭。",
+    flag: "In Potomac, Maryland, about 15 miles from downtown DC. Free timed passes are required and go quickly; visitors must be 12 or older.",
+    flagz: "位于马里兰州波托马克，距华盛顿市中心约 15 英里；须预约免费定时入场券，名额紧张；参观者须年满 12 岁。",
     shows: [
       { t: "Ties of our common kindred", s: "2026-02-12", eText: "No closing date announced", eTextz: "闭展日期未公布", d: "American works from the collection by Pollock, de Kooning, Asawa, Marshall, Sherman and Warhol", dz: "馆藏美国艺术，波洛克、德库宁、阿萨瓦、马歇尔、谢尔曼与沃霍尔作品" },
       { t: "Andrea Bowers", eText: "Long-term", eTextz: "长期", d: "A Pavilions room of the artist's activist drawings and neon pieces", dz: "展馆单室，艺术家的行动主义素描与霓虹作品" },
       { t: "Alex Da Corte", eText: "Long-term", eTextz: "长期", d: "A Pavilions room given over to the artist's saturated colour installation", dz: "展馆单室，艺术家色彩浓烈的装置作品" },
-      { t: "Charles Ray Sixth Installation", eText: "Long-term", eTextz: "长期", d: "The sixth rotation of Charles Ray sculptures in his dedicated room", dz: "查尔斯·雷专属展厅的第六次雕塑轮换" },
+      { t: "Charles Ray Seventh Installation", s: "2026-10-23", eText: "Long-term", eTextz: "长期", d: "The seventh rotation of Charles Ray sculptures in his dedicated room", dz: "查尔斯·雷专属展厅的第七次雕塑轮换" },
       { t: "Michael Heizer", eText: "Long-term", eTextz: "长期", d: "Large-scale sculpture by the land artist in a dedicated Pavilions room", dz: "大地艺术家海泽的大型雕塑，独立展厅陈列" },
-      { t: "Cy Twombly", eText: "Long-term", eTextz: "长期", d: "A room of paintings by Cy Twombly from the collection", dz: "展馆单室，馆藏塞·托姆布雷绘画" }
+      { t: "Cy Twombly", eText: "Long-term", eTextz: "长期", d: "A room of paintings by Cy Twombly from the collection", dz: "展馆单室，馆藏塞·托姆布雷绘画" },
+      { t: "Nick Cave", s: "2026-09-19", eText: "Spring 2028", eTextz: "2028 年春", d: "New commission by Nick Cave in Pavilions Room 1", dz: "尼克·凯夫在展馆 1 号展厅的新委约作品" }
     ] },
   { n: "The John F. Kennedy Center for the Performing Arts", nz: "约翰·肯尼迪表演艺术中心", a: "2700 F St NW",
     h: "Daily 10 am–midnight", hz: "每日 10–24", p: "Free", pz: "免费",
@@ -186,36 +181,27 @@ CITIES.push({
   { n: "American University Museum at the Katzen Arts Center", nz: "美国大学卡赞艺术中心博物馆", a: "4400 Massachusetts Ave NW",
     h: "Wed–Sun 11–4", hz: "周三–周日 11–16", p: "Free", pz: "免费",
     u: "https://www.american.edu/cas/museum/", free: true,
-    shows: [
-      { t: "Ahn Chang-Hong: noon-mool", s: "2026-09-05", e: "2026-12-06", d: "Paintings by the Korean artist Ahn Chang-Hong; the title is Korean for tears", dz: "韩国画家安昌泓绘画展，展名韩语意为“眼泪”" },
-      { t: "Beyond Words: The Sacred Art of Ayesha Kamal", s: "2026-09-05", e: "2026-12-06", d: "Sacred and calligraphic works by the artist Ayesha Kamal", dz: "艺术家 Ayesha Kamal 的宗教题材与书法作品" },
-      { t: "Observer: The Street Photographs of Norman S. Carr", s: "2026-09-05", e: "2026-12-06", d: "Street photography by Norman S. Carr", dz: "诺曼·S·卡尔的街头摄影" },
-      { t: "Double Feature: Two Graphic Narratives by Mary Garrard", s: "2026-09-05", e: "2026-12-06", d: "Two graphic narrative works by Mary Garrard", dz: "玛丽·加勒德的两组图像叙事作品" }
-    ] },
+    shows: [] },
   { n: "The George Washington University Museum and The Textile Museum", nz: "乔治·华盛顿大学博物馆与纺织博物馆", a: "701 21st St NW",
     h: "Tue–Sat 10–5", hz: "周二–周六 10–17", p: "Free; $8 suggested donation", pz: "免费；建议捐赠 $8",
     u: "https://museum.gwu.edu/exhibitions", free: true,
     flag: "Closed on George Washington University holidays.", flagz: "乔治·华盛顿大学假期期间闭馆。",
     shows: [
       { t: "Weaving an Empire: Textiles of the Inka World", e: "2026-12-19", d: "Inka and Andean textiles from The Textile Museum collection, including star-patterned tunics", dz: "馆藏印加与安第斯纺织品，含星纹外袍" },
-      { t: "Generations D.C.", e: "2026-11-07", d: "Washington material from the Albert H. Small collection, including hand-coloured city engravings", dz: "Albert H. Small 华盛顿收藏，含手工上色的城市版画" },
-      { t: "Revolutionary Echoes in Washington", e: "2026-11-07", d: "Early American material from the Washingtoniana collection, including Declaration of Independence copies", dz: "华盛顿收藏中的早期美国史料，含《独立宣言》复本" },
       { t: "Lincoln in Washington", s: "2027-01-09", e: "2027-08-21", d: "Prints and documents from Lincoln's years in the city", dz: "林肯在华盛顿岁月的版画与文献" },
       { t: "Yorgan: The Art of the Turkish Quilt", s: "2027-02-27", e: "2027-06-26", d: "Turkish quilts with floral motifs from the collection", dz: "馆藏土耳其花卉纹被褥" }
     ] },
   { n: "Georgetown University Art Galleries", nz: "乔治城大学艺术画廊", a: "3535 Prospect St NW",
     h: "Wed–Sat 10–6, Sun 1–5", hz: "周三–周六 10–18，周日 13–17", p: "Free", pz: "免费",
     u: "https://guartgalleries.org/", free: true,
-    flag: "The galleries were dark through the summer; the new season opens September 18, 2026.",
-    flagz: "画廊暑期闭馆，新展季 2026 年 9 月 18 日开幕。",
     shows: [
       { t: "Rafael Lozano-Hemmer: Look Alive", s: "2026-09-18", e: "2027-04-11", d: "Interactive installations by the Mexican-Canadian artist, across both galleries", dz: "墨西哥裔加拿大艺术家的互动装置，横跨两个展厅" }
     ] },
   { n: "Howard University Gallery of Art", nz: "霍华德大学艺术馆", a: "Lulu Vere Childers Hall, 2455 6th St NW",
     h: "Mon–Fri 10–4; closed weekends and university holidays", hz: "周一–周五 10–16；周末及校历假期闭馆",
     p: "Free", pz: "免费", u: "https://finearts.howard.edu/gallery-art/exhibitions", free: true,
-    flag: "The gallery's online listing has not been updated since early 2025; call 202-806-7040 to confirm what is on view before travelling.",
-    flagz: "官网展览页自 2025 年初未更新；出行前请致电 202-806-7040 确认当前展出内容。",
+    flag: "Temporarily closed for major renovations; expected to reopen in January 2027",
+    flagz: "因大型装修暂时关闭，预计 2027 年 1 月重新开放",
     shows: [] },
   { n: "Salve Regina Gallery, The Catholic University of America", nz: "美国天主教大学萨尔维·雷吉纳画廊", a: "Salve Regina Hall, 620 Michigan Ave NE",
     h: "Mon–Fri 10–4", hz: "周一–周五 10–16", p: "Free", pz: "免费",
@@ -226,11 +212,9 @@ CITIES.push({
   { n: "Transformer", nz: "Transformer 艺术空间", a: "1404 P St NW",
     h: "Wed–Sat 12–6", hz: "周三–周六 12–18", p: "Free", pz: "免费",
     u: "https://www.transformerdc.org/exhibitions-1", free: true,
-    flag: "Between shows on P Street; Icons and Flow at The LINE DC closed in early July, and the next exhibition there does not open until November.",
-    flagz: "P 街空间正处换展间隙；此前在 The LINE DC 展出的 Icons 与 Flow 已于 7 月初闭展，下一场展览要到 11 月才开幕。",
-    shows: [
-      { t: "The Kaleidoscope Effect", s: "2026-11-09", e: "2026-11-20", d: "Transformer's 22nd annual benefit auction exhibition, shown at The LINE DC", dz: "Transformer 第 22 届年度义拍展，于 The LINE DC 举办" }
-    ] },
+    flag: "Currently between exhibitions on P Street; no new show for the main gallery has been announced",
+    flagz: "P 街展厅正处换展间隙，尚未公布新展信息",
+    shows: [] },
   { n: "Washington Project for the Arts", nz: "华盛顿艺术计划", a: "2124 8th St NW",
     h: "Hours are not published; contact WPA before visiting", hz: "官网未公布开放时间；参观前请先联系确认", p: "Free",
     pz: "免费", u: "https://wpadc.org/exhibitions/", free: true,
@@ -243,15 +227,12 @@ CITIES.push({
     u: "https://athillyer.org/all-exhibitions/", free: true,
     shows: [
       { t: "Harbingers", sText: "Upcoming", sTextz: "即将展出", d: "Katherine Rosing's installation of tattered fibre columns pierced by flame", dz: "凯瑟琳·罗辛装置：被火焰穿透的破碎纤维柱" },
-      { t: "La Casa en la Montaña", sText: "Upcoming", sTextz: "即将展出", d: "Sixteen paintings by Diana Mercado, drawn from two earlier London shows", dz: "戴安娜·梅尔卡多 16 幅绘画，源自此前两场伦敦展览" },
       { t: "Re-Inhabiting Conservation: Our Shared Skies", sText: "Upcoming", sTextz: "即将展出", d: "Two dozen artists and writers from six countries on wildlife conservation", dz: "六国二十余位艺术家与写作者的野生动物保护主题作品" }
     ] },
   { n: "Mexican Cultural Institute", nz: "墨西哥文化学院", a: "2829 16th St NW",
     h: "Mon–Fri 10–6, Sat 12–4; closed Sundays", hz: "周一–周五 10–18，周六 12–16；周日闭馆", p: "Free",
     pz: "免费", u: "https://instituteofmexicodc.org/", free: true,
-    shows: [
-      { t: "My Conversations with Luis Barragán", s: "2026-09-04", e: "2026-12-05", d: "34 photographs by Martirene Alcantara of Luis Barragan's architecture, in the Frida Kahlo Gallery", dz: "摄影师阿尔坎塔拉拍摄巴拉甘建筑的 34 幅作品，位于四楼弗里达·卡罗展厅" }
-    ] },
+    shows: [] },
   { n: "Meridian International Center", nz: "子午线国际中心", a: "1630 Crescent Pl NW",
     h: "By appointment; no public drop-in hours are published", hz: "需预约参观；官网未公布固定开放时间", p: "Free",
     pz: "免费", u: "https://meridian.org/", free: true,
@@ -263,8 +244,6 @@ CITIES.push({
   { n: "Museum of Contemporary Art Arlington", nz: "阿灵顿当代艺术博物馆", a: "3550 Wilson Blvd",
     h: "Wed–Sun 12–5, or by appointment", hz: "周三–周日 12–17，或预约参观", p: "Free", pz: "免费",
     u: "https://mocaarlington.org/exhibitions/", free: true,
-    flag: "Galleries are between shows; the Assembly 2026 biennial opens October 3",
-    flagz: "目前处于换展期；Assembly 2026 双年展 10 月 3 日开幕",
     shows: [
       { t: "Assembly 2026: Common Wealth", s: "2026-10-03", e: "2027-01-24", d: "Guest-curated group show in the museum's fourth national biennial, tied to one colonial-era region", dz: "馆方第四届全国双年展中的客座策展群展，聚焦一处殖民时期地域" },
       { t: "Assembly 2026: Dusk in the Dawnland", s: "2026-10-03", e: "2027-01-24", d: "Second of the four independently curated exhibitions making up the Assembly 2026 biennial", dz: "Assembly 2026 双年展四个独立策展单元之二" },
@@ -297,9 +276,7 @@ CITIES.push({
     h: "Wed–Sun 2–7", hz: "周三–周日 14:00–19:00",
     p: "Gallery admission free; theatre performances ticketed separately", pz: "展厅免费；剧场演出另行购票",
     u: "https://www.dcartscenter.org/exhibitions-menu", free: true,
-    shows: [
-      { t: "Double Exposure", s: "2026-08-28", e: "2026-10-30", d: "Two-month show in the small Nano Gallery; no description published", dz: "小型 Nano 展厅的两个月展览；官网未公布说明" }
-    ] },
+    shows: [] },
   { n: "Luther W. Brady Art Gallery", nz: "路德·W·布雷迪艺术画廊", a: "Corcoran Flagg Building, 500 17th St NW",
     h: "Wed–Sat 1–5", hz: "周三–周六 13:00–17:00", p: "Free", pz: "免费",
     u: "https://bradygallery.gwu.edu/exhibitions", free: true,
@@ -314,9 +291,7 @@ CITIES.push({
     u: "https://www.masonexhibitions.org/exhibitions", free: true,
     flag: "On George Mason's Fairfax campus, about 40 minutes from downtown DC",
     flagz: "位于乔治梅森大学 Fairfax 校区，距华盛顿市中心约 40 分钟",
-    shows: [
-      { t: "As You Were", s: "2026-08-24", e: "2026-11-11", d: "Seventeen veteran artists on service, injury and the years after Iraq and Afghanistan", dz: "17 位退伍军人艺术家，讲述服役、创伤与战后岁月" }
-    ] },
+    shows: [] },
   { n: "The Herman Maril Gallery", nz: "赫尔曼·马里尔画廊", a: "Parren J. Mitchell Art-Sociology Building, Room 1309, 3834 Campus Drive",
     h: "Hours not published; contact the Department of Art", hz: "未公布开放时间，请联系艺术系", p: "Free",
     pz: "免费", u: "https://art.umd.edu/galleries/herman-maril-gallery", free: true,
@@ -326,10 +301,10 @@ CITIES.push({
   { n: "IDB ArtLAC Gallery", nz: "美洲开发银行 ArtLAC 艺术馆", a: "1300 New York Avenue NW",
     h: "Mon–Fri 11–6; closed weekends and public holidays", hz: "周一–周五 11–18；周末与公共假日闭馆", p: "Free",
     pz: "免费",
-    u: "https://www.iadb.org/en/who-we-are/topics/art-and-culture/latin-american-caribbean-art-exhibitions",
+    u: "https://www.iadb.org/en/topics/art-and-culture/latin-american-and-caribbean-art-exhibitions",
     free: true, flag: "Photo ID required at the door; weekdays only", flagz: "入馆须出示带照片的证件；仅工作日开放",
     shows: [
-      { t: "GameChangers: The Field's Pulse Meets the Gallery", s: "2026-06-08", e: "2026-11-13", d: "Art about soccer and its place in everyday life across Latin America and the Caribbean", dz: "以足球为线索的拉美与加勒比当代艺术展" }
+      { t: "The New Learner: Lessons Worth a Cover", s: "2026-11-23", e: "2027-01-15", d: "Eighteen book covers by Uruguayan illustrator Alfonso Rosso, with animations, a mural and interactive spaces", dz: "乌拉圭插画家 Alfonso Rosso 的十八幅书封作品，辅以动画、壁画与互动空间" }
     ] },
   { n: "Joan Hisaoka Healing Arts Gallery", nz: "琼·久坂疗愈艺术画廊", a: "1632 U Street NW",
     h: "By appointment only", hz: "仅限预约参观", p: "Free", pz: "免费",
@@ -361,9 +336,7 @@ CITIES.push({
     u: "https://www.masonexhibitions.org/exhibitions", free: true,
     flag: "In Arlington, about 15–20 minutes from downtown DC on the Orange/Silver Line",
     flagz: "位于 Arlington，乘地铁橙线/银线距市中心约 15–20 分钟",
-    shows: [
-      { t: "What Remains?", s: "2026-08-22", e: "2026-11-21", d: "Group show curated by Cheryl Edwards in Mason's Virginia Square storefront space", dz: "由 Cheryl Edwards 策展的群展，在梅森大学 Virginia Square 空间举行" }
-    ] },
+    shows: [] },
   { n: "McLean Project for the Arts", nz: "麦克莱恩艺术计划", a: "McLean Community Center, 1234 Ingleside Avenue",
     h: "Emerson Gallery Mon–Sat 10–4; Atrium Gallery during McLean Community Center hours",
     hz: "埃默森展厅 周一–周六 10–16；中庭展厅随麦克莱恩社区中心开放时间", p: "Free", pz: "免费",
@@ -371,13 +344,10 @@ CITIES.push({
     flag: "In McLean, about 25–30 minutes from downtown DC by car",
     flagz: "位于 McLean，自驾距市中心约 25–30 分钟",
     shows: [
-      { t: "(Not) Strictly Painting 15", s: "2026-09-10", e: "2026-11-07", d: "Juried regional survey of painting and of work that stretches what painting means", dz: "评审制区域绘画展，也收入拓展绘画边界的作品" },
-      { t: "Bernard/Bernie Boston Retrospective: A Photojournalist, Social Justice Advocate, and Family Man", sText: "November 6", sTextz: "11 月 6 日", eText: "February 24", eTextz: "2 月 24 日", d: "Retrospective of the Washington photojournalist who made the Flower Power photograph", dz: "华盛顿摄影记者 Bernie Boston 回顾展，代表作《Flower Power》" },
-      { t: "PhotoGenesis 2", sText: "November 20", sTextz: "11 月 20 日", eText: "February 24", eTextz: "2 月 24 日", d: "Second edition of MPA's regional photography survey", dz: "MPA 区域摄影展第二届" },
       { t: "Pieced Together, We Are Whole", sText: "January 12", sTextz: "1 月 12 日", eText: "March 20", eTextz: "3 月 20 日", d: "Group exhibition in the MPA galleries; the gallery has not yet published details", dz: "MPA 展厅群展，画廊尚未公布更多内容" }
     ] },
   { n: "Middle East Institute Arts and Culture Center", nz: "中东研究所艺术与文化中心", a: "1763 N Street NW",
-    h: "Mon–Fri 10–5", hz: "周一–周五 10–17", p: "Free", pz: "免费", u: "https://www.mei.edu/arts-culture",
+    h: "Mon–Fri 10–5", hz: "周一–周五 10–17", p: "Free", pz: "免费", u: "https://mei.edu/arts-culture/",
     free: true,
     shows: [
       { t: "El Marsam: Modern and Contemporary Art from Egypt", s: "2026-09-18", e: "2026-12-11", d: "More than 40 works tracing a century of Egyptian art, from Mahmoud Said to Youssef Nabil", dz: "逾 40 件作品，从 Mahmoud Said 到 Youssef Nabil，梳理埃及近百年艺术" }
@@ -387,11 +357,9 @@ CITIES.push({
     u: "https://www.pgparks.com/facilities/montpelier-arts-center", free: true,
     flag: "In Laurel, about 35 minutes from downtown DC", flagz: "位于 Laurel，距市中心约 35 分钟",
     shows: [
-      { t: "Unearthing Foundations, Hispanic Heritage Month Exhibition", s: "2026-09-11", e: "2026-11-01", d: "Hispanic Heritage Month group show in the Main Gallery", dz: "主展厅的西语裔传统月群展" },
       { t: "Native American Artists Exhibition", s: "2026-11-10", e: "2027-01-03", d: "Main Gallery group show of Native American artists", dz: "主展厅的美洲原住民艺术家群展" },
       { t: "An Exhibition in Celebration of Black History", s: "2027-01-12", e: "2027-03-07", d: "Black History Month group show in the Main Gallery", dz: "主展厅的黑人历史月群展" },
       { t: "15th Annual Artists on the Rise: Juried Teen Exhibition", s: "2027-03-17", e: "2027-04-18", d: "Juried show of work by teenage artists from the county", dz: "县内青少年艺术家评审展，第 15 届" },
-      { t: "Dandelion Black Women Artists", s: "2026-09-12", e: "2026-11-01", d: "Library Gallery group show by Black women artists", dz: "图书馆展厅：黑人女性艺术家群展" },
       { t: "Young Sam Yoon", s: "2026-11-11", e: "2027-01-03", d: "Solo show in the Library Gallery", dz: "图书馆展厅个展" },
       { t: "John T. Allen: The Virtual Flesh", s: "2027-01-13", e: "2027-02-28", d: "Solo show in the Library Gallery", dz: "图书馆展厅个展" }
     ] },
@@ -414,7 +382,6 @@ CITIES.push({
     flag: "A separate site from the main Phillips Collection on 21st Street, in Ward 8",
     flagz: "与 21 街的菲利普斯收藏馆本馆分属两处，位于华盛顿第八区",
     shows: [
-      { t: "Creative Aging", s: "2026-08-15", e: "2026-11-08", d: "Community exhibition of work made by older adults in the Phillips's programmes", dz: "社区展览，展出菲利普斯长者项目参与者的作品" },
       { t: "Art-Play-Practice", eText: "Long-term", eTextz: "长期", d: "Walk-in installation you can step inside, built from Sam Gilliam's Broad Cape", dz: "可走进其中的装置，灵感来自 Sam Gilliam 的《Broad Cape》" }
     ] },
   { n: "Prince George's African American Museum & Cultural Center", nz: "乔治王子县非裔美国人博物馆与文化中心", a: "4519 Rhode Island Avenue",
@@ -438,7 +405,6 @@ CITIES.push({
     flag: "On the Montgomery College Rockville campus, about 40 minutes from downtown DC; exhibitions run in the academic year only",
     flagz: "位于蒙哥马利学院罗克维尔校区，距市中心约 40 分钟；仅在学年期间办展",
     shows: [
-      { t: "Provisional Futures: Building as Revision", s: "2026-10-06", e: "2026-10-30", d: "Amir Harari, the gallery's collaborative artist in residence, on building and rebuilding", dz: "驻馆合作艺术家 Amir Harari 关于建造与重建的作品" },
       { t: "Katja Toporski", s: "2026-11-17", e: "2027-01-15", d: "Solo show by the Baltimore-based sculptor and installation artist", dz: "巴尔的摩雕塑与装置艺术家 Katja Toporski 个展" },
       { t: "Annual Student Exhibition", s: "2027-03-30", e: "2027-05-07", d: "Juried selection of work made by Montgomery College art students", dz: "蒙哥马利学院艺术专业学生作品评选展" }
     ] },
@@ -458,15 +424,19 @@ CITIES.push({
   { n: "The Athenaeum", nz: "雅典娜姆艺术馆", a: "201 Prince Street",
     h: "Thu–Sun 12–4", hz: "周四–周日 12–16", p: "Free", pz: "免费", u: "https://www.nvfaa.org/gallery",
     free: true,
-    flag: "In Old Town Alexandria, about 25 minutes from downtown DC; nothing is announced after 13 September 2026, so check before travelling",
-    flagz: "位于亚历山德里亚老城，距市中心约 25 分钟；2026 年 9 月 13 日之后尚无展览公布，出行前请确认",
-    shows: [] },
+    flag: "In Old Town Alexandria, about 25 minutes from downtown DC",
+    flagz: "位于亚历山德里亚老城，距市中心约 25 分钟",
+    shows: [
+      { t: "Markmaking", e: "2026-12-13", d: "Group show by Kim Abraham, Kung Chee Keong, Bart Dluhy and Lori Katz", dz: "金·亚伯拉罕、江志强（音译）、巴特·德鲁伊与洛里·卡茨四人群展" }
+    ] },
   { n: "SPAIN arts & culture", nz: "西班牙艺术与文化中心", a: "2801 16th Street NW",
     h: "Hours vary by exhibition; most events need an advance RSVP", hz: "开放时间随展览而定；多数活动需提前预约",
     p: "Free", pz: "免费", u: "https://www.spainculture.us/", free: true,
     flag: "Photo ID required at the door; check the current exhibition listing for its own hours",
     flagz: "入场须出示带照片的证件；开放时间请查看当期展览页面",
-    shows: [] }
+    shows: [
+      { t: "Portraits: 12 Lives, 12 Journeys", s: "2026-06-11", e: "2027-01-31", d: "Group exhibition of portraits exploring twelve lives and personal journeys", dz: "肖像群展，呈现十二段人生与个人旅程" }
+    ] }
 ]},
 
 { g: "Science & Nature", gz: "科学与自然",
@@ -485,7 +455,9 @@ CITIES.push({
       { t: "U.S. National Science Foundation Discovering Our Universe", s: "2026-07-01", eText: "Indefinitely", eTextz: "长期展出", d: "New astronomy hall on the instruments that changed what we know about the universe", dz: "新天文展厅：改变宇宙认知的观测工具" },
       { t: "The Art of Air and Space: Interpretations of Flight", s: "2026-07-01", e: "2027-07-01", d: "Opening show of the new Flight and the Arts Center, drawn from the museum's art collection", dz: "新设“飞行与艺术中心”开幕展，取自馆藏航空航天艺术品" },
       { t: "The Ascent of Rauschenberg: Reinventing the Art of Flight", s: "2026-07-01", e: "2027-07-01", d: "Robert Rauschenberg's prints and collages made around NASA missions", dz: "劳森伯格围绕 NASA 任务创作的版画与拼贴" },
-      { t: "Destination Moon", s: "2022-10-14", eText: "Indefinitely", eTextz: "长期展出", d: "How people first walked on the Moon, and how NASA plans to go back", dz: "人类首次登月的历程，以及重返月球的计划" }
+      { t: "Destination Moon", s: "2022-10-14", eText: "Indefinitely", eTextz: "长期展出", d: "How people first walked on the Moon, and how NASA plans to go back", dz: "人类首次登月的历程，以及重返月球的计划" },
+      { t: "At Home in Space", eText: "On view", eTextz: "现正展出", d: "New gallery on over 40 years of research into living and working in low Earth orbit, with a Destiny module mock-up", dz: "新展厅：展示人类在近地轨道生活与工作四十余年的研究成果，含“命运号”舱段模型" },
+      { t: "World War I: The Birth of Military Aviation", eText: "On view", eTextz: "现正展出", d: "Gallery 209 exhibit on how WWI defined military aviation, with aircraft including the Fokker D.VII and Sopwith Camel", dz: "209 号展厅：讲述一战如何定义军用航空，展出福克 D.VII、索普威斯骆驼等机型" }
     ] },
   { n: "National Museum of Natural History", nz: "国家自然历史博物馆", a: "10th St NW & Constitution Ave NW",
     h: "Daily 10–5:30, closed December 25", hz: "每日 10–17:30；12 月 25 日闭馆", p: "Free", pz: "免费",
@@ -524,12 +496,11 @@ CITIES.push({
     hz: "每日 10–16；11 月至次年 2 月的联邦假日闭馆；植物园园区每日 8–17，最晚入园 16:30，12 月 25 日闭园", p: "Free", pz: "免费",
     u: "https://usna.usda.gov/discover/gardens-collections/national-bonsai-penjing-museum/",
     free: true,
-    flag: "Museum under renovation from mid-August to early October 2026; parts are closed but all the trees stay on display",
-    flagz: "博物馆 2026 年 8 月中旬至 10 月初翻修，部分区域关闭，但所有树木照常展出",
     shows: [
       { t: "Japanese Pavilion", eText: "Permanent", eTextz: "常设", d: "Bonsai from the 1976 Japanese bicentennial gift of 53 trees that started the collection", dz: "1976 年日本赠送的 53 棵盆栽，馆藏由此开端" },
       { t: "Chinese Pavilion", eText: "Permanent", eTextz: "常设", d: "The penjing collection, trees and rocks composed as miniature landscapes", dz: "中国盆景藏品，树石组合的微缩山水" },
-      { t: "North American Pavilion", eText: "Permanent", eTextz: "常设", d: "Bonsai by North American growers, shown with viewing stones and companion plants", dz: "北美创作者的盆栽，与赏石、配植同场展出" }
+      { t: "North American Pavilion", eText: "Permanent", eTextz: "常设", d: "Bonsai by North American growers, shown with viewing stones and companion plants", dz: "北美创作者的盆栽，与赏石、配植同场展出" },
+      { t: "Branching Out: 50 Years of Bonsai at the National Arboretum", sText: "Fall 2026", sTextz: "2026 年秋", d: "History exhibition marking the museum's 50th anniversary, with docent tours and bonsai demonstrations", dz: "纪念博物馆建馆五十周年的历史展，配有导览与盆栽示范" }
     ] },
   { n: "National Geographic Museum of Exploration", nz: "国家地理探索博物馆", a: "1600 M St NW",
     h: "Daily 9–7, last entry 6", hz: "每日 9–19，最晚入场 18:00",
@@ -543,7 +514,8 @@ CITIES.push({
       { t: "Geoverse", eText: "Ongoing", eTextz: "持续展出", d: "Immersive theatre running a rotating programme of landscape and wildlife films", dz: "沉浸式影院，轮换播放风景与野生动物影片" },
       { t: "The Archives", eText: "Ongoing", eTextz: "持续展出", d: "Artifacts, iconic images and interactive media from National Geographic's own history", dz: "国家地理自身历史的文物、经典影像与互动媒体" },
       { t: "Magazine Gallery", eText: "Ongoing", eTextz: "持续展出", d: "Digital wall of National Geographic magazine covers from 1888 to the present", dz: "1888 年至今《国家地理》杂志封面数字墙" },
-      { t: "In Focus", eText: "Permanent", eTextz: "常设", d: "Permanent display of celebrated National Geographic photographs", dz: "国家地理经典摄影常设陈列" }
+      { t: "In Focus", eText: "Permanent", eTextz: "常设", d: "Permanent display of celebrated National Geographic photographs", dz: "国家地理经典摄影常设陈列" },
+      { t: "Rolex Explorer's Landing", eText: "Permanent", eTextz: "常设", d: "Permanent gallery on National Geographic Explorers' work, with artifacts including a replica Denise submersible and Sylvia Earle's JIM suit", dz: "常设展厅，呈现国家地理探险家的工作，展出 Denise 潜水器复制品、西尔维娅·厄尔 JIM 潜水服等文物" }
     ] },
   { n: "National Museum of Health and Medicine", nz: "国家健康与医学博物馆", a: "2500 Linden Ln",
     h: "Wed–Sun 10–5:30", hz: "周三–周日 10:00–17:30", p: "Free", pz: "免费",
@@ -666,11 +638,6 @@ CITIES.push({
     flag: "In Greenbelt, MD, about 35 minutes from downtown DC; closes whenever Goddard shuts for severe weather",
     flagz: "位于 Greenbelt，距市中心约 35 分钟；恶劣天气戈达德中心关闭时同步闭馆",
     shows: [] },
-  { n: "Patuxent Research Refuge National Wildlife Visitor Center", nz: "帕塔克森特研究保护区国家野生动物游客中心", a: "10901 Scarlet Tanager Loop",
-    h: "Wed–Sat 10–4; closed federal holidays", hz: "周三–周六 10–16；联邦假日闭馆", p: "Free", pz: "免费",
-    u: "https://www.fws.gov/refuge/patuxent-research/visit-us", free: true,
-    flag: "In Laurel, MD, about 40 minutes from downtown DC", flagz: "位于 Laurel，距市中心约 40 分钟",
-    shows: [] },
   { n: "Potomac Overlook Regional Park Nature Center", nz: "波托马克观景区域公园自然中心", a: "2845 North Marcey Road",
     h: "Tue–Sat 10–5, Sun 1–5; closed Mondays, Thanksgiving, Christmas Eve and Christmas Day",
     hz: "周二–周六 10–17，周日 13–17；周一、感恩节、平安夜、圣诞节闭馆", p: "Free", pz: "免费",
@@ -701,11 +668,11 @@ CITIES.push({
     flagz: "位于美国专利商标局 Madison 大楼内：成人须出示美国政府签发的带照片证件，驾照须符合 REAL ID 规定；位于 Alexandria，距市中心约 20 分钟",
     shows: [] },
   { n: "National Library of Medicine", nz: "美国国家医学图书馆", a: "8600 Rockville Pike",
-    h: "Reading room by appointment Mon–Thu 8:30–5; closed Fridays, weekends and federal holidays",
-    hz: "阅览室需预约，周一–周四 8:30–17；周五、周末与联邦假日闭馆", p: "Free", pz: "免费",
+    h: "History of Medicine Reading Room Mon–Thu 8:30–5 by appointment; closed Fridays, weekends and federal holidays",
+    hz: "医学史阅览室周一–周四 8:30–17:00，须预约；周五、周末及联邦假日闭馆", p: "Free", pz: "免费",
     u: "https://www.nlm.nih.gov/hmd/about/exhibition/index.html", free: true,
-    flag: "Inside the gated NIH campus: visitors 16 and over need government-issued photo ID and must clear the Gateway Center screening. In Bethesda, about 30 minutes from downtown DC",
-    flagz: "位于门禁管理的 NIH 园区内：16 岁以上须出示政府签发的带照片证件并通过 Gateway Center 安检；位于 Bethesda，距市中心约 30 分钟",
+    flag: "Inside the gated NIH campus: visitors 16 and over need REAL ID-compliant, government-issued photo ID and must clear Gateway Center screening; weekdays only. In Bethesda, about 30 minutes from downtown DC",
+    flagz: "位于门禁管理的 NIH 园区内：16 岁以上须出示符合 REAL ID 规定的政府签发带照片证件并通过 Gateway Center 安检，仅工作日开放；位于 Bethesda，距市中心约 30 分钟",
     shows: [] },
   { n: "Prince William Forest Park", nz: "威廉王子森林公园", a: "18100 Park Headquarters Road",
     h: "Park daily sunrise–sunset; visitor center daily 9–5 in summer, shorter in winter; closed Thanksgiving, Christmas and New Year's Day",
@@ -731,13 +698,6 @@ CITIES.push({
     free: true,
     flag: "About 25 minutes from downtown DC; the building opens weekends only in summer and midwinter",
     flagz: "距华盛顿市中心约 25 分钟车程；夏季与隆冬室内展馆仅周末开放",
-    shows: [] },
-  { n: "National Library of Medicine Exhibition Program", nz: "美国国家医学图书馆展览项目", a: "8600 Rockville Pike",
-    h: "History of Medicine Reading Room Mon–Thu 8:30–5 by appointment; closed Fridays, weekends and federal holidays",
-    hz: "医学史阅览室周一–周四 8:30–17:00，须预约；周五、周末及联邦假日闭馆", p: "Free", pz: "免费",
-    u: "https://www.nlm.nih.gov/hmd/about/exhibition/index.html", free: true,
-    flag: "About 30 minutes from downtown DC, on the NIH campus: a REAL ID-compliant photo ID and security screening are required, and it is weekdays only",
-    flagz: "距华盛顿市中心约 30 分钟车程，位于 NIH 园区：须携带符合 REAL ID 的带照片证件并通过安检，仅工作日开放",
     shows: [] },
   { n: "Croydon Creek Nature Center", nz: "克罗伊登溪自然中心", a: "852 Avery Rd",
     h: "Tue–Sat 9–4, Sun 1–4; closed Mondays", hz: "周二–周六 9:00–16:00，周日 13:00–16:00；周一闭馆", p: "Free",
@@ -871,8 +831,8 @@ CITIES.push({
     h: "Daily 10–5:30", hz: "每天 10–17:30",
     p: "Free; free timed-entry passes required for the Permanent Exhibition only",
     pz: "免费；仅常设展需预约免费定时票", u: "https://www.ushmm.org/information/exhibitions/museum-exhibitions", free: true,
-    flag: "Timed passes are needed only for the Permanent Exhibition, not for Daniel's Story or the other displays.",
-    flagz: "仅常设展需要定时票，《Daniel's Story》及其他展厅无需预约。",
+    flag: "Timed passes are needed only for the Permanent Exhibition, not for Daniel's Story or the other displays. The Permanent Exhibition is expected to close to the public in January 2027 for a multi-year rebuild; the special exhibition \"Auschwitz. Not Long Ago. Not Far Away.\" is due to open January 4, 2027 in its place, free to the public.",
+    flagz: "仅常设展需要定时票，《Daniel's Story》及其他展厅无需预约。常设展预计 2027 年 1 月闭展，启动为期数年的重建；特展《奥斯威辛：不久以前，不远之处》预计 2027 年 1 月 4 日接档开幕，面向公众免费开放。",
     shows: [
       { t: "The Holocaust", eText: "Permanent", eTextz: "常设", d: "The museum's main narrative history, with artifacts, film footage and survivor accounts", dz: "以实物、影像与幸存者证词构成的大屠杀通史主展" },
       { t: "Remember the Children: Daniel's Story", eText: "Permanent", eTextz: "常设", d: "The Holocaust told through one child's experience; recommended for ages eight and up", dz: "以一个孩子的经历讲述大屠杀，建议 8 岁以上观看" },
@@ -901,7 +861,7 @@ CITIES.push({
     flag: "Hours change by season (longer in spring and summer) and tickets are timed; book ahead.",
     flagz: "开放时间随季节变动（春夏更长），且为定时票，建议提前预订。",
     shows: [
-      { t: "Camouflage: Designed to Deceive", s: "2026-03-01", d: "The history of military camouflage and its links to espionage and deception", dz: "军事伪装史及其与间谍欺敌手段的关联" },
+      { t: "Camouflage: Designed to Deceive", s: "2026-03-01", eText: "Through the end of 2026", eTextz: "至 2026 年底", d: "The history of military camouflage and its links to espionage and deception", dz: "军事伪装史及其与间谍欺敌手段的关联" },
       { t: "Spying That Shaped History", eText: "Permanent", eTextz: "常设", d: "Espionage from the American Revolution to cyber warfare, told with real artifacts", dz: "从独立战争到网络战的间谍史与真实文物" },
       { t: "Stealing Secrets", eText: "Permanent", eTextz: "常设", d: "Spy gadgets and the tradecraft used to take information without being seen", dz: "间谍装备与不动声色窃取情报的技术" },
       { t: "An Uncertain World", eText: "Permanent", eTextz: "常设", d: "How intelligence agencies operate today and who is meant to oversee them", dz: "当代情报机构如何运作，又由谁监督" }
@@ -927,7 +887,7 @@ CITIES.push({
     p: "Free with suggested donation; some special exhibitions charge a separate fee",
     pz: "免费，建议捐赠；部分特展另行收费", u: "https://capitaljewishmuseum.org/calendar/?all_exhibitions=1", free: true,
     shows: [
-      { t: "Esther Bubley: Photographing the Homefront", s: "2026-10-22", d: "Esther Bubley's 1940s photographs of wartime Washington and its people", dz: "布布利镜头下 1940 年代战时华盛顿及其居民" },
+      { t: "Esther Bubley: Photographing the Homefront", s: "2026-10-22", e: "2027-02-28", d: "Esther Bubley's 1940s photographs of wartime Washington and its people", dz: "布布利镜头下 1940 年代战时华盛顿及其居民" },
       { t: "America250 at the Capital Jewish Museum", sText: "Opening 2026", sTextz: "2026 年开幕", d: "The museum's contribution to the nation's 250th-anniversary programme", dz: "该馆为建国 250 周年推出的展览项目" },
       { t: "What is Jewish Washington?", eText: "Permanent", eTextz: "常设", d: "The core exhibition on two centuries of Jewish life in the capital", dz: "讲述首都两百年犹太生活的核心常设展" },
       { t: "The Historic Sanctuary", eText: "Permanent", eTextz: "常设", d: "The 1876 Adas Israel synagogue, moved to this site and restored", dz: "迁建至此并复原的 1876 年阿达斯以色列会堂" },
@@ -937,7 +897,7 @@ CITIES.push({
     h: "Thu–Sun 12–6", hz: "周四–周日 12–18", p: "Free", pz: "免费",
     u: "https://dchistory.org/current-exhibits/", free: true,
     shows: [
-      { t: "Class Action: Education and Opportunity in the Nation's Capital", sText: "Now on view", sTextz: "展出中", d: "DC's schools, teachers and students, and the fight for Black educational excellence", dz: "华府的学校、师生与争取黑人教育卓越的历程" },
+      { t: "Class Action: Education and Opportunity in the Nation's Capital", eText: "On view through 2030", eTextz: "展至 2030 年", d: "DC's schools, teachers and students, and the fight for Black educational excellence", dz: "华府的学校、师生与争取黑人教育卓越的历程" },
       { t: "DC Hall of History", eText: "Permanent", eTextz: "常设", d: "A 40-foot panoramic timeline of the city's history", dz: "40 英尺全景式的华府历史时间线" },
       { t: "Carnegie Gallery", eText: "Permanent", eTextz: "常设", d: "Sixteen large historical images about the Carnegie Library building itself", dz: "16 幅大型历史影像，讲述卡内基图书馆建筑本身" }
     ] },
@@ -977,7 +937,9 @@ CITIES.push({
     u: "https://nleomf.org/museum/exhibits/",
     flag: "Only open Thursday to Saturday — Tuesday and Wednesday are private group bookings and Sunday and Monday are closed",
     flagz: "每周仅周四至周六对公众开放；周二、周三为团体包场，周日、周一闭馆",
-    shows: [] },
+    shows: [
+      { t: "Without Warning: Ending the Terror of the D.C. Snipers", sText: "Since May 2026", sTextz: "2026 年 5 月起", eText: "Through December 2027", eTextz: "展至 2027 年 12 月", d: "The October 2002 D.C.-area sniper attacks, with the gunmen's modified vehicle and the rifle used in the shootings", dz: "2002 年 10 月华盛顿地区狙击案，展出枪手改装的车辆与作案步枪" }
+    ] },
   { n: "Department of the Interior Museum", nz: "内政部博物馆", a: "Stewart Lee Udall Building, 1849 C St NW",
     h: "Mon–Fri 9–5, closed federal holidays", hz: "周一–周五 9:00–17:00，联邦假日闭馆",
     p: "Free; guided tours of the New Deal murals are also free but must be booked in advance",
@@ -1016,9 +978,7 @@ CITIES.push({
     free: true, flag: "In Arlington, Virginia, about 15 minutes from downtown DC; weekends only",
     flagz: "位于弗吉尼亚州 Arlington，距市中心约 15 分钟；仅周末开放",
     shows: [
-      { t: "First in Frame: Arlington's Early Residents", sText: "From April 11", sTextz: "4 月 11 日起", eText: "Through September 28", eTextz: "至 9 月 28 日", d: "Early photographs and records of the families who first settled the county", dz: "早期照片与档案，讲述最初定居此地的家庭" },
-      { t: "Mapping the Federal City, 1791: Arlington in the Original District", sText: "From April 11", sTextz: "4 月 11 日起", eText: "Through September 28", eTextz: "至 9 月 28 日", d: "Maps of the land Arlington occupied when the District of Columbia was first surveyed", dz: "地图呈现首都最初勘界时阿灵顿所在的土地" },
-      { t: "Who Decides? Governing Arlington Through Time", sText: "From May 18", sTextz: "5 月 18 日起", eText: "Through September 15", eTextz: "至 9 月 15 日", d: "How the county has been governed, from colonial courts to the county board", dz: "从殖民时期法庭到今日县议会的治理变迁" }
+      { t: "Changemakers 250", s: "2026-06-13", e: "2026-12-31", d: "The latest edition of the museum's rotating Changemakers poster exhibit", dz: "博物馆轮展「变革者」海报展的最新一期" }
     ] },
   { n: "Freeman Store and Museum", nz: "弗里曼商店博物馆", a: "131 Church Street NE",
     h: "Wed–Sun 12–4, March to December; January and February by appointment",
@@ -1055,11 +1015,11 @@ CITIES.push({
       { t: "Architect Victor Gruen and the American Century", s: "2026-03-31", d: "The Vienna-born architect who designed the first enclosed American shopping mall", dz: "维也纳出生的建筑师，设计了美国第一座封闭式购物中心" }
     ] },
   { n: "Historic Blenheim and the Civil War Interpretive Center", nz: "布伦海姆古宅与内战阐释中心", a: "3610 Old Lee Highway",
-    h: "Wed–Sat 10–3; free house tours Saturdays at 1; grounds dawn to dusk",
-    hz: "周三–周六 10–15；宅邸免费导览周六 13:00；园区日出至日落开放", p: "Free", pz: "免费",
+    h: "Wed–Sat 10–3; free house tours Saturdays at 1, limited to 15 people; grounds dawn to dusk",
+    hz: "周三–周六 10–15；宅邸免费导览周六 13:00，限 15 人；园区日出至日落开放", p: "Free", pz: "免费",
     u: "https://www.fairfaxva.gov/Fun-Facilities/Cultural-Arts-and-History/Historic-Blenheim-Tours-and-History", free: true,
-    flag: "In Fairfax, Virginia, about 35 minutes from downtown DC; the graffiti attic is seen on the Saturday 1pm tour only",
-    flagz: "位于弗吉尼亚州 Fairfax，距市中心约 35 分钟；涂鸦阁楼仅可随周六 13:00 导览参观",
+    flag: "In Fairfax, Virginia, about 35 minutes from downtown DC; the graffiti attic of the 1859 house is seen on the Saturday 1pm tour only",
+    flagz: "位于弗吉尼亚州 Fairfax，距市中心约 35 分钟；1859 年宅邸的涂鸦阁楼仅可随周六 13:00 导览参观",
     shows: [] },
   { n: "House of the Temple", nz: "共济会圣殿之屋", a: "1733 16th Street NW",
     h: "Guided tours Mon–Thu, roughly 10–3; library Mon–Thu 9–4:30",
@@ -1073,7 +1033,9 @@ CITIES.push({
     pz: "免费", u: "https://msrc.howard.edu/", free: true,
     flag: "Call or email ahead — the gallery is inside Founders Library and is not always staffed",
     flagz: "请提前致电或发邮件确认，展厅位于 Founders 图书馆内，并非全天有人值守",
-    shows: [] },
+    shows: [
+      { t: "Necessary Means: Adreinne Waheed on Gathering & Power", sText: "Opened October 2026", sTextz: "2026 年 10 月开幕", d: "Photography on protest and community, built around the artist's time at Howard, with Howard University Gallery of Art and Art Bridges", dz: "以摄影记录抗议与社区生活，取材于艺术家在霍华德大学的经历，与霍华德大学艺术馆及 Art Bridges 联合呈现" }
+    ] },
   { n: "Latvian Museum", nz: "拉脱维亚博物馆", a: "400 Hurley Avenue",
     h: "By appointment only", hz: "仅限预约参观", p: "Admission not published; arrange a visit by email",
     pz: "官网未公布门票信息；请发邮件预约参观", u: "https://www.latvianmuseum.org/",
@@ -1092,7 +1054,6 @@ CITIES.push({
     h: "Mon–Thu 9:30–9, Fri–Sat 9:30–5:30, Sun 1–5", hz: "周一–周四 9:30–21，周五–周六 9:30–17:30，周日 13–17",
     p: "Free", pz: "免费", u: "https://www.dclibrary.org/using-the-library/public-art-exhibits", free: true,
     shows: [
-      { t: "Concopia", s: "2026-09-09", e: "2026-10-22", d: "A short-run gallery show in the library's rotating exhibition space", dz: "图书馆轮展空间的短期展览" },
       { t: "Art Bank: New Work from the Collection", s: "2026-04-21", eText: "Through April 2027", eTextz: "展至 2027 年 4 月", d: "Recent acquisitions from the DC government's Art Bank collection, on floor 4", dz: "四楼展出华盛顿市政府 Art Bank 收藏的新入藏作品" },
       { t: "Grounding Our Dreams/Dreaming New Ground: Art Enables at 25", s: "2026-10-07", e: "2027-01-18", d: "Twenty-five years of work from Art Enables, a DC studio for artists with disabilities", dz: "回顾华盛顿残障艺术家工作室 Art Enables 二十五年的创作" },
       { t: "Up From the People", eText: "Permanent", eTextz: "常设", d: "The library's permanent fourth-floor exhibition on Martin Luther King Jr. and Washington", dz: "四楼常设展，讲述马丁·路德·金与华盛顿的关系" },
@@ -1121,7 +1082,6 @@ CITIES.push({
     p: "$15; free for children under 10", pz: "$15；10 岁以下儿童免费", u: "https://mpp-dc.org/exhibitions/",
     flag: "Open Friday to Sunday only", flagz: "仅周五至周日开放",
     shows: [
-      { t: "Dis-play-ced", eText: "Now on exhibit", eTextz: "正在展出", d: "Photographs, records and archival material on a century of Palestinian sport", dz: "以照片与档案梳理一个世纪的巴勒斯坦体育史" },
       { t: "From Lily's View", eText: "Now on exhibit", eTextz: "正在展出", d: "Photographs by the late Palestinian American photojournalist Lillian I. Bandak", dz: "已故巴勒斯坦裔美国摄影记者 Lillian I. Bandak 的作品" }
     ] },
   { n: "National Capital Radio & Television Museum", nz: "国家首都广播与电视博物馆", a: "2608 Mitchellville Road",
@@ -1138,7 +1098,9 @@ CITIES.push({
     pz: "成人（14–64 岁）$15；少儿（2–13 岁）$10；65 岁以上长者及退伍军人 $13；2 岁以下免费", u: "https://www.dctrolley.org/",
     flag: "In Colesville, about 35 minutes from downtown DC; admission includes unlimited trolley rides",
     flagz: "位于 Colesville，距华盛顿市中心约 35 分钟；门票含无限次乘车",
-    shows: [] },
+    shows: [
+      { t: "Building the Region: 50 Years of Washington Metrorail", s: "2026-08-29", eText: "Ongoing", eTextz: "持续展出", d: "The planning, design, construction and opening of the Washington Metro system", dz: "讲述华盛顿地铁的规划、设计、建设与开通" }
+    ] },
   { n: "National Cryptologic Museum", nz: "国家密码博物馆", a: "8290 Colony Seven Road",
     h: "Tue–Fri 10–4; closed federal holidays", hz: "周二–周五 10–16；联邦假日闭馆", p: "Free", pz: "免费",
     u: "https://www.nsa.gov/museum/", free: true,
@@ -1243,10 +1205,11 @@ CITIES.push({
     flagz: "仅工作日开放，入内需过机场式安检；展览均在一层，自助参观",
     shows: [
       { t: "Revolutionary Arguments: The Legal Fight for Independence", eText: "Long-term", eTextz: "长期", d: "America 250 display on the lawyers and future Justices who argued the case for independence", dz: "建国 250 周年展，讲述为独立辩护的律师与未来大法官" },
-      { t: "Integration Must Proceed Forthwith", eText: "Temporary exhibit", eTextz: "临时展", d: "The 1957 Little Rock school integration, with the original judge's bench from the Arkansas district court", dz: "1957 年小石城校园种族融合事件，展出阿肯色联邦法院原审判席" },
+      { t: "Integration Must Proceed Forthwith", e: "2026-12-30", d: "The 1957 Little Rock school integration, with the original judge's bench from the Arkansas district court", dz: "1957 年小石城校园种族融合事件，展出阿肯色联邦法院原审判席" },
       { t: "From Petition to Opinion: How the Supreme Court Works", eText: "Long-term", eTextz: "长期", d: "Follows one case from filing through argument to a written opinion", dz: "跟随一起案件从立案、辩论到判决书成文的全过程" },
       { t: "Harlan Fiske Stone: A Man for All Seats", eText: "Long-term", eTextz: "长期", d: "The only Justice to have sat in every seat on the Bench, 1925 to 1946", dz: "1925 至 1946 年间坐遍法官席每个座位的唯一一位大法官" },
-      { t: "The Triumph of Justice: Adolph Weinman's Courtroom Frieze", eText: "Long-term", eTextz: "长期", d: "How the four sculpted panels on the courtroom walls were designed and carved", dz: "法庭墙上四幅雕塑饰带的设计与雕刻过程" }
+      { t: "The Triumph of Justice: Adolph Weinman's Courtroom Frieze", eText: "Long-term", eTextz: "长期", d: "How the four sculpted panels on the courtroom walls were designed and carved", dz: "法庭墙上四幅雕塑饰带的设计与雕刻过程" },
+      { t: "In Re Lady Lawyers: The Rise of Women Attorneys and the Supreme Court", eText: "Long-term", eTextz: "长期", d: "Women's path to the Court's bar, from Belva Lockwood's 1879 admission to today's women Justices", dz: "从 1879 年洛克伍德获准进入法院律师名录，到今日的女性大法官" }
     ] },
   { n: "Charles Sumner School Museum and Archives", nz: "查尔斯·萨姆纳学校博物馆与档案馆", a: "1201 17th Street NW",
     h: "Mon–Fri 9–5", hz: "周一–周五 9–17", p: "Free", pz: "免费",
@@ -1277,10 +1240,10 @@ CITIES.push({
       { t: "People's Voices Gallery: Witnesses to History", eText: "Permanent", eTextz: "常设", d: "Ushers, chefs and florists describe working in the residence", dz: "引座员、厨师与花艺师讲述在总统官邸工作的日子" }
     ] },
   { n: "United States Capitol Visitor Center", nz: "美国国会大厦游客中心", a: "First Street NE",
-    h: "Mon–Sat 8:30–4:30, closed Sundays and federal holidays", hz: "周一–周六 8:30–16:30，周日及联邦假日闭馆",
+    h: "Mon–Sat 8:30–4:30; closed Sundays, Thanksgiving, Christmas Day, New Year's Day and Inauguration Day", hz: "周一–周六 8:30–16:30；周日、感恩节、圣诞节、元旦及总统就职日闭馆",
     p: "Free", pz: "免费", u: "https://www.visitthecapitol.gov/explore/exhibitions", free: true,
-    flag: "Free timed passes and airport-style screening required; without a reservation, arrive by 2:30",
-    flagz: "需免费定时票并通过安检；无预约者建议 14:30 前抵达",
+    flag: "Free timed passes and airport-style screening required; without a reservation, arrive by 2:30. The Exhibition Hall itself needs no separate booking, but a Capitol building tour does",
+    flagz: "需免费定时票并通过安检；无预约者建议 14:30 前抵达。展览厅本身无需额外预约，但参观国会大厦本体的导览需另行预约",
     shows: [
       { t: "Spirit of '76", s: "2026-02-27", e: "2027-04-10", d: "How Congress and the public marked the Declaration's big anniversaries, with the 1876 Centennial Safe", dz: "国会与民众如何纪念《独立宣言》各周年，含 1876 年百年纪念保险箱" },
       { t: "Exhibition Hall", eText: "Permanent", eTextz: "常设", d: "The standing display on Congress and the Capitol, with a touchable dome model and Democracy Lab", dz: "关于国会与国会大厦的常设展，含可触摸穹顶模型与民主实验室" }
@@ -1346,8 +1309,8 @@ CITIES.push({
   { n: "Great Falls Tavern Visitor Center, Chesapeake & Ohio Canal National Historical Park", nz: "大瀑布客栈游客中心（切萨皮克与俄亥俄运河国家历史公园）", a: "11710 MacArthur Boulevard",
     h: "Towpath and grounds open daily; visitor center Wed–Sun, hours vary by season — check before travelling",
     hz: "纤道与园区每日开放；游客中心周三–周日开放，时间随季节变动，出发前请查询",
-    p: "Great Falls entrance pass: $20 per vehicle, $15 motorcycle, $10 per person on foot or bike, valid 7 days; annual pass $35; America the Beautiful passes accepted",
-    pz: "大瀑布区入园证：每车 $20，摩托车 $15，步行或骑行每人 $10，7 天内有效；年票 $35；接受 America the Beautiful 通行证",
+    p: "Great Falls entrance pass: $20 per vehicle, $15 motorcycle, $10 per person on foot or bike, valid 7 days; annual pass $35; America the Beautiful passes accepted; the fee applies only to the Great Falls area, the rest of the park is free",
+    pz: "大瀑布区入园证：每车 $20，摩托车 $15，步行或骑行每人 $10，7 天内有效；年票 $35；接受 America the Beautiful 通行证；门票仅适用于大瀑布区域，公园其余部分免费",
     u: "https://www.nps.gov/choh/planyourvisit/greatfallstavernvisitorcenter.htm",
     flag: "About 35 minutes from downtown DC; the park takes no cash, and the Great Falls parking lot fills on fine weekends",
     flagz: "距华盛顿市中心约 35 分钟车程；园区不收现金，天气好的周末大瀑布停车场常满",
@@ -1372,16 +1335,6 @@ CITIES.push({
     free: true, flag: "Visits are by reservation only — book ahead through the museum's website",
     flagz: "参观须提前预约，请通过官网预订",
     shows: [] },
-  { n: "U.S. Capitol Visitor Center Exhibition Hall", nz: "美国国会大厦游客中心展览厅", a: "First St NE",
-    h: "Mon–Sat 8:30–4:30; closed Sundays, Thanksgiving, Christmas Day, New Year's Day and Inauguration Day",
-    hz: "周一–周六 8:30–16:30；周日、感恩节、圣诞节、元旦及总统就职日闭馆", p: "Free", pz: "免费",
-    u: "https://www.visitthecapitol.gov/explore/exhibitions", free: true,
-    flag: "Security screening at entry; the Exhibition Hall is free and needs no tour booking, though a Capitol building tour does",
-    flagz: "入口设安检；展览厅免费且无需预约，但参观国会大厦本体的导览需另行预约",
-    shows: [
-      { t: "Spirit of '76", s: "2026-02-27", e: "2027-04-10", d: "Original documents and objects on how Congress marked the Declaration's milestone anniversaries", dz: "原始文献与实物，讲述国会如何纪念《独立宣言》的各个周年" },
-      { t: "Exhibition Hall", eText: "Permanent", eTextz: "常设", d: "The standing display on the history of Congress and the Capitol, with a touchable dome model", dz: "关于国会与国会大厦历史的常设展，含可触摸的穹顶模型" }
-    ] },
   { n: "Bowie Railroad Museum", nz: "鲍伊铁路博物馆", a: "8614 Chestnut Ave",
     h: "Sat–Sun 11–4", hz: "周六、周日 11:00–16:00",
     p: "Free; donations welcome. Staff-led tours Mon–Fri for groups of 10 or more, $6 per person",
@@ -1404,14 +1357,6 @@ CITIES.push({
     flag: "Inside NRA headquarters in Fairfax, VA, about 40 minutes from downtown DC",
     flagz: "位于弗吉尼亚州 Fairfax 的 NRA 总部大楼内，距市中心约 40 分钟",
     shows: [] },
-  { n: "Historic Blenheim and Civil War Interpretive Center", nz: "布伦海姆古宅与内战阐释中心", a: "3610 Blenheim Blvd",
-    h: "Wed–Sat 10–3; grounds dawn to dusk; free guided tour Saturdays at 1",
-    hz: "周三–周六 10–15；园区 天亮–天黑；周六 13:00 免费导览", p: "Free", pz: "免费",
-    u: "https://www.fairfaxva.gov/Fun-Facilities/Cultural-Arts-and-History/Historic-Blenheim-Tours-and-History",
-    free: true,
-    flag: "In Fairfax, VA, about 40 minutes from downtown DC; the 1859 house is seen only on the Saturday 1pm tour, limited to 15 people",
-    flagz: "位于弗吉尼亚州 Fairfax，距市中心约 40 分钟；1859 年宅邸仅在周六 13:00 导览中开放，限 15 人",
-    shows: [] },
   { n: "Reston Museum", nz: "雷斯顿博物馆", a: "1639 Washington Plaza",
     h: "Tue–Fri and Sun 11–4, Sat 10–4; closed Mondays", hz: "周二–周五、周日 11–16，周六 10–16；周一闭馆",
     p: "Free", pz: "免费", u: "https://www.restonmuseum.org/current-exhibitions", free: true,
@@ -1433,7 +1378,8 @@ CITIES.push({
       { t: "Interwoven: A Tradition of Textiles", s: "2026-06-06", e: "2027-01-03", d: "Textiles from the Hillwood collection shown alongside the tradition they come from", dz: "馆藏纺织品与其所属传统并置展出" },
       { t: "Portrait of Lloyd Patterson", s: "2022-04-19", e: "2027-03-31", d: "A single-portrait display of the African American who settled in the Soviet Union", dz: "单幅肖像展，主角是移居苏联的非裔美国人" },
       { t: "Gold: Celebrating 50 Years of Beauty at Hillwood", s: "2027-02-13", e: "2027-06-13", d: "Gold objects from the collection marking the museum's fiftieth year", dz: "馆藏金器展，纪念博物馆开放五十周年" },
-      { t: "The Connoisseur's Closet: The Fashion and Jewelry of Marjorie Merriweather Post", s: "2027-06-05", e: "2028-01-09", d: "Clothes and jewels worn by Hillwood's founder, drawn from her own wardrobe", dz: "庄园创办人衣橱中的服饰与珠宝" }
+      { t: "The Connoisseur's Closet: The Fashion and Jewelry of Marjorie Merriweather Post", s: "2027-06-05", e: "2028-01-09", d: "Clothes and jewels worn by Hillwood's founder, drawn from her own wardrobe", dz: "庄园创办人衣橱中的服饰与珠宝" },
+      { t: "A Woven Wonderland", s: "2026-11-24", e: "2027-01-03", d: "Holiday trees and decorations throughout the mansion and gardens, inspired by the Interwoven textile exhibition", dz: "灵感源自“交织”纺织展，节日装饰树与陈设遍布宅邸与花园" }
     ] },
   { n: "Dumbarton Oaks Research Library and Collection", nz: "敦巴顿橡树园研究图书馆与收藏", a: "1703 32nd St NW",
     h: "Museum Tue–Sun 11:30–5:30; garden Tue–Sun 2–6 (Mar 1–Oct 31) and 2–5 (Nov 1–Dec 31); closed federal holidays",
@@ -1527,7 +1473,7 @@ CITIES.push({
   { n: "DAR Museum", nz: "美国革命女儿会博物馆", a: "1776 D St NW",
     h: "Mon–Fri 10–4, Sat 10–5; closed Sundays and federal holidays",
     hz: "周一–周五 10–16，周六 10–17；周日及联邦假日闭馆", p: "Free", pz: "免费",
-    u: "https://www.dar.org/museum/exhibitions", free: true,
+    u: "https://www.dar.org/collections/museum/exhibitions", free: true,
     shows: [
       { t: "Revolution in Their Words", s: "2026-03-27", e: "2027-03-27", d: "Firsthand accounts of the Revolution in four sections: diplomacy, the people, resistance and print", dz: "以外交、民众、抵抗与印刷四部分呈现革命亲历者的自述" },
       { t: "DAR Museum Period Rooms", eText: "Permanent", eTextz: "常设", d: "Thirty-one rooms, each furnished as a different American time and place", dz: "31 间时代厅室，各自还原美国不同时期与地域的居室" }
@@ -1569,13 +1515,17 @@ CITIES.push({
     u: "https://montgomeryparks.org/parks-and-trails/josiah-henson-museum-and-park/",
     flag: "In North Bethesda, about 30 minutes from downtown DC; parking is 1.5 blocks away at Wall Local Park",
     flagz: "位于北贝塞斯达，距市中心约 30 分钟；停车场在一个半街区外的 Wall Local Park",
-    shows: [] },
+    shows: [
+      { t: "Family Reunion Memorial Quilt", eText: "Permanent", eTextz: "常设", d: "A handmade memorial quilt gifted by descendants of Josiah Henson during a family reunion", dz: "乔赛亚·汉森后裔在家族团聚时捐赠的手工纪念被" }
+    ] },
   { n: "Lee-Fendall House Museum & Garden", nz: "李-芬德尔故居博物馆与花园", a: "614 Oronoco Street",
     h: "Wed–Sat 10–4, Sun 1–4", hz: "周三–周六 10–16，周日 13–16", p: "Admission $10", pz: "门票 $10",
     u: "https://leefendallhouse.org/",
     flag: "In Old Town Alexandria, about 25 minutes from downtown DC",
     flagz: "位于亚历山德里亚老城，距市中心约 25 分钟",
-    shows: [] },
+    shows: [
+      { t: "At Home with Henry \"Light Horse Harry\" Lee", s: "2026-07-05", e: "2026-12-31", d: "An America250-themed exhibit on the house's ties to Revolutionary War cavalry officer Henry \"Light Horse Harry\" Lee", dz: "美国建国 250 周年主题展览，讲述故居与独立战争骑兵军官“轻骑哈利”亨利·李的渊源" }
+    ] },
   { n: "Marietta House Museum", nz: "玛丽埃塔故居博物馆", a: "5626 Bell Station Road",
     h: "Thu–Sun 11–4; tours at 11, 1 and 3", hz: "周四–周日 11–16；导览 11:00、13:00、15:00",
     p: "Adults $5; free for children 12 and under and active military; the outdoor walking tour is free",
@@ -1587,8 +1537,8 @@ CITIES.push({
     h: "Closed for rehabilitation; normally Thu–Sat 9–5 with tours on the hour except noon",
     hz: "因修缮闭馆；平时为 周四–周六 9–17，除中午外每小时一场导览", p: "Free", pz: "免费",
     u: "https://www.nps.gov/mamc/planyourvisit/index.htm", free: true,
-    flag: "Closed for rehabilitation from 9 September 2026, expected to reopen in early 2027",
-    flagz: "自 2026 年 9 月 9 日起因修缮闭馆，预计 2027 年初重新开放",
+    flag: "Closed for rehabilitation since September 9, 2026. NPS says the closure runs through 9:00 a.m. on January 27, 2027",
+    flagz: "自 2026 年 9 月 9 日起因修缮闭馆。美国国家公园管理局表示闭馆将持续至 2027 年 1 月 27 日上午 9 时",
     shows: [] },
   { n: "Montpelier Mansion", nz: "蒙彼利埃庄园", a: "9650 Muirkirk Road",
     h: "Thu–Sun 10–4; grounds daily dawn to dusk", hz: "周四–周日 10–16；园区每日黎明至黄昏",
@@ -1642,14 +1592,6 @@ CITIES.push({
     flag: "Seasonal, weekend-heavy hours — confirm with Rock Creek Park before travelling",
     flagz: "季节性开放、以周末为主，出行前请先向石溪公园确认",
     shows: [] },
-  { n: "Ratcliffe-Allison-Pozer House", nz: "拉特克利夫-艾利森-波泽故居", a: "10386 Main Street",
-    h: "2nd and last Saturdays of the month 12–2, May through October, plus select city events",
-    hz: "5 月至 10 月每月第二个及最后一个周六 12–14，另在部分市政活动期间开放", p: "Free", pz: "免费",
-    u: "https://www.fairfaxva.gov/Fun-Facilities/Cultural-Arts-and-History/Ratcliffe-Allison-Pozer-House",
-    free: true,
-    flag: "In the City of Fairfax, about 35 minutes from downtown DC; open only two Saturdays a month, May to October",
-    flagz: "位于费尔法克斯市，距市中心约 35 分钟；每月仅两个周六开放，且只在 5 月至 10 月",
-    shows: [] },
   { n: "Riversdale House Museum", nz: "里弗斯代尔庄园博物馆", a: "4811 Riverdale Road",
     h: "Thu–Sun 10–4; guided tours at 12 and 2", hz: "周四–周日 10–16；导览 12:00 与 14:00",
     p: "Adults $5; seniors and groups of ten or more $4", pz: "成人 $5；长者及 10 人以上团体 $4",
@@ -1666,19 +1608,6 @@ CITIES.push({
     flag: "In Chantilly, Virginia, about 40 minutes from downtown DC, near the Udvar-Hazy Center",
     flagz: "位于弗吉尼亚州 Chantilly，距市中心约 40 分钟，邻近 Udvar-Hazy 航空馆",
     shows: [] },
-  { n: "Surratt House Museum", nz: "苏拉特故居博物馆", a: "9118 Brandywine Road",
-    h: "Thu–Sun 10–4; tours 11–4", hz: "周四–周日 10–16；导览 11:00–16:00", p: "General admission $5",
-    pz: "门票 $5", u: "https://www.pgparks.com/facilities/surratt-historic-site-museum",
-    flag: "In Clinton, Maryland, about 35 minutes from downtown DC",
-    flagz: "位于马里兰州 Clinton，距华盛顿市中心约 35 分钟",
-    shows: [] },
-  { n: "The Octagon", nz: "八角楼博物馆", a: "1799 New York Avenue NW",
-    h: "Fri–Sat 11–4, last admission 3", hz: "周五–周六 11–16，最后入场 15:00",
-    p: "Adults $10; seniors, DC residents, college and graduate students, teachers, AIA members and military $5; under 18 free",
-    pz: "成人 $10；长者、华盛顿居民、大学与研究生、教师、AIA 会员及军人 $5；18 岁以下免费",
-    u: "https://architectsfoundation.org/the-octagon/visiting/",
-    flag: "Open Fridays and Saturdays only", flagz: "仅周五与周六开放",
-    shows: [] },
   { n: "U.S. Department of State Diplomatic Reception Rooms", nz: "美国国务院外交接待厅", a: "2201 C Street NW",
     h: "Public guided tours Wednesdays at 9:30 and 2:45, by reservation only",
     hz: "公众导览仅限周三 9:30 与 14:45，须提前预约",
@@ -1687,14 +1616,6 @@ CITIES.push({
     flag: "Tours only, booked months ahead, inside the State Department — bring photo ID",
     flagz: "仅限导览参观，通常需提前数月预约；位于国务院大楼内，请携带带照片证件",
     shows: [] },
-  { n: "Woman's National Democratic Club Museum", nz: "全国妇女民主俱乐部博物馆", a: "1526 New Hampshire Avenue NW",
-    h: "Self-guided visits Wed–Fri 10–4", hz: "自助参观周三–周五 10–16", p: "Free", pz: "免费",
-    u: "https://democraticwoman.org/exhibitions", free: true,
-    flag: "Inside a private club; weekday visits only, call ahead to confirm the house is open",
-    flagz: "设于私人俱乐部内，仅工作日开放，建议先致电确认",
-    shows: [
-      { t: "Luminous Horizons", s: "2026-09-10", e: "2026-12-08", d: "Monoprints by Washington artist Barbara Bitondo, botanical impressions on paper and cloth", dz: "华盛顿艺术家 Barbara Bitondo 的单版画，植物印痕转印于纸与布" }
-    ] },
   { n: "Woodlawn & Frank Lloyd Wright's Pope-Leighey House", nz: "伍德朗庄园与赖特设计的波普-莱希住宅", a: "9000 Richmond Highway",
     h: "Thu–Mon 10–4, last tour 3; open April 16 to December 28, 2026",
     hz: "周四–周一 10–16，最后一场导览 15:00；2026 年 4 月 16 日至 12 月 28 日开放",
@@ -1703,7 +1624,10 @@ CITIES.push({
     u: "https://www.woodlawnpopeleighey.org/tourinformation",
     flag: "In Alexandria, Virginia, about 30 minutes from downtown DC; closed for the winter after December 28",
     flagz: "位于弗吉尼亚州 Alexandria，距市中心约 30 分钟；12 月 28 日后冬季闭馆",
-    shows: [] },
+    shows: [
+      { t: "Friends Gather Here: A Legacy of Two Communities at Woodlawn", s: "2026-06-27", e: "2026-12-28", d: "The Quaker families and free Black neighbours who farmed Woodlawn together from 1846", dz: "1846 年起共同耕作此地的贵格会家庭与自由黑人邻里" },
+      { t: "Wandering Geometry, Gathered Light", s: "2026-08-31", e: "2026-11-02", d: "Rachel Hayes hangs large colour textile installations outdoors between the two houses", dz: "Rachel Hayes 在两栋宅邸之间布置的大型彩色织物装置" }
+    ] },
   { n: "Woodlawn Manor Cultural Park", nz: "伍德朗庄园文化公园", a: "16501 Norwood Road",
     h: "Museum Fri–Sat 10–4, Sun 12–4, April 3 to November 22, 2026; grounds and trail open year round",
     hz: "博物馆周五–周六 10–16，周日 12–16，2026 年 4 月 3 日至 11 月 22 日；园区与步道全年开放",
@@ -1736,18 +1660,6 @@ CITIES.push({
     flag: "In Alexandria, about 25 minutes from downtown DC; the house itself opens only for ticketed special events",
     flagz: "位于亚历山德里亚，距市中心约 25 分钟；宅邸仅在售票活动日开放",
     shows: [] },
-  { n: "Woodlawn & Pope-Leighey House", nz: "伍德朗庄园与波普–莱伊故居", a: "9000 Richmond Hwy",
-    h: "Thu–Mon 10–4, last tour 3; 2026 season April 16–December 28",
-    hz: "周四–周一 10–16，末场导览 15:00；2026 年开放季为 4 月 16 日–12 月 28 日",
-    p: "Single house: adults $10, seniors $8, K–12 $5; combo ticket: adults $15, seniors $12, kids $8; under 6 free; SNAP/EBT combo $2",
-    pz: "单栋：成人 $10，长者 $8，K–12 学生 $5；两栋联票：成人 $15，长者 $12，儿童 $8；6 岁以下免费；SNAP/EBT 持卡人联票 $2",
-    u: "https://www.woodlawnpopeleighey.org/tourinformation",
-    flag: "Near Mount Vernon, about 35 minutes from downtown DC; the houses are seen by timed guided tour, so book ahead",
-    flagz: "邻近弗农山庄，距市中心约 35 分钟；两栋宅邸均须参加定时导览，建议提前订票",
-    shows: [
-      { t: "Friends Gather Here: A Legacy of Two Communities at Woodlawn", s: "2026-06-27", e: "2026-12-28", d: "The Quaker families and free Black neighbours who farmed Woodlawn together from 1846", dz: "1846 年起共同耕作此地的贵格会家庭与自由黑人邻里" },
-      { t: "Wandering Geometry, Gathered Light", s: "2026-08-31", e: "2026-11-02", d: "Rachel Hayes hangs large colour textile installations outdoors between the two houses", dz: "Rachel Hayes 在两栋宅邸之间布置的大型彩色织物装置" }
-    ] },
   { n: "Colvin Run Mill", nz: "科尔文朗磨坊", a: "10017 Colvin Run Rd",
     h: "Grounds daily dawn–dusk; general store and miller's house Thu–Sun 11–4; mill tours Sat–Sun at 11, 1 and 3",
     hz: "园区每日 天亮–天黑；杂货店与磨坊主宅 周四–周日 11–16；磨坊导览 周六–周日 11:00、13:00、15:00",
@@ -1779,7 +1691,7 @@ CITIES.push({
     hz: "周二–周五 10–17，周六 10–14；周日、周一及节假日闭馆", p: "Free", pz: "免费",
     u: "https://artsclubofwashington.org/arts-club-galleries/", free: true,
     shows: [
-      { t: "October 2026 Exhibit", s: "2026-10-02", e: "2026-10-31", d: "Month-long show: Sheila Flanders and Samantha Lee Shelton in the Spilsbury Gallery, Cheryl Bearss and Anna Katalkina downstairs in the Monroe galleries", dz: "门罗与 Spilsbury 展厅月度展：Spilsbury 展厅展出 Flanders 与 Shelton 作品，楼下门罗展厅展出 Bearss 与 Katalkina 作品" }
+      { t: "December 2026 Exhibit", s: "2026-12-04", e: "2027-01-02", d: "The Arts Club's annual members' exhibition, shown in the Spilsbury and Monroe galleries", dz: "艺术俱乐部年度会员展览，展出于 Spilsbury 展厅及门罗展厅" }
     ] },
   { n: "The White House", nz: "白宫", a: "1600 Pennsylvania Ave NW",
     h: "Self-guided tours generally Tue–Sat, excluding federal holidays", hz: "自助参观通常为 周二–周六，联邦假日除外",
@@ -1806,11 +1718,6 @@ CITIES.push({
     h: "Mon & Wed–Fri 9–5, Sat–Sun 12–5; closed Tuesdays", hz: "周一、周三–周五 9–17，周六–周日 12–17；周二闭馆",
     p: "Free", pz: "免费", u: "https://www.fairfaxcounty.gov/parks/eclawrence/tour", free: true,
     flag: "In Chantilly, about 45 minutes from downtown DC", flagz: "位于 Chantilly，距华盛顿市中心约 45 分钟",
-    shows: [] },
-  { n: "Frying Pan Farm Park (Kidwell Farm)", nz: "煎锅农场公园（基德韦尔农场）", a: "2709 West Ox Rd",
-    h: "Daily 9–5", hz: "每日 9–17", p: "Free; some special events charge", pz: "免费；部分特别活动收费",
-    u: "https://www.fairfaxcounty.gov/parks/frying-pan-park/kidwell", free: true,
-    flag: "In Herndon, about 40 minutes from downtown DC", flagz: "位于 Herndon，距华盛顿市中心约 40 分钟",
     shows: [] },
   { n: "Lucy Burns Museum at the Workhouse Arts Center", nz: "露西·伯恩斯博物馆（Workhouse 艺术中心）", a: "9518 Workhouse Way",
     h: "Sep–May Fri–Sat 11–6, Sun 12–5; Jun–Aug Thu–Sat 11–6, Sun 12–5",
@@ -1866,23 +1773,6 @@ CITIES.push({
     flag: "In Bethesda, about 30 minutes from downtown DC; the garden only — the McCrillis House is not open to visitors",
     flagz: "位于 Bethesda，距华盛顿市中心约 30 分钟；仅开放花园，麦克里利斯宅邸不对外开放",
     shows: [] },
-  { n: "Great Falls Tavern Visitor Center, C&O Canal National Historical Park", nz: "大瀑布酒馆游客中心（C&O 运河国家历史公园）", a: "11710 MacArthur Blvd",
-    h: "Wed–Sun 9:30–4:30", hz: "周三–周日 9:30–16:30",
-    p: "$20 per vehicle, $15 motorcycle, $10 per person on foot or bicycle; annual park pass $35",
-    pz: "每车 $20，摩托车 $15，步行或骑车每人 $10；公园年票 $35",
-    u: "https://www.nps.gov/choh/planyourvisit/greatfallstavernvisitorcenter.htm",
-    flag: "In Potomac, about 35 minutes from downtown DC; the entrance fee applies only to the Great Falls area, the rest of the park is free",
-    flagz: "位于 Potomac，距华盛顿市中心约 35 分钟；门票仅适用于大瀑布区域，公园其余部分免费",
-    shows: [] },
-  { n: "Montpelier Mansion / Montpelier Historic Site", nz: "蒙彼利埃庄园历史遗址", a: "9650 Muirkirk Rd",
-    h: "Thu–Sun 10–4", hz: "周四–周日 10–16", p: "Adults $5, seniors $4, children 5–18 $2, under 5 free",
-    pz: "成人 $5，长者 $4，5–18 岁 $2，5 岁以下免费",
-    u: "https://www.pgparks.com/facilities/montpelier-historic-site-museum",
-    flag: "In Laurel, about 40 minutes from downtown DC", flagz: "位于 Laurel，距华盛顿市中心约 40 分钟",
-    shows: [
-      { t: "The African Odyssey Exhibition", s: "2026-06-11", e: "2026-11-01", d: "Photographs from Joanne Braxton's travels in Ghana, Ivory Coast and Senegal", dz: "布拉克斯顿在加纳、科特迪瓦与塞内加尔旅行拍摄的摄影作品" },
-      { t: "2026 Regional Textile Showcase & Artists' Boutique", s: "2026-11-05", e: "2026-12-26", d: "Regional embroidery, quilting, rug hooking and needlework shown in the period rooms", dz: "本地刺绣、拼布、钩毯与针线作品在古典厅堂中展出" }
-    ] },
   { n: "Dorsey Chapel", nz: "多西教堂", a: "10704 Brookland Rd",
     h: "Tours Sundays 10:30, 11, 11:30 and 4:30; Mon–Thu by appointment",
     hz: "周日 10:30、11:00、11:30、16:30 有导览；周一–周四需预约",
@@ -1921,13 +1811,6 @@ CITIES.push({
     u: "https://poplarhillonhlk.com/",
     flag: "In Clinton, about 40 minutes from downtown DC; tours are by appointment only, so book before setting out",
     flagz: "位于 Clinton，距华盛顿市中心约 40 分钟；仅接受预约导览，出发前请先预订",
-    shows: [] },
-  { n: "National Colonial Farm at Piscataway Park", nz: "皮斯卡塔韦公园国家殖民时期农场", a: "3400 Bryan Point Rd",
-    h: "Visitor center Wed–Sun 10–4, March–December; park gates daily 7–7 April–September, 7–5 October–March",
-    hz: "游客中心 3 月–12 月周三–周日 10–16；园区大门 4 月–9 月每日 7–19，10 月–次年 3 月每日 7–17", p: "Free", pz: "免费",
-    u: "https://www.accokeek.org/visit", free: true,
-    flag: "In Accokeek, about 45 minutes from downtown DC; the visitor center closes December 15 to March 15",
-    flagz: "位于 Accokeek，距华盛顿市中心约 45 分钟；游客中心 12 月 15 日至 3 月 15 日休馆",
     shows: [] }
 ]}
 ],
