@@ -18,13 +18,13 @@ CITIES.push({
   nz: "费城",
 
   // Set by the weekly reconciliation.
-  updated: "November 19, 2026",
-  updatedz: "2026 年 11 月 19 日",
+  updated: "December 17, 2026",
+  updatedz: "2026 年 12 月 17 日",
 
   lede: "America 250 shows are everywhere this year, and most of them close in early January. The list runs from the Parkway museums out to the Fairmount Park mansions, the Germantown houses and the artist-run rooms in Kensington.",
   ledez: "今年 America 250 相关的展览铺天盖地，多数在明年 1 月初收官。清单从大道上的几家大馆，一直排到费尔蒙公园的老宅、Germantown 的历史住宅和 Kensington 的艺术家自营空间。",
-  note: "The Academy of Natural Sciences closed its public galleries for good on September 30; ICA has reopened after reinstallation. The African American Museum remains closed for reinstallation, and the Poe house and Deshler-Morris House are still shut for building work.",
-  notez: "自然科学院已于 9 月 30 日永久关闭公共展区；ICA 换展完成已重开。非裔美国人博物馆仍在换展闭馆；坡故居与 Deshler-Morris House 仍因工程闭馆。",
+  note: "The Academy of Natural Sciences closed its public galleries for good on September 30; ICA and the African American Museum have both reopened after reinstallation. The Poe house and Deshler-Morris House are still shut for building work.",
+  notez: "自然科学院已于 9 月 30 日永久关闭公共展区；ICA 与非裔美国人博物馆均已换展完成重开。坡故居与 Deshler-Morris House 仍因工程闭馆。",
 
   groups: [
 { g: "Art", gz: "艺术",
@@ -92,9 +92,7 @@ CITIES.push({
   { n: "The Print Center", nz: "版画中心", a: "1614 Latimer St",
     h: "Tue–Sat 11–6", hz: "周二–六 11–18", p: "Free", pz: "免费",
     u: "https://printcenter.org/current-exhibitions/", free: true,
-    shows: [
-      { t: "Ron Tarver: The Long Ride Home", s: "2026-09-11", e: "2026-11-14", d: "Color photographs of Black cowboys in the 1990s", dz: "1990 年代黑人牛仔彩色摄影" }
-    ] },
+    shows: [] },
   { n: "Fleisher Art Memorial", nz: "弗莱舍艺术纪念馆", a: "719 Catharine St",
     h: "Mon–Thu 9–9:30, Fri 9–8, Sat 9–3:30", hz: "周一–四 9–21:30，周五 9–20，周六 9–15:30", p: "Free",
     pz: "免费", u: "https://fleisher.org/calendar/", free: true,
@@ -140,7 +138,7 @@ CITIES.push({
     u: "https://moore.edu/the-galleries-at-moore/about/current-exhibitions/", free: true,
     shows: [
       { t: "e bond '96", s: "2026-09-19", e: "2026-11-07", d: "Solo alumni exhibition titled 'Language Studies' by artist e bond, class of 1996, in the Alumni Gallery.", dz: "校友画廊个展《Language Studies》，96 届校友 e bond" },
-      { t: "Michelle Angela Ortiz: STORIES OF US", s: "2026-10-10", e: "2026-12-05", d: "Career-spanning solo show by Philadelphia muralist Michelle Angela Ortiz on family, immigration and community.", dz: "费城壁画家的大型个展，谈家庭、移民与社区" }
+      { t: "Michelle Angela Ortiz: STORIES OF US", s: "2026-10-10", e: "2027-01-16", d: "Career-spanning solo show by Philadelphia muralist Michelle Angela Ortiz on family, immigration and community.", dz: "费城壁画家的大型个展，谈家庭、移民与社区" }
     ] },
   { n: "La Salle University Art Museum", nz: "拉萨尔大学艺术博物馆", a: "1900 W Olney Ave",
     h: "By appointment", hz: "预约参观", p: "Free", pz: "免费", u: "https://artcollection.lasalle.edu/",
@@ -583,7 +581,7 @@ CITIES.push({
     flag: "In Rosemont, about 30 minutes from Center City", flagz: "位于 Rosemont，距市中心约 30 分钟",
     shows: [
       { t: "Alumni Exhibit", s: "2026-10-01", e: "2026-11-09", d: "Group show of work by Rosemont College art alumni, currently on view in the gallery", dz: "罗斯蒙特学院艺术系校友联展" },
-      { t: "Larry Spaid Exhibit", s: "2026-11-12", e: "2026-12-14", d: "Solo exhibition by artist Larry Spaid, opening after the alumni show closes", dz: "艺术家 Larry Spaid 个展" }
+      { t: "Bruce Garrity: Town & Country, Home & Away", s: "2026-11-11", e: "2027-01-11", d: "Solo exhibition by painter Bruce Garrity on the pull between country and city life.", dz: "画家 Bruce Garrity 个展，描绘乡村与城市生活之间的张力" }
     ] },
   { n: "Holy Family University Art Gallery", nz: "圣家大学美术馆", a: "9801 Frankford Ave",
     h: "Hours not published; contact the gallery before visiting", hz: "开放时间未公布，参观前请先联系画廊",
@@ -705,7 +703,7 @@ CITIES.push({
       { t: "Chance Encounter", s: "2026-10-08", e: "2026-11-29", d: "Juried open-call group show on community and chance, part of the Collective Futures project", dz: "开放征件群展，探讨社区与偶然，Collective Futures 项目之一" }
     ] },
   { n: "The Village of Arts and Humanities", nz: "艺术与人文村", a: "2544 Germantown Avenue",
-    h: "Mon–Fri 10–5", hz: "周一–周五 10–17", p: "Free", pz: "免费", u: "https://villagearts.org/",
+    h: "Mon–Fri 10–5", hz: "周一–周五 10–17", p: "Free", pz: "免费", u: "https://www.villagearts.org/",
     free: true,
     shows: [] },
   { n: "Art in City Hall", nz: "市政厅艺术展", a: "Philadelphia City Hall, Room 116, 1400 John F. Kennedy Boulevard",
@@ -822,7 +820,8 @@ CITIES.push({
     u: "https://www.sciencehistory.org/visit/exhibitions/", free: true,
     shows: [
       { t: "Flash! Bang! Boom! A History of Fireworks", s: "2026-04-10", e: "2027-07-31", d: "Major exhibition on the global history and science of fireworks, mounted for America's 250th anniversary", dz: "烟花的全球历史与科学，纪念建国 250 周年大展" },
-      { t: "First-Class Flora (outdoors)", eText: "Through April 2027", eTextz: "至 2027 年 4 月", d: "Outdoor facade display of medicinal-plant postage stamps drawn from a chemist's personal stamp collection", dz: "户外外墙展示，药用植物主题邮票，取自一位化学家的个人收藏" }
+      { t: "First-Class Flora (outdoors)", eText: "Through April 2027", eTextz: "至 2027 年 4 月", d: "Outdoor facade display of medicinal-plant postage stamps drawn from a chemist's personal stamp collection", dz: "户外外墙展示，药用植物主题邮票，取自一位化学家的个人收藏" },
+      { t: "Fire and Gold: The Art of Alchemy, 1450–1850", s: "2026-10-07", eText: "Permanent", eTextz: "常设", d: "New permanent exhibit of paintings and rare books tracing four centuries of alchemical practice and imagery.", dz: "常设展：绘画与珍稀古籍呈现 1450 至 1850 年间炼金术的实践与图像" }
     ] },
   { n: "The Franklin Institute", nz: "富兰克林研究所", a: "222 N 20th St",
     h: "Daily 9:30–5", hz: "每天 9:30–17", p: "Adults $29", pz: "成人 $29",
@@ -835,7 +834,8 @@ CITIES.push({
     p: "$24; free Oct 3–4 for the museum's 50th anniversary", pz: "$24；10/3–4 建馆 50 周年免费",
     u: "https://www.pleasetouchmuseum.org/exhibits/",
     shows: [
-      { t: "PAW Patrol: Adventure Play", s: "2026-10-07", e: "2027-01-03", d: "Third-party dates; the museum lists only October", dz: "第三方日期，官网只写 10 月" }
+      { t: "PAW Patrol: Adventure Play", s: "2026-10-07", e: "2027-01-03", d: "Third-party dates; the museum lists only October", dz: "第三方日期，官网只写 10 月" },
+      { t: "Character Quest: Building Character Skills Through Play", sText: "Opening fall 2026", sTextz: "2026 年秋季开放", eText: "Permanent", eTextz: "常设", d: "New permanent exhibit teaching character and social-emotional skills through role-play, in Memorial Hall.", dz: "常设展：通过角色扮演培养品格与社交情感能力，设于 Memorial Hall" }
     ] },
   { n: "Wagner Free Institute of Science", nz: "瓦格纳自由科学学院", a: "1700 W Montgomery Ave",
     h: "Tue–Fri 9:30–4:30; first Saturday of the month 12–4, September to May",
@@ -1172,7 +1172,6 @@ CITIES.push({
     h: "Tue–Sun 10–5", hz: "周二–周日 10–17", p: "Adults $23; free with PennCard",
     pz: "成人 $23；PennCard 免费", u: "https://www.penn.museum/on-view/galleries-exhibitions", free: true,
     shows: [
-      { t: "Ancient Egypt in Watercolors", s: "2026-02-28", eText: "Through November", eTextz: "至 11 月", d: "Century-old watercolors of tomb paintings, with some 60 rarely shown objects", dz: "百年前的墓室壁画水彩与约 60 件少见文物" },
       { t: "Between Worlds / Entre Mundos: Visions of the Wixárika", s: "2026-03-28", eText: "Through February 2027", eTextz: "至 2027 年 2 月", d: "Huichol yarn paintings, curated by students", dz: "学生策展的惠乔尔毛线画" },
       { t: "Preserving Assyria", eText: "Postponed", eTextz: "延期中", d: "The Iraqi-led restoration of the Mashki Gate at Nineveh", dz: "尼尼微 Mashki 门的伊拉克主导修复" },
       { t: "Egypt Galleries: Life and Afterlife (new permanent galleries)", s: "2026-12-12", eText: "Permanent", eTextz: "常设", d: "The renovated Egyptian wing opens", dz: "翻新后的埃及展厅开放" }
@@ -1200,11 +1199,10 @@ CITIES.push({
       { t: "Colors of Creation family gallery (new, permanent)", s: "2026-07-22", eText: "Permanent", eTextz: "常设", d: "Free through Oct 4, then $20 per person", dz: "10/4 前免费，之后 $20/人" }
     ] },
   { n: "African American Museum in Philadelphia", nz: "费城非裔美国人博物馆", a: "701 Arch St",
-    h: "Closed for reinstallation, reopening this fall", hz: "换展闭馆中，秋季重开",
+    h: "Thu–Sun 10–5", hz: "周四–周日 10–17",
     p: "Adults $20, students $10", pz: "成人 $20，学生 $10", u: "https://www.aampmuseum.org/current-exhibitions.html",
-    flag: "Closed for reinstallation since Sep 7", flagz: "9/7 起闭馆换展",
     shows: [
-      { t: "AAMP at 50", sText: "Opens this fall, date to be announced", sTextz: "今秋开幕，日期待定", d: "The museum's 50th anniversary show; the Ruth E. Carter exhibition closed Sep 6", dz: "建馆 50 周年展；Ruth E. Carter 展已于 9/6 结束" }
+      { t: "AAMP at 50: Creating a Future for Black History", eText: "Through fall 2027", eTextz: "至 2027 年秋", d: "The museum's 50th anniversary show, reopening after reinstallation with new exhibits.", dz: "建馆 50 周年展，换展后重新开放" }
     ] },
   { n: "Eastern State Penitentiary", nz: "东州监狱", a: "2027 Fairmount Ave",
     h: "Daily 10–5 (Wed–Mon from December)", hz: "每天 10–17（12 月起周三–周一）",
@@ -1250,7 +1248,8 @@ CITIES.push({
     u: "https://libwww.freelibrary.org/calendar/type/exhibitions", free: true,
     shows: [
       { t: "Philadelphia: For the People", s: "2026-05-02", e: "2027-01-02", d: "Marks 250 years of Philadelphians organizing to build a city that serves its own people.", dz: "纪念费城人组织建设为民服务之城 250 年" },
-      { t: "Coltrane's Philadelphia", e: "2026-11-14", d: "Marks John Coltrane's centennial through artifacts tied to the city where he lived and worked.", dz: "纪念 John Coltrane 百年诞辰，展出其费城生活相关文物" }
+      { t: "Coltrane's Philadelphia", e: "2026-11-14", d: "Marks John Coltrane's centennial through artifacts tied to the city where he lived and worked.", dz: "纪念 John Coltrane 百年诞辰，展出其费城生活相关文物" },
+      { t: "Karyn Olivier: Sit With It", e: "2027-04-08", d: "A sculptural installation built from banned books, confronting censorship in libraries.", dz: "以禁书制成的雕塑装置，回应图书馆审查议题" }
     ] },
   { n: "Penn Libraries", nz: "宾大图书馆", a: "Van Pelt and other libraries",
     h: "With a PennCard", hz: "凭 PennCard", p: "Free", pz: "免费",
@@ -1277,7 +1276,8 @@ CITIES.push({
     p: "Adults $15, students $10; free the second Sunday of the month",
     pz: "成人 $15，学生 $10；每月第二个周日免费", u: "https://www.americanswedish.org/exhibitions",
     shows: [
-      { t: "A Century in the Making: 100 Years of ASHM", s: "2026-05-10", e: "2027-01-11", d: "The museum's centenary, with rarely shown holdings", dz: "建馆百年，少见馆藏" }
+      { t: "A Century in the Making: 100 Years of ASHM", s: "2026-05-10", e: "2027-01-11", d: "The museum's centenary, with rarely shown holdings", dz: "建馆百年，少见馆藏" },
+      { t: "From Taste to Tech: 100 Years of Nordic Innovation and Impact", sText: "Opened May 2026", sTextz: "2026 年 5 月开幕", eText: "Through March 2027", eTextz: "至 2027 年 3 月", d: "A century of Nordic design and innovation, shown alongside the museum's centennial exhibition", dz: "北欧设计与创新百年，与建馆百年展同期展出" }
     ] },
   { n: "Simeone Foundation Automotive Museum", nz: "西蒙尼汽车博物馆", a: "6825 Norwitch Dr",
     h: "Tue–Fri 10–6, Sat–Sun 10–4", hz: "周二–五 10–18，周六日 10–16", p: "Ticketed separately", pz: "另购票",
@@ -1300,7 +1300,9 @@ CITIES.push({
     u: "https://historicphiladelphia.org/betsy-ross-house/visit/",
     flag: "Costumed interpreters play 18th-century women, June 18 to October 31",
     flagz: "6/18–10/31 有 18 世纪女性角色扮演讲解",
-    shows: [] },
+    shows: [
+      { t: "Stars & Stripes: 250 Years, 250 Drawings", s: "2026-06-05", d: "250 drawings of the American flag across its history, shown in the house's new Flagmakers' Hall gallery.", dz: "新设 Flagmakers' Hall 展厅：250 幅画作呈现美国国旗 250 年历史" }
+    ] },
   { n: "Fireman's Hall Museum", nz: "消防局博物馆", a: "147 N 2nd St",
     h: "Tue–Sun 10–4", hz: "周二–周日 10–16", p: "Free", pz: "免费",
     u: "https://www.firemanshallmuseum.org/hours-admission/", free: true,
@@ -1353,7 +1355,9 @@ CITIES.push({
     p: "Suggested donation: general $5; students, seniors, veterans and children 8 and under $2; prices are recommended, not required",
     pz: "建议捐赠：普通 $5；学生、老人、退伍军人及 8 岁以下儿童 $2；金额为建议，非强制", u: "https://www.historicasmh.org/",
     free: true,
-    shows: [] },
+    shows: [
+      { t: "The History of Quakers: A Religious Revolution", s: "2026-04-09", eText: "Permanent", eTextz: "常设", d: "New core exhibit on Quaker history and its influence on Philadelphia, drawn from the meeting house's own collection.", dz: "贵格会历史常设展，讲述其对费城的影响，取材聚会所自身藏品" }
+    ] },
   { n: "Christ Church Philadelphia", nz: "费城基督教堂", a: "20 North American Street",
     h: "Daily 11–5; Sunday 9:45–11 then 11:30–5", hz: "每日 11–17；周日 9:45–11:00 与 11:30–17:00",
     p: "Self-guided $5 adults, $2 youth 5–12; guided tour $10 adults, $5 youth; church and Burial Ground combo self-guided $8 adults, $3 youth",
@@ -1361,7 +1365,9 @@ CITIES.push({
     u: "https://christchurchphila.org/",
     flag: "The Burial Ground at 5th and Arch is closed in January and February",
     flagz: "第 5 街与拱街路口的墓园 1 月与 2 月关闭",
-    shows: [] },
+    shows: [
+      { t: "Christ Church and the American Revolution: Fractured Symbols, Traditions, and Congregations", s: "2026-05-28", d: "Rotating documents on the church's role in the Revolution, shown in the adjacent Neighborhood House.", dz: "毗邻 Neighborhood House 展出，讲述教堂在美国革命中角色的轮换文献展" }
+    ] },
   { n: "Masonic Temple, Library & Museum", nz: "宾夕法尼亚共济会会堂、图书馆与博物馆", a: "1 North Broad Street",
     h: "Guided tours only, Wed–Sat at 10, 11, 1, 2 and 3; closed Sundays, Mondays and Tuesdays",
     hz: "仅限导览参观，周三–周六 10:00、11:00、13:00、14:00、15:00 出发；周日、周一、周二闭馆",
@@ -1396,7 +1402,7 @@ CITIES.push({
     flag: "Tours are by advance ticket and capped at 10 people; the house has three floors and is not wheelchair accessible",
     flagz: "须提前购票，每场限 10 人；房屋共三层，无无障碍通道",
     shows: [
-      { t: "“Say it Loud, I’m Black, and I’m Proud” Act 2: The House, The Oracle and The Table", eText: "On view now", eTextz: "正在展出", d: "Artist vanessa german takes over the Germantown row house for the second act", dz: "艺术家 vanessa german 接管日耳曼敦排屋，呈现第二幕" }
+      { t: "“Say it Loud, I’m Black, and I’m Proud” Act 2: The House, The Oracle and The Table", e: "2026-12-30", d: "Artist vanessa german takes over the Germantown row house for the second act", dz: "艺术家 vanessa german 接管日耳曼敦排屋，呈现第二幕" }
     ] },
   { n: "Black Writers Museum", nz: "黑人作家博物馆", a: "5800 Germantown Avenue (Historic Vernon House)",
     h: "By appointment; Historic Germantown lists Wed–Fri 11–6, Sat 11–5, Mon–Tue by appointment, Sun special events only; closed major holidays",
@@ -2627,7 +2633,8 @@ CITIES.push({
     flag: "Mansion under renovation (ramp, cupola, windows, stucco); grounds may close from 3 pm for private events, often Fri–Sun May–October",
     flagz: "宅邸正在修缮（坡道、穹顶、门窗、外墙）；5–10 月周五–周日常有私人活动，园区可能 15:00 起关闭",
     shows: [
-      { t: "Highlights from the Collection", sText: "On view now", sTextz: "正在展出", eText: "Permanent", eTextz: "常设", d: "The estate's intact picture collection, hung across all four floors of the mansion", dz: "庄园完整保留的历史藏画，陈列于宅邸四层" }
+      { t: "Highlights from the Collection", sText: "On view now", sTextz: "正在展出", eText: "Permanent", eTextz: "常设", d: "The estate's intact picture collection, hung across all four floors of the mansion", dz: "庄园完整保留的历史藏画，陈列于宅邸四层" },
+      { t: "Radical Americana: Caitlin McCormack & Jessica Eldredge", s: "2026-06-07", eText: "Through the end of 2026", eTextz: "至 2026 年底", d: "Site-specific textile and sculptural works, part of the citywide Radical Americana series.", dz: "场域纤维与雕塑作品，Radical Americana 费城联展之一" }
     ] },
   { n: "Ryerss Museum and Library", nz: "赖尔斯博物馆与图书馆", a: "7370 Central Avenue, Burholme Park",
     h: "Fri–Sun 10–4", hz: "周五–周日 10–16", p: "Free; donations welcome", pz: "免费；欢迎捐赠",
