@@ -36,7 +36,6 @@ CITIES.push({
     flag: "The Sculpture Garden reopens October 31, 2026 after a four-year rebuild",
     flagz: "雕塑园经四年改造，2026 年 10 月 31 日重新开放",
     shows: [
-      { t: "Revolutions: Art from the Hirshhorn Collection, 1860–1960", s: "2024-03-22", e: "2026-11-01", d: "270 works by 126 artists from the collection, covering a century of change", dz: "馆藏 126 位艺术家 270 件作品，纵览百年变革" },
       { t: "Adam Pendleton: Love, Queen", s: "2025-04-04", e: "2027-01-03", d: "New and recent paintings plus a single-channel video; the artist's first DC solo show", dz: "彭德尔顿华盛顿首个个展，新作绘画与单频影像" },
       { t: "Big Things for Big Rooms", s: "2025-12-20", e: "2027-07-04", d: "Ten large-scale immersive works made since the late 1960s, five shown here for the first time", dz: "1960 年代末以来十件大型沉浸式作品，其中五件首次在馆内展出" },
       { t: "Light Is a Plastic Medium: The Photography of Carlotta Corpron", s: "2026-10-16", e: "2027-03-14", d: "A survey of the American abstract photographer's experiments with light", dz: "美国抽象摄影家科普隆的光线实验回顾" },
@@ -1547,7 +1546,6 @@ CITIES.push({
     u: "https://www.pgparks.com/facilities/montpelier-historic-site-museum",
     flag: "In Laurel, about 35 minutes from downtown DC", flagz: "位于劳雷尔，距市中心约 35 分钟",
     shows: [
-      { t: "The African Odyssey Exhibition", s: "2026-06-11", e: "2026-11-01", d: "Dr Joanne Braxton's photographs from Ghana, Ivory Coast and Senegal", dz: "Joanne Braxton 博士在加纳、科特迪瓦与塞内加尔拍摄的摄影作品" },
       { t: "2026 Regional Textile Showcase & Artists' Boutique", s: "2026-11-05", e: "2026-12-26", d: "Regional embroidery, rug hooking, quilting, felting and needlework", dz: "本地区刺绣、钩毯、拼布、毡艺与针线作品" }
     ] },
   { n: "National Colonial Farm", nz: "国立殖民地农场", a: "3400 Bryan Point Road",
@@ -1625,8 +1623,7 @@ CITIES.push({
     flag: "In Alexandria, Virginia, about 30 minutes from downtown DC; closed for the winter after December 28",
     flagz: "位于弗吉尼亚州 Alexandria，距市中心约 30 分钟；12 月 28 日后冬季闭馆",
     shows: [
-      { t: "Friends Gather Here: A Legacy of Two Communities at Woodlawn", s: "2026-06-27", e: "2026-12-28", d: "The Quaker families and free Black neighbours who farmed Woodlawn together from 1846", dz: "1846 年起共同耕作此地的贵格会家庭与自由黑人邻里" },
-      { t: "Wandering Geometry, Gathered Light", s: "2026-08-31", e: "2026-11-02", d: "Rachel Hayes hangs large colour textile installations outdoors between the two houses", dz: "Rachel Hayes 在两栋宅邸之间布置的大型彩色织物装置" }
+      { t: "Friends Gather Here: A Legacy of Two Communities at Woodlawn", s: "2026-06-27", e: "2026-12-28", d: "The Quaker families and free Black neighbours who farmed Woodlawn together from 1846", dz: "1846 年起共同耕作此地的贵格会家庭与自由黑人邻里" }
     ] },
   { n: "Woodlawn Manor Cultural Park", nz: "伍德朗庄园文化公园", a: "16501 Norwood Road",
     h: "Museum Fri–Sat 10–4, Sun 12–4, April 3 to November 22, 2026; grounds and trail open year round",
